@@ -1,0 +1,117 @@
+canonical_name,aliases,category,subcategory,cuisine,regional_origin,dietary_type,primary_ingredients,preparation_style,serving_description
+Masala Dosa,Masala Dose|Masala Dosa Regular|Masala Dosa (1 Pc)|ಮಸಾಲೆ ದೋಸೆ,South Indian,Dosa,Karnataka,Karnataka,Vegetarian,rice; urad dal; potato,fermented batter crepe filled with spiced potato,crisp golden folded dosa with potato masala
+Plain Dosa,Plain Dose|Sada Dosa|Sada Dose,South Indian,Dosa,South Indian,South India,Vegetarian,rice; urad dal,fermented batter spread on a hot griddle,thin golden plain dosa
+Set Dosa,Set Dose|Set Dosai,South Indian,Dosa,Karnataka,Karnataka,Vegetarian,rice; urad dal,small thick fermented griddle pancakes,soft round dosas
+Neer Dosa,Neer Dose|Neer Dosai,South Indian,Dosa,Coastal Karnataka,Karnataka,Vegetarian,rice; water,thin lace-like rice batter crepe,delicate white folded rice crepe
+Rava Dosa,Rava Dose|Rava Dosai,South Indian,Dosa,South Indian,South India,Vegetarian,semolina; rice flour,thin unfermented pan-cooked batter,lacy crisp golden dosa
+Onion Dosa,Onion Dose,South Indian,Dosa,South Indian,South India,Vegetarian,rice; urad dal; onion,fermented crepe with onions,crisp dosa topped with onion
+Mysore Masala Dosa,Mysuru Masala Dose,South Indian,Dosa,Karnataka,Mysuru,Vegetarian,rice; urad dal; potato; red chutney,fermented crepe spread with chutney and potato filling,golden folded dosa with red chutney and potato
+Idli,Idly|ಇಡ್ಲಿ,South Indian,Steamed,South Indian,South India,Vegetarian,rice; urad dal,steamed fermented batter,soft white round idli
+Idli Sambar,Idly Sambar|Idli Sambhar,South Indian,Steamed,South Indian,South India,Vegetarian,rice; urad dal; lentils; vegetables,steamed fermented cakes with lentil stew,white idlis with bowl of sambar
+Rava Idli,Rava Idly|Sooji Idli,South Indian,Steamed,Karnataka,Karnataka,Vegetarian,semolina; yogurt,steamed semolina cakes,soft round speckled rava idli
+Thatte Idli,Tatte Idli|Plate Idli,South Indian,Steamed,Karnataka,Karnataka,Vegetarian,rice; urad dal,steamed wide flat fermented cake,large flat white idli
+Medu Vada,Uddina Vade|Medhu Vadai|Ulundu Vadai,South Indian,Snack,South Indian,South India,Vegetarian,urad dal,ground lentil batter deep-fried,golden doughnut-shaped savory fritter
+Bisi Bele Bath,Bisi Bele Bhaat|Bisibelebath,South Indian,Rice,Karnataka,Karnataka,Vegetarian,rice; lentils; vegetables; spices,rice and lentils cooked into a spiced dish,warm soft spiced rice and lentils
+Ragi Mudde,Ragi Ball|ರಾಗಿ ಮುದ್ದೆ,South Indian,Staple,Karnataka,Karnataka,Vegetarian,finger millet flour; water,millet flour cooked and shaped,smooth dark millet ball
+Akki Rotti,Akki Roti,South Indian,Flatbread,Karnataka,Karnataka,Vegetarian,rice flour,rice dough flattened and griddled,pale lightly browned flatbread
+Jolada Rotti,Jolada Roti,South Indian,Flatbread,North Karnataka,Karnataka,Vegetarian,sorghum flour,flatbread cooked on griddle,thin pale sorghum flatbread
+Ven Pongal,Khara Pongal,South Indian,Rice,Tamil Nadu,Tamil Nadu,Vegetarian,rice; moong dal; pepper; ghee,savory soft cooked rice and lentils,creamy rice and dal with visible seasoning
+Upma,Uppittu|Khara Bath,South Indian,Breakfast,South Indian,South India,Vegetarian,semolina; vegetables; seasoning,roasted semolina cooked until fluffy,savory grainy semolina dish
+Kesari Bath,Kesari Bhaat|Kesari Bhat,South Indian,Breakfast,Karnataka,Karnataka,Vegetarian,semolina; sugar; ghee,sweet semolina cooked in fat,soft golden sweet semolina
+Puttu,Puttu Rice Cake,South Indian,Steamed,Kerala,Kerala,Vegetarian,rice flour; coconut,steamed layered rice flour cylinder,white cylindrical steamed cake
+Appam,Palappam,South Indian,Pancake,Kerala,Kerala,Vegetarian,rice; coconut,fermented rice pancake cooked in curved pan,white lacy-edged bowl-shaped pancake
+Paneer Butter Masala,Panner Butter Msl|Paneer Makhani,North Indian,Curry,Punjabi,North India,Vegetarian,paneer; tomato; butter; cream,paneer simmered in smooth tomato gravy,orange-red creamy curry with paneer cubes
+Paneer Tikka,Tandoori Paneer Tikka,North Indian,Starter,Punjabi,North India,Vegetarian,paneer; spices; yogurt,marinated paneer grilled or roasted,charred paneer cubes
+Paneer Tikka Masala,Paneer Tikka Gravy,North Indian,Curry,North Indian,North India,Vegetarian,paneer; tomato; onion; spices,grilled paneer in spiced gravy,paneer pieces in thick curry
+Palak Paneer,Palak Panner,North Indian,Curry,North Indian,North India,Vegetarian,spinach; paneer,paneer simmered in spinach gravy,green spinach curry with paneer cubes
+Kadai Paneer,Karahi Paneer,North Indian,Curry,North Indian,North India,Vegetarian,paneer; capsicum; tomato; spices,paneer cooked in spiced kadai gravy,paneer and peppers in thick gravy
+Dal Makhani,Daal Makhani,North Indian,Lentils,Punjabi,Punjab,Vegetarian,black lentils; kidney beans; butter,slow-cooked creamy lentils,dark creamy lentil curry
+Dal Tadka,Daal Tadka|Tadka Dal,North Indian,Lentils,North Indian,North India,Vegetarian,lentils; turmeric; spices,boiled lentils with tempered spices,yellow lentil curry
+Chole,Chana Masala|Chhole,North Indian,Curry,Punjabi,North India,Vegetarian,chickpeas; spices; onion,chickpeas simmered in gravy,thick brown chickpea curry
+Rajma Masala,Rajma Curry,North Indian,Curry,North Indian,North India,Vegetarian,red kidney beans; onion; tomato,beans simmered in spiced gravy,dark red bean curry
+Aloo Gobi,Alu Gobi,North Indian,Vegetable,North Indian,North India,Vegetarian,potato; cauliflower; spices,vegetables cooked with spices,potato and cauliflower pieces
+Butter Chicken,Murgh Makhani,North Indian,Curry,Punjabi,North India,Non-vegetarian,chicken; tomato; butter; cream,chicken simmered in buttery tomato sauce,creamy orange chicken curry
+Chicken Tikka,Murgh Tikka,North Indian,Starter,North Indian,North India,Non-vegetarian,chicken; yogurt; spices,marinated chicken roasted or grilled,charred boneless chicken pieces
+Chicken Tikka Masala,Chicken Tikka Gravy,North Indian,Curry,North Indian,North India,Non-vegetarian,chicken; onion; tomato; spices,grilled chicken in spiced gravy,thick reddish chicken curry
+Tandoori Chicken,Tandoori Murgh,North Indian,Starter,Punjabi,Punjab,Non-vegetarian,chicken; yogurt; spices,marinated chicken roasted,charred roasted chicken
+Butter Naan,Naan Butter,North Indian,Flatbread,North Indian,North India,Vegetarian,wheat flour; butter,leavened flatbread baked and buttered,soft browned flatbread with butter sheen
+Garlic Naan,Naan Garlic,North Indian,Flatbread,North Indian,North India,Vegetarian,wheat flour; garlic,leavened flatbread flavored with garlic,brown blistered flatbread with garlic
+Plain Naan,Sada Naan,North Indian,Flatbread,North Indian,North India,Vegetarian,wheat flour,leavened baked flatbread,soft plain blistered naan
+Tandoori Roti,Roti Tandoori,North Indian,Flatbread,North Indian,North India,Vegetarian,whole wheat flour,flatbread baked at high heat,round lightly charred roti
+Aloo Paratha,Alu Paratha,North Indian,Flatbread,Punjabi,North India,Vegetarian,wheat flour; potato,flatbread stuffed with seasoned potato,golden stuffed flatbread
+Pav Bhaji,Pao Bhaji|पाव भाजी,Maharashtrian,Street food,Maharashtrian,Mumbai,Vegetarian,potato; mixed vegetables; pav; butter,mashed spiced vegetables with bread rolls,thick reddish bhaji next to pav
+Misal Pav,Misal Pao|मिसळ पाव,Maharashtrian,Street food,Maharashtrian,Maharashtra,Vegetarian,sprouted legumes; spices; farsan; pav,spicy sprout curry with crunchy topping,bowl of misal with farsan and pav
+Vada Pav,Wada Pav|Batata Vada Pav,Maharashtrian,Street food,Maharashtrian,Mumbai,Vegetarian,potato; gram flour; pav,battered potato fritter in bread roll,golden fritter inside pav
+Kanda Poha,Onion Poha,Maharashtrian,Breakfast,Maharashtrian,Maharashtra,Vegetarian,flattened rice; onion; turmeric,tempered flattened rice,fluffy yellow poha with onion
+Sabudana Khichdi,Sago Khichdi,Maharashtrian,Breakfast,Maharashtrian,Maharashtra,Vegetarian,tapioca pearls; peanuts; potato,soaked sago sauteed with seasoning,translucent pearls with crushed peanuts
+Pithla Bhakri,Pitla Bhakri,Maharashtrian,Meal,Maharashtrian,Maharashtra,Vegetarian,gram flour; sorghum flour; spices,gram flour curry served with flatbread,yellow pithla with bhakri
+Kothimbir Vadi,Kothimbir Vade,Maharashtrian,Snack,Maharashtrian,Maharashtra,Vegetarian,coriander; gram flour,steamed coriander batter sliced and fried,green-speckled rectangular bites
+Veg Hakka Noodles,Vegetable Hakka Noodles|Veg Haka Noodles,Indo-Chinese,Noodles,Indo-Chinese,India,Vegetarian,noodles; cabbage; carrot; peppers,stir-fried noodles and vegetables,tangled noodles with colorful vegetables
+Chicken Hakka Noodles,Chkn Hakka Noodles,Indo-Chinese,Noodles,Indo-Chinese,India,Non-vegetarian,noodles; chicken; vegetables,stir-fried noodles with chicken,noodles with chicken strips
+Veg Fried Rice,Vegetable Fried Rice,Indo-Chinese,Rice,Indo-Chinese,India,Vegetarian,rice; mixed vegetables,wok-fried rice and vegetables,separated rice grains with chopped vegetables
+Egg Fried Rice,Fried Rice Egg,Indo-Chinese,Rice,Indo-Chinese,India,Egg,rice; egg; vegetables,wok-fried rice with egg,rice grains with visible egg pieces
+Chicken Fried Rice,Chkn Fried Rice,Indo-Chinese,Rice,Indo-Chinese,India,Non-vegetarian,rice; chicken; vegetables,wok-fried rice with chicken,rice grains and chicken pieces
+Veg Manchurian Gravy,Vegetable Manchurian Gravy,Indo-Chinese,Gravy,Indo-Chinese,India,Vegetarian,mixed vegetables; flour; soy sauce,fried vegetable balls in savory sauce,vegetable balls in dark glossy gravy
+Veg Manchurian Dry,Dry Veg Manchurian,Indo-Chinese,Starter,Indo-Chinese,India,Vegetarian,mixed vegetables; flour; soy sauce,fried vegetable balls tossed in sauce,glazed vegetable balls with little gravy
+Gobi Manchurian,Cauliflower Manchurian,Indo-Chinese,Starter,Indo-Chinese,India,Vegetarian,cauliflower; flour; soy sauce,battered fried florets tossed in sauce,glossy reddish cauliflower florets
+Chilli Paneer,Chili Paneer,Indo-Chinese,Starter,Indo-Chinese,India,Vegetarian,paneer; peppers; onion; sauce,paneer tossed with peppers and sauce,glazed paneer cubes and peppers
+Chilli Chicken,Chili Chicken,Indo-Chinese,Starter,Indo-Chinese,India,Non-vegetarian,chicken; peppers; onion; sauce,fried chicken tossed with peppers,glazed chicken pieces and peppers
+Chicken Biryani,Chkn Biryani|Chicken Biriyani,Biryani and Rice,Biryani,Indian,India,Non-vegetarian,rice; chicken; biryani spices,spiced rice cooked with chicken,aromatic rice with chicken pieces
+Veg Biryani,Vegetable Biryani|Veg Biriyani,Biryani and Rice,Biryani,Indian,India,Vegetarian,rice; mixed vegetables; spices,spiced rice cooked with vegetables,rice with visible vegetables
+Mutton Biryani,Mutton Biriyani,Biryani and Rice,Biryani,Indian,India,Non-vegetarian,rice; mutton; spices,spiced rice cooked with mutton,rice with visible mutton pieces
+Egg Biryani,Anda Biryani|Egg Biriyani,Biryani and Rice,Biryani,Indian,India,Egg,rice; eggs; spices,spiced rice with cooked eggs,biryani rice and boiled eggs
+Hyderabadi Chicken Biryani,Hyderabad Chicken Biryani,Biryani and Rice,Biryani,Hyderabadi,Telangana,Non-vegetarian,rice; chicken; aromatic spices,layered spiced chicken and rice,rice with chicken in layered style
+Donne Chicken Biryani,Chicken Donne Biryani,Biryani and Rice,Biryani,Karnataka,Bengaluru,Non-vegetarian,short-grain rice; chicken; herbs; spices,herb-spiced rice cooked with chicken,greenish rice and chicken traditionally served in leaf bowl
+Jeera Rice,Cumin Rice,Biryani and Rice,Rice,North Indian,India,Vegetarian,rice; cumin,rice cooked with cumin tempering,white rice with cumin seeds
+Curd Rice,Mosaranna|Thayir Sadam,Biryani and Rice,Rice,South Indian,South India,Vegetarian,rice; yogurt; seasoning,cooked rice mixed with yogurt,creamy white rice with tempering
+Lemon Rice,Chitranna|Nimbekayi Chitranna,Biryani and Rice,Rice,South Indian,South India,Vegetarian,rice; lemon; turmeric; seasoning,tempered rice mixed with lemon,yellow rice with mustard seeds
+Veg Pulao,Vegetable Pulao,Biryani and Rice,Rice,Indian,India,Vegetarian,rice; vegetables; spices,rice cooked with seasoned vegetables,fluffy rice with vegetables
+Samosa,Alu Samosa|Aloo Samosa,Street Food,Fried snack,Indian,India,Vegetarian,flour; potato; spices,filled triangular pastry deep-fried,golden triangular samosa
+Pani Puri,Golgappa|Puchka,Street Food,Chaat,Indian,India,Vegetarian,crisp puri; potato; chickpea; spiced water,small hollow puris filled and served with tangy water,crisp shells and spiced water
+Bhel Puri,Bhelpuri,Street Food,Chaat,Indian,India,Vegetarian,puffed rice; sev; chutney,puffed rice tossed with chutneys,colorful crunchy puffed rice mix
+Sev Puri,Sevpuri,Street Food,Chaat,Indian,India,Vegetarian,flat puri; potato; sev; chutney,topped crisp puris,flat puris with chutney and fine sev
+Dahi Puri,Dahipuri,Street Food,Chaat,Indian,India,Vegetarian,puri; potato; yogurt; chutney,filled crisp puris topped with yogurt,small puris with yogurt and chutneys
+Aloo Tikki,Alu Tikki,Street Food,Snack,Indian,India,Vegetarian,potato; spices,seasoned potato patties pan-fried,golden round potato patties
+Veg Steamed Momos,Steamed Veg Momos|Vegetable Steamed Momos,Street Food,Dumplings,Himalayan and Indo-Chinese,India,Vegetarian,flour; mixed vegetables,vegetable-filled dumplings steamed,pale pleated dumplings
+Veg Fried Momos,Fried Veg Momos,Street Food,Dumplings,Himalayan and Indo-Chinese,India,Vegetarian,flour; mixed vegetables,vegetable-filled dumplings fried,golden crisp dumplings
+Chicken Steamed Momos,Steamed Chicken Momos,Street Food,Dumplings,Himalayan and Indo-Chinese,India,Non-vegetarian,flour; chicken,chicken-filled dumplings steamed,pale pleated dumplings
+Chicken Fried Momos,Fried Chicken Momos,Street Food,Dumplings,Himalayan and Indo-Chinese,India,Non-vegetarian,flour; chicken,chicken-filled dumplings fried,golden crisp dumplings
+Veg Burger,Vegetable Burger,Fast Food,Burger,International,International,Vegetarian,bun; vegetable patty; vegetables,vegetable patty assembled in bun,bun sandwich with vegetable patty
+Chicken Burger,Chkn Burger,Fast Food,Burger,International,International,Non-vegetarian,bun; chicken patty; vegetables,chicken patty assembled in bun,bun sandwich with chicken patty
+Margherita Pizza,Margarita Pizza,Fast Food,Pizza,Italian,Italy,Vegetarian,pizza dough; tomato; mozzarella; basil,baked pizza with tomato and cheese,round pizza with melted cheese
+French Fries,Fries|Potato Fries,Fast Food,Side,International,International,Vegetarian,potato; oil,potato sticks fried,golden crisp potato sticks
+Veg Grilled Sandwich,Grilled Veg Sandwich,Fast Food,Sandwich,International,International,Vegetarian,bread; vegetables,vegetable-filled sandwich grilled,toasted sandwich with vegetable filling
+Filter Coffee,South Indian Filter Coffee|Degree Coffee,Beverages,Coffee,South Indian,South India,Vegetarian,coffee; milk,filter-brewed coffee mixed with milk,frothy coffee in metal tumbler
+Masala Chai,Masala Tea,Beverages,Tea,Indian,India,Vegetarian,tea; milk; spices,tea simmered with milk and spices,warm milky tea
+Black Coffee,Plain Black Coffee,Beverages,Coffee,International,International,Vegan,coffee; water,coffee brewed without milk,dark coffee in cup
+Sweet Lassi,Meethi Lassi,Beverages,Dairy drink,Punjabi,Punjab,Vegetarian,yogurt; sugar,yogurt blended with sugar,thick white yogurt drink
+Mango Lassi,Aam Lassi,Beverages,Dairy drink,Indian,India,Vegetarian,yogurt; mango,yogurt blended with mango,yellow creamy drink
+Fresh Lime Soda,Lime Soda,Beverages,Cold drink,Indian,India,Vegan,lime; carbonated water,lime juice mixed with soda,clear fizzy citrus drink
+Gulab Jamun,Gulab Jaman,Desserts,Sweet,Indian,India,Vegetarian,milk solids; sugar syrup,fried milk-solid balls soaked in syrup,dark golden round syrup-soaked sweets
+Rasgulla,Rosogolla|Rasagola,Desserts,Sweet,Bengali and Odia,Eastern India,Vegetarian,chhena; sugar syrup,soft cheese balls cooked in syrup,white spongy round sweets
+Jalebi,Jilebi,Desserts,Sweet,Indian,India,Vegetarian,flour; sugar syrup,batter piped into coils and fried,bright golden syrup-coated spirals
+Rasmalai,Ras Malai,Desserts,Sweet,Indian,India,Vegetarian,chhena; milk; sugar,soft cheese patties soaked in sweet milk,pale patties in creamy milk
+Carrot Halwa,Gajar Halwa|Gajar Ka Halwa,Desserts,Halwa,North Indian,North India,Vegetarian,carrot; milk; sugar; ghee,grated carrots cooked with milk and sugar,orange grated carrot dessert
+Mysore Pak,Mysuru Pak,Desserts,Sweet,Karnataka,Mysuru,Vegetarian,gram flour; ghee; sugar,gram flour cooked with ghee and sugar,golden rectangular sweet
+Kaju Katli,Kaju Barfi,Desserts,Sweet,Indian,India,Vegetarian,cashew; sugar,cashew paste cooked and cut,thin diamond-shaped cashew sweet
+Payasam,,Desserts,Pudding,South Indian,South India,Unknown,milk or coconut milk; grain or pulses,sweet pudding simmered until thick,creamy sweet pudding
+Veg Puff,Vegetable Puff,Bakery,Savory pastry,Indian bakery,India,Vegetarian,puff pastry; vegetables,layered pastry baked with vegetable filling,golden flaky rectangular pastry
+Egg Puff,Anda Puff,Bakery,Savory pastry,Indian bakery,India,Egg,puff pastry; egg; seasoning,layered pastry baked with egg filling,golden flaky pastry with egg filling
+Butter Croissant,Plain Butter Croissant,Bakery,Pastry,French,France,Vegetarian,wheat flour; butter,laminated yeast pastry baked,golden layered crescent pastry
+Chocolate Muffin,Choco Muffin,Bakery,Cake,International,International,Unknown,flour; cocoa; sugar,small cake baked in cup,small domed chocolate cake
+Banana Bread,Banana Loaf,Bakery,Cake,International,International,Unknown,banana; flour; sugar,sweet batter baked in loaf,slices of moist banana loaf
+Penne Arrabbiata,Penne Arrabiata,Continental,Pasta,Italian,Italy,Unknown,penne; tomato; chilli,pasta tossed in spiced tomato sauce,penne coated with red sauce
+Pasta Alfredo,Alfredo Pasta,Continental,Pasta,Italian-American,International,Unknown,pasta; dairy sauce,pasta tossed with creamy sauce,pasta coated in pale creamy sauce
+Grilled Chicken,Chicken Grill,Continental,Main,Continental,International,Non-vegetarian,chicken; seasoning,chicken cooked on grill,grilled chicken with browned marks
+Veg Clear Soup,Vegetable Clear Soup,Continental,Soup,International,International,Vegetarian,vegetables; vegetable broth,vegetables simmered in clear broth,clear light broth with vegetables
+Dhokla,Dhokala,Other Regional,Steamed snack,Gujarati,Gujarat,Vegetarian,fermented rice and lentil batter,batter steamed and tempered,soft square steamed savory cake
+Khaman,Khaman Dhokla,Other Regional,Steamed snack,Gujarati,Gujarat,Vegetarian,gram flour; spices,gram flour batter steamed and tempered,bright yellow soft steamed squares
+Undhiyu,Undhiya,Other Regional,Vegetable,Gujarati,Gujarat,Vegetarian,mixed vegetables; spices,mixed vegetables slow-cooked with seasoning,chunky mixed vegetable dish
+Dal Baati,Daal Baati,Other Regional,Meal,Rajasthani,Rajasthan,Vegetarian,lentils; wheat flour; ghee,baked wheat balls served with dal,round browned baati with lentils
+Litti Chokha,Liti Chokha,Other Regional,Meal,Bihari,Bihar,Vegetarian,wheat flour; sattu; vegetables,stuffed wheat balls baked with mashed vegetables,roasted balls with mashed vegetable side
+Sarson Ka Saag,Sarson Saag,Other Regional,Vegetable,Punjabi,Punjab,Vegetarian,mustard greens; spices,greens cooked and mashed,dark green thick greens
+Makki Ki Roti,Makki Roti,Other Regional,Flatbread,Punjabi,Punjab,Vegetarian,maize flour,maize flatbread griddled,yellow browned flatbread
+Kerala Appam with Stew,Appam Stew,Other Regional,Meal,Kerala,Kerala,Unknown,rice batter; coconut stew,appam served with coconut-based stew,lacy pancake and pale stew
+Fish Curry,Machli Curry,Other Regional,Curry,Indian,India,Non-vegetarian,fish; spices,fish simmered in gravy,fish pieces in spiced curry
+Goan Fish Curry,Goa Fish Curry,Other Regional,Curry,Goan,Goa,Non-vegetarian,fish; coconut; spices,fish simmered in regional curry,fish in orange coconut curry
+Assamese Fish Curry,Assam Fish Curry,Other Regional,Curry,Assamese,Assam,Non-vegetarian,fish; regional souring ingredient,fish cooked in light tangy gravy,fish in light-bodied sour curry

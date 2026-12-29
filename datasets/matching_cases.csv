@@ -1,0 +1,41 @@
+original_name,expected_canonical_name,expected_review,dietary_type,reason
+Masala Dose,Masala Dosa,false,Vegetarian,Regional spelling
+Masala Dosa (1 Pc),Masala Dosa,false,Vegetarian,Declared comparable single-item alias
+Masala Dosa Regular,Masala Dosa,false,Vegetarian,Declared regular alias
+Special Masala Dosa,,true,Unknown,Special preparation unspecified
+Plain Dosa,Plain Dosa,false,Vegetarian,Distinct from masala dosa
+Mysuru Masala Dose,Mysore Masala Dosa,false,Vegetarian,Explicit regional variant
+ಮಸಾಲೆ ದೋಸೆ,Masala Dosa,false,Vegetarian,Curated Kannada alias
+Panner Butter Msl,Paneer Butter Masala,false,Vegetarian,Curated spelling and abbreviation
+Paneer Buter Masala,Paneer Butter Masala,false,Vegetarian,Typo for future fuzzy evaluation
+Paneer Tikka,Paneer Tikka,false,Vegetarian,Dry preparation
+Paneer Tikka Masala,Paneer Tikka Masala,false,Vegetarian,Gravy preparation
+Chkn Biryani,Chicken Biryani,false,Non-vegetarian,Abbreviation
+Veg Biryani,Veg Biryani,false,Vegetarian,Separate dietary identity
+Egg Biryani,Egg Biryani,false,Egg,Separate egg identity
+Hyderabadi Biryani,,true,Unknown,Protein unspecified
+Donne Biryani,,true,Unknown,Protein unspecified
+Chicken Donne Biryani,Donne Chicken Biryani,false,Non-vegetarian,Explicit regional variant
+Veg. Fried Rice,Veg Fried Rice,false,Vegetarian,Punctuation
+Egg Fried Rice,Egg Fried Rice,false,Egg,Separate from vegetable rice
+Butter Naan,Butter Naan,false,Vegetarian,Specific ingredient
+Garlic Naan,Garlic Naan,false,Vegetarian,Specific ingredient
+Naan,,true,Unknown,Variant unspecified
+Veg Fried Momos,Veg Fried Momos,false,Vegetarian,Distinct cooking method
+Veg Steamed Momos,Veg Steamed Momos,false,Vegetarian,Distinct cooking method
+Chicken Momos,,true,Non-vegetarian,Cooking method unspecified
+Fried Momos,,true,Unknown,Filling unspecified
+SPL IDLI,,true,Unknown,Meaning of special requires review
+Idly Sambar,Idli Sambar,false,Vegetarian,Curated alias
+Misal Pao,Misal Pav,false,Vegetarian,Regional spelling
+पाव भाजी,Pav Bhaji,false,Vegetarian,Curated transliteration
+Gulab Jaman,Gulab Jamun,false,Vegetarian,Curated misspelling
+Kanda Poha,Kanda Poha,false,Vegetarian,Distinct onion variety
+Poha,,true,Unknown,Recipe ambiguous
+Chicken Biryani,,true,Vegetarian,Dietary classification conflicts with the name
+Egg Fried Rice,,true,Vegetarian,Dietary conflict should prevent assignment
+Veg Hakka Noodles,Veg Hakka Noodles,false,Vegetarian,Exact identity
+Haka Noodles,,true,Unknown,Dietary identity unspecified
+Filter Coffee,Filter Coffee,false,Vegetarian,Exact identity
+Kheer,,true,Unknown,Pudding base unspecified
+French Fries,French Fries,false,Vegetarian,Exact identity

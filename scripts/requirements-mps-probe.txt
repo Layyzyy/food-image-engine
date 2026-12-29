@@ -1,0 +1,3 @@
+# Initial verified MPS environment. ComfyUI will have its own requirements.
+torch==2.16.0
+numpy==2.5.5

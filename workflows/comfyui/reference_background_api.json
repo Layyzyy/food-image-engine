@@ -1,0 +1,14 @@
+{
+  "1": {"class_type": "LoadImage", "inputs": {"image": "source.png"}},
+  "2": {"class_type": "LoadImageMask", "inputs": {"image": "foreground.png", "channel": "red"}},
+  "3": {"class_type": "LoadImage", "inputs": {"image": "background.png"}},
+  "4": {"class_type": "ImageCompositeMasked", "inputs": {
+    "destination": ["3", 0],
+    "source": ["1", 0],
+    "mask": ["2", 0],
+    "x": 0,
+    "y": 0,
+    "resize_source": false
+  }},
+  "5": {"class_type": "SaveImage", "inputs": {"images": ["4", 0], "filename_prefix": "reference_edits/photo"}}
+}
