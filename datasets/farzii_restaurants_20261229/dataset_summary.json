@@ -22,5 +22,20 @@
     "non-veg": 515,
     "egg": 41,
     "not_stated": 94
+  },
+  "published_4k": {
+    "kind": "source_photo_processed_4k",
+    "files": 864,
+    "restaurants": 22,
+    "longest_side_px": 3840,
+    "quality": 90,
+    "asset_status": {
+      "no_photo": 919,
+      "verified_4k": 864,
+      "source_needs_review": 39,
+      "printed_thumbnail_only": 87
+    },
+    "path": "photos_4k/",
+    "menu_photo_index": "menu_photo_index.csv"
   }
 }
