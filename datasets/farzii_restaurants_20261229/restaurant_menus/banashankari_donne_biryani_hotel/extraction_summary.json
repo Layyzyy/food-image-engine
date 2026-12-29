@@ -1,0 +1,32 @@
+{
+  "restaurant": "Banashankari Donne Biryani Hotel",
+  "restaurant_slug": "banashankari_donne_biryani_hotel",
+  "source_url": "https://www.zomato.com/bangalore/banashankari-donne-biryani-hotel-banashankari-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 8,
+  "menu_count_displayed": 8,
+  "category_count": 2,
+  "photos_listed": 6,
+  "photo_rows_downloaded": 5,
+  "unique_photo_files": 5,
+  "missing_photos": 2,
+  "photo_download_failures": 1,
+  "categories": {
+    "Biryani": 3,
+    "Breads": 5
+  },
+  "dietary_labels": {
+    "non-veg": 7,
+    "veg": 1
+  },
+  "description_status": {
+    "not_listed": 8
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

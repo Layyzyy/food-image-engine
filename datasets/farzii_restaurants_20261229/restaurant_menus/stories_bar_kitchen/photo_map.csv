@@ -1,0 +1,75 @@
+food_name,source_filename,menu_row_id,category
+Thai Green Curry Veg,thai_green_curry_veg_410ed4a6a5e5.avif,stories_bar_kitchen:0002,Mains / Sizzler
+Kaju Masala,kaju_masala_b3f995fc4c01.avif,stories_bar_kitchen:0005,Indian curries
+Aloo Mutter Methi Masala,aloo_mutter_methi_masala_4eabf4eaf4cc.avif,stories_bar_kitchen:0006,Indian curries
+Double Tadke Wali Dal,double_tadke_wali_dal_1874beaeccb1.avif,stories_bar_kitchen:0008,Indian curries
+Dal Makahni,dal_makahni_18caeaca84c1.avif,stories_bar_kitchen:0009,Indian curries
+Sabji Handi,sabji_handi_0daa67acc5fd.avif,stories_bar_kitchen:0011,Indian curries
+Taka Tak Paneer,taka_tak_paneer_00d2656cce7c.avif,stories_bar_kitchen:0013,Indian curries
+Paneer Makhan Masala,paneer_makhan_masala_82b19f6585ab.avif,stories_bar_kitchen:0014,Indian curries
+Kadai Paneer,kadai_paneer_5b7a96367dfd.avif,stories_bar_kitchen:0015,Indian curries
+Kadai Chicken,kadai_chicken_e99e24c58e41.avif,stories_bar_kitchen:0018,Indian curries
+Butter Chicken,butter_chicken_4943eba5c080.avif,stories_bar_kitchen:0020,Indian curries
+Butter Garlic Mushroom,butter_garlic_mushroom_d021a415510b.avif,stories_bar_kitchen:0023,Appetizers
+Bengaluru Famous Belluli Kebab,bengaluru_famous_belluli_kebab_67993fb1e898.avif,stories_bar_kitchen:0024,Appetizers
+Curry Leaf Prawns,curry_leaf_prawns_dfa3ca03706e.avif,stories_bar_kitchen:0025,Appetizers
+Desi 65 Tadka Lollypop,desi_65_tadka_lollypop_070898464336.avif,stories_bar_kitchen:0026,Appetizers
+Dragon Babycorn,dragon_babycorn_27d7fc351d2c.avif,stories_bar_kitchen:0027,Appetizers
+Dragon Chicken,dragon_chicken_31f2e2252d73.avif,stories_bar_kitchen:0028,Appetizers
+Khathe Meethe Baby Corn,khathe_meethe_baby_corn_e7c0c4896aff.jpg,stories_bar_kitchen:0029,Appetizers
+Madras Curry Onion Rings,madras_curry_onion_rings_023712a9c6e6.avif,stories_bar_kitchen:0030,Appetizers
+Mushroom Pepper Fry,mushroom_pepper_fry_33902e6fa524.avif,stories_bar_kitchen:0031,Appetizers
+Paneer Chilli Dry,paneer_chilli_dry_fba6db4d686e.avif,stories_bar_kitchen:0032,Appetizers
+Paneer Papdi Roll,paneer_papdi_roll_e12be9b44669.avif,stories_bar_kitchen:0033,Appetizers
+Paneer Pepper Fry,paneer_pepper_fry_fbaee7e73948.avif,stories_bar_kitchen:0034,Appetizers
+Tangra Mushroom Chilli,tangra_mushroom_chilli_536e0e2a01f4.avif,stories_bar_kitchen:0036,Appetizers
+Ghee Roast Chicken,ghee_roast_chicken_f611fcc549c0.avif,stories_bar_kitchen:0037,Appetizers
+Andhra Chilli Chicken,andhra_chilli_chicken_31ecbada2139.avif,stories_bar_kitchen:0038,Appetizers
+Chicken Pepper Fry,chicken_pepper_fry_dd530779bfba.avif,stories_bar_kitchen:0039,Appetizers
+Peri Peri Chicken Lollipop,peri_peri_chicken_lollipop_694ac780f840.avif,stories_bar_kitchen:0040,Appetizers
+Mutton Ghee Roast,mutton_ghee_roast_6ad366c569f4.avif,stories_bar_kitchen:0041,Appetizers
+Naidu'S Mutton Pepper Fry,naidu_s_mutton_pepper_fry_edb85cc91114.avif,stories_bar_kitchen:0042,Appetizers
+Prawns Ghee Roast,prawns_ghee_roast_ff94298075da.webp,stories_bar_kitchen:0044,Appetizers
+Mushroom Ghee Roast,mushroom_ghee_roast_63a3cde86371.avif,stories_bar_kitchen:0045,Appetizers
+Paneer Ghee Roast,paneer_ghee_roast_3e1a81b5445b.avif,stories_bar_kitchen:0046,Appetizers
+Peri Peri Paneer Pizza,peri_peri_paneer_pizza_6e2930868125.avif,stories_bar_kitchen:0060,Pizza & Pasta
+Veg Delight Pizza,veg_delight_pizza_e6fe5de6d451.webp,stories_bar_kitchen:0061,Pizza & Pasta
+Classic Margarita Pizza,classic_margarita_pizza_fd7c3f9e1807.avif,stories_bar_kitchen:0062,Pizza & Pasta
+Peri Peri Chicken Pizza,peri_peri_chicken_pizza_1e40c08fcab6.avif,stories_bar_kitchen:0063,Pizza & Pasta
+Classic Alfredo Sauce Pasta,classic_alfredo_sauce_pasta_a169a1c54b88.avif,stories_bar_kitchen:0064,Pizza & Pasta
+Mac N Cheese Pasta,mac_n_cheese_pasta_7aefda1178f3.jpg,stories_bar_kitchen:0065,Pizza & Pasta
+Pesto Mesto Sauce Pasta,pesto_mesto_sauce_pasta_8c5f20590657.avif,stories_bar_kitchen:0066,Pizza & Pasta
+Arabiata Sauce Pasta,arabiata_sauce_pasta_16976ea2c29b.avif,stories_bar_kitchen:0067,Pizza & Pasta
+Pommo Rose Sauce Pasta,pommo_rose_sauce_pasta_d6c740c31852.avif,stories_bar_kitchen:0068,Pizza & Pasta
+Creamy Mushroom Sauce,creamy_mushroom_sauce_fcff46062156.avif,stories_bar_kitchen:0069,Pizza & Pasta
+Caesar Salad Chicken,caesar_salad_chicken_ae3005b82af5.jpg,stories_bar_kitchen:0070,Soups & Salads
+Caesar Salad Veg,caesar_salad_veg_64f860a16ee0.jpg,stories_bar_kitchen:0071,Soups & Salads
+Garden Green Salad,garden_green_salad_d5bcf3ce586b.jpg,stories_bar_kitchen:0072,Soups & Salads
+Gooey Brownies,gooey_brownies_342787c8d206.jpg,stories_bar_kitchen:0075,Desserts
+Chilli Cheese Toast,chilli_cheese_toast_b90daff57fd9.jpg,stories_bar_kitchen:0077,Small Bites
+Kerala Street Fried Chicken,kerala_street_fried_chicken_01b8ad36723c.jpg,stories_bar_kitchen:0078,Small Bites
+Masala Cashew Crispy,masala_cashew_crispy_d03827a20c7a.avif,stories_bar_kitchen:0079,Small Bites
+Masala Scrambled Egg,masala_scrambled_egg_50409eb7b518.avif,stories_bar_kitchen:0080,Small Bites
+French Fries Dusted,french_fries_dusted_36ae2460eb2d.avif,stories_bar_kitchen:0082,Small Bites
+Egg Chilli,egg_chilli_8bc4997e1ca2.avif,stories_bar_kitchen:0083,Small Bites
+Anda Bhaji,anda_bhaji_f524cbb58ae5.avif,stories_bar_kitchen:0084,Small Bites
+Chicken Tender,chicken_tender_83faeca0d6e4.avif,stories_bar_kitchen:0085,Small Bites
+French Fries Melted,french_fries_melted_9d01cf42189d.avif,stories_bar_kitchen:0087,Small Bites
+French Fries Loaded,french_fries_loaded_ba6f4902d666.avif,stories_bar_kitchen:0088,Small Bites
+Honey Mirchi Potatoes,honey_mirchi_potatoes_aec903e6e97c.jpg,stories_bar_kitchen:0089,Small Bites
+Naughty Nutties Mix,naughty_nutties_mix_5befa0337f2f.avif,stories_bar_kitchen:0090,Small Bites
+Peanut Chat,peanut_chat_c0f8caa9c265.avif,stories_bar_kitchen:0091,Small Bites
+Cheese Fingers,cheese_fingers_d8662b42da71.avif,stories_bar_kitchen:0092,Small Bites
+Home Made Nachos,home_made_nachos_f19648e32a13.jpg,stories_bar_kitchen:0093,Small Bites
+Ghee Rice,ghee_rice_96e6d6d38e22.avif,stories_bar_kitchen:0094,Staples
+Jeera Rice,jeera_rice_3239452a8f47.avif,stories_bar_kitchen:0099,Staples
+Dal Kichadi,dal_kichadi_2b63ee3ca140.avif,stories_bar_kitchen:0100,Staples
+Curd Rice,curd_rice_3661c0bb6bcb.avif,stories_bar_kitchen:0101,Staples
+Vegetable Dum Biryani,vegetable_dum_biryani_70f886625d77.avif,stories_bar_kitchen:0102,Staples
+Burnt Garlic Fried Rice,burnt_garlic_fried_rice_26f3c4547ec7.avif,stories_bar_kitchen:0103,Staples
+Veg Hakka Noodles,veg_hakka_noodles_85099283f9a8.avif,stories_bar_kitchen:0104,Staples
+Schezwan Fried Rice,schezwan_fried_rice_1bd1115c0418.avif,stories_bar_kitchen:0105,Staples
+Schezwan Noodles,schezwan_noodles_512da63bb360.avif,stories_bar_kitchen:0106,Staples
+Cantonese Noodles,cantonese_noodles_934c0206442d.avif,stories_bar_kitchen:0108,Staples
+Double Egg Biryani,double_egg_biryani_719c6ef8eb5b.avif,stories_bar_kitchen:0109,Staples
+Murgh Dum Biryani,murgh_dum_biryani_d92ecfee39b5.avif,stories_bar_kitchen:0110,Staples

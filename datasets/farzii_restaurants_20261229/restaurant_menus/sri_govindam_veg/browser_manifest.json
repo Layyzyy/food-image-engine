@@ -1,0 +1,35 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/sri-govindam-veg-1-kengeri-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "2_idly_1_vada_a9f22296eceb.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_govindam_veg/source_photos/2_idly_1_vada_a9f22296eceb.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9fe/f1092a8aee52604fca8ab321b90ac9fe.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a9f22296ecebc8690384b2772479d759c59b34e7e80c669d5ee65d40fc41026c",
+      "file_size": 2851,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "2 Idly 1 Vada"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "rava_idly_1_nos_61b4ae793c12.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_govindam_veg/source_photos/rava_idly_1_nos_61b4ae793c12.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8d0/4c28e02a5c75c3ce4a1c4b421860f8d0.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "61b4ae793c1276f969b316ea888ca0518afa47cf7d5e6dd9ced7df9ccef22fcb",
+      "file_size": 3096,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Rava Idly 1 Nos"
+      ]
+    }
+  ],
+  "errors": []
+}

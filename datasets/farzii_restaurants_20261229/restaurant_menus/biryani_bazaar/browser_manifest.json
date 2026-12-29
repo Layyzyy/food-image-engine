@@ -1,0 +1,259 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/biryani-bazaar-btm-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "hyderabadi_chicken_dum_biryani_efd14e5422ab.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/hyderabadi_chicken_dum_biryani_efd14e5422ab.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/896/f4ab5786950d1247c7827d3b243bf896.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "efd14e5422ab4b2143c418fff471929ad9419b30974942e605ec4c9c68ee536f",
+      "file_size": 3730,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Hyderabadi Chicken Dum Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kolkata_chicken_biryani_0ace764dc24a.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/kolkata_chicken_biryani_0ace764dc24a.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/19a/d93b080bb7fe0fa9c2c077108c49719a.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "0ace764dc24a54e566ffe786c7859e33dc573623372b7c12d9f43a32c41c3980",
+      "file_size": 4036,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kolkata Chicken Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_biryani_52d0aebae72e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/mutton_biryani_52d0aebae72e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/eb9/381a881f9cebe490c42f628d72466eb9.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "52d0aebae72e0c8d6a50a46c9b2918e687d1905eaaf6c0d7bdcd11fec5f24cc1",
+      "file_size": 3481,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_combo_c0280c833c3f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/chicken_combo_c0280c833c3f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/389/7775f19bad802d7fb1db655fbbcab389.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c0280c833c3f990d4d8f535cc0032ae46923258b512fbf6d1bd125531a34170f",
+      "file_size": 3700,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Combo"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "butter_chicken_combo_156261ad288b.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/butter_chicken_combo_156261ad288b.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/23b/94031ff0d113d0c55873abd318dfe23b.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "156261ad288bbbce6a666da5006d1a925f744254bb1e9b559de6d0d313a982c3",
+      "file_size": 4943,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Butter Chicken Combo"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_chicken_573e980c1fb3.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/tandoori_chicken_573e980c1fb3.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/204/faa9376b2050cca4c1c8713ab0d07204.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "573e980c1fb32e761bf6cc81095bc640f1853ee0d235412dde602d9cf71be6f5",
+      "file_size": 5859,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "boneless_chicken_hariyali_kabab_6_pieces_01f28d26c18c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/boneless_chicken_hariyali_kabab_6_pieces_01f28d26c18c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ac1/b1bba79e62ce1107847d8babdc144ac1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "01f28d26c18c7c8c379da78c82df045eeb6b688526128a2575200fdd58191adc",
+      "file_size": 2299,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Boneless Chicken Hariyali Kabab [6 Pieces]"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_butter_masala_92dc57908d94.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/paneer_butter_masala_92dc57908d94.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/464/9ecad009408b713e726c5f9b280b3464.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "92dc57908d94e95d5763eabebe4ead11bb7f869d18ad079e37c62e5395ac7f42",
+      "file_size": 3000,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Butter Masala"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_kassa_fc8c39b519db.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/chicken_kassa_fc8c39b519db.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/232/aefb3ae47efda77074e8559d791a8232.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fc8c39b519db2a3df190881b2309c4c2382009fa9ab0ea17afb4a3b8efa4225d",
+      "file_size": 2369,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Kassa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_kassa_76f13c3e3e28.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/mutton_kassa_76f13c3e3e28.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/272/012ac61f82575be46a412444dd873272.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "76f13c3e3e28fb920ce7b7956adbf00101a39ba053bc6826e99de9d1d3c6e8d7",
+      "file_size": 2232,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Kassa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_roti_791a6c290873.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/tandoori_roti_791a6c290873.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/286/a0a2ea2bafa10368293f159eb96b9286.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "791a6c2908736a7f6f90e326602646afbe580fc575800a3fe9fe45cdb0ea69f4",
+      "file_size": 4908,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Roti"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "butter_naan_a9f5c2233fe4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/butter_naan_a9f5c2233fe4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5e5/d8a0c4d3fa3cafbda73d28c999de45e5.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a9f5c2233fe494cd6d296383122141f3769350effe25708ea6b449d0a4665457",
+      "file_size": 2495,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Butter Naan"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kulcha_8d7432524d47.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/kulcha_8d7432524d47.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c39/af020ee3aec24882399b3c0378174c39.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8d7432524d47bb011b1a69d9cd1120ecf3b030959572b4ae2507ffca62cc2652",
+      "file_size": 3474,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kulcha"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "jeera_rice_c9d5e9b67ea8.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/jeera_rice_c9d5e9b67ea8.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/50c/f6a14f573091650e6fa9987161fc850c.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "c9d5e9b67ea8ee9aec2b3ca19bd211b1814bd6ea56953cf3f2676679c807e17e",
+      "file_size": 4631,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Jeera Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "steamed_rice_9c18fba2b3b5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/steamed_rice_9c18fba2b3b5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7af/72f599cc74c298076c44c4a0196417af.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9c18fba2b3b5cdd4a7ad731f23f43651a29014b5bcb6cb91a654fcb8941673c8",
+      "file_size": 2299,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Steamed Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_65_26b71178341a.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/paneer_65_26b71178341a.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b32/2a78803c6f9b2022cdd7055189a12b32.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "26b71178341ab0717ef574ecfd13cef730462c2841116549758319c6729a7e94",
+      "file_size": 6525,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer 65"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chilli_chicken_ce3d02f9b101.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/chilli_chicken_ce3d02f9b101.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0a1/465187cc3c01c4c498f0db2721c330a1.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ce3d02f9b101c6ea792641a6160204dd153fddb0465b7c1064620defe8ca065f",
+      "file_size": 3422,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_lollipop_6_pieces_cefa82541aa4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/biryani_bazaar/source_photos/chicken_lollipop_6_pieces_cefa82541aa4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c3a/d2c2099970351b6a7dc3f6cc85a77c3a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "cefa82541aa4dbef3154b972c0c046fdf285a247b101bdb9458cfbdac2ba96bf",
+      "file_size": 2588,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Lollipop [6 Pieces]"
+      ]
+    }
+  ],
+  "errors": []
+}

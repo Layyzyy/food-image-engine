@@ -1,0 +1,24 @@
+restaurant_name,restaurant_slug,source_type,menu_rows,individual_photo_rows_downloaded,individual_photo_rows_pending_download,online_menu_items_without_photo,printed_menu_items_with_embedded_photo,printed_menu_items_without_embedded_photo,printed_pages,alternate_menu_rows,dietary_label_not_stated,status
+House Of Vadapav,house_of_vadapav,online_order_page,56,20,0,36,0,0,0,0,0,menu_extracted
+Hotel Kengeri Navayuga,hotel_kengeri_navayuga,online_order_page,17,16,0,1,0,0,0,0,0,menu_extracted
+Biryani Bazaar,biryani_bazaar,online_order_page,85,18,0,67,0,0,0,0,0,menu_extracted
+Snack Hub,snack_hub,online_order_page,89,4,0,85,0,0,0,0,0,menu_extracted
+Nammane Coffee,nammane_coffee,online_order_page,57,0,0,57,0,0,0,0,0,menu_extracted
+Ayodhya Upachar,ayodhya_upachar,online_order_page,151,146,4,1,0,0,0,0,0,menu_extracted_photo_download_pending
+Legacy Brewing Company,legacy_brewing_company,online_order_page,213,175,3,35,0,0,0,0,0,menu_extracted_photo_download_pending
+The Bangalore Grills And More,the_bangalore_grills_and_more,online_order_page,17,10,2,5,0,0,0,0,0,menu_extracted_photo_download_pending
+Pizza Bake House,pizza_bake_house,online_order_page,92,47,4,41,0,0,0,0,0,menu_extracted_photo_download_pending
+Basaveshwara Food Corner,basaveshwara_food_corner,online_order_page,21,4,2,15,0,0,0,0,0,menu_extracted_photo_download_pending
+Rajanna Miltry Hotel,rajanna_miltry_hotel,online_order_page,32,3,0,29,0,0,0,0,0,menu_extracted
+Cake World Cakes Cafe N Resto,cake_world,online_order_page,221,0,0,221,0,0,0,0,0,menu_extracted
+Aaliyah Cafe,aaliyah_cafe,online_order_page,39,35,1,3,0,0,0,0,0,menu_extracted_photo_download_pending
+Brindavana Cafe,brindavana_cafe,online_order_page,48,42,0,6,0,0,0,0,0,menu_extracted
+Sri Govindam Veg,sri_govindam_veg,online_order_page,66,2,1,63,0,0,0,0,0,menu_extracted_photo_download_pending
+Café Down The Alley,cafe_down_the_alley,online_order_page,104,44,2,58,0,0,0,0,0,menu_extracted_photo_download_pending
+Hotel RK Family Restaurant,hotel_rk_family_restaurant,online_order_page,178,125,6,47,0,0,0,0,0,menu_extracted_photo_download_pending
+Stories Bar & Kitchen,stories_bar_kitchen,online_order_page,110,74,0,36,0,0,0,0,0,menu_extracted
+Nammura Upachara,nammura_upachara,online_order_page,77,33,1,43,0,0,0,0,0,menu_extracted_photo_download_pending
+Banashankari Donne Biryani Hotel,banashankari_donne_biryani_hotel,online_order_page,8,5,1,2,0,0,0,0,0,menu_extracted_photo_download_pending
+Grill House,grill_house,printed_menu,5,0,0,0,0,5,1,0,1,printed_menu_verify_prices
+Wok On Roll,wok_on_roll,printed_menu,79,0,0,0,0,79,5,82,0,printed_menu_verify_prices
+D Rooftop Dhaba,d_rooftop_dhaba,printed_menu,109,0,0,0,87,22,6,0,93,printed_menu_verify_prices

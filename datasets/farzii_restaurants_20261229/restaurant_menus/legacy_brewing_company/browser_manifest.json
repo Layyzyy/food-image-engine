@@ -1,0 +1,2444 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/legacy-brewing-company-1-rajarajeshwari-nagar-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "golden_parmesan_paneer_c33ed8cb2bcf.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/golden_parmesan_paneer_c33ed8cb2bcf.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/04b/708f78d4c4b1833dcc890e376917704b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c33ed8cb2bcf766d4abe27248550b1d83ed6c3eaab7755877cd8c9a39f0458ab",
+      "file_size": 1299,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Golden Parmesan Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "frosted_citrus_salad_9238fb31c034.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/frosted_citrus_salad_9238fb31c034.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5df/654797d5a8430465afa29e928b6075df.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9238fb31c034e79760719719f1b623935e27b321e2c0847204a9ed7b78ea1874",
+      "file_size": 1898,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Frosted Citrus Salad"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "yuletide_mushroom_parcels_7e2c37d9bfd5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/yuletide_mushroom_parcels_7e2c37d9bfd5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bd8/83d004ad79e7c0e86ed1724e2172fbd8.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7e2c37d9bfd5cdbd9923322a2a283123ecd63f5417a645b1f65552922dba1473",
+      "file_size": 1774,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Yuletide Mushroom Parcels"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "winter_orange_chicken_9dbde4cb6bef.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/winter_orange_chicken_9dbde4cb6bef.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d10/6cd34ea48fa5a3b17e8d3a32e4a4ed10.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9dbde4cb6bef959690386300895208bcc834b6ca7c7ce4bd2293931846fea087",
+      "file_size": 2104,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Winter Orange Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "scarlet_prawns_748fa7d77c30.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/scarlet_prawns_748fa7d77c30.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/08d/1f1783d4b63473785b585b5a1e9e408d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "748fa7d77c308c60458c0a7797151006d8f06b138e599b82913a71598dab1494",
+      "file_size": 2075,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Scarlet Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "christmas_star_pizza_veg_56776e877404.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/christmas_star_pizza_veg_56776e877404.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e9c/959e340d80db2e95af8727bb2ac44e9c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "56776e87740473a9c23a6d5acfcdce1a4bfb5eb09fee9fb019db14a122c79d13",
+      "file_size": 2077,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Christmas Star Pizza Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "crispy_chilli_corn_348c882c2a4b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/crispy_chilli_corn_348c882c2a4b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5dd/6541b2265e84cfb29631209a6e5bc5dd.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "348c882c2a4be9d3e5ff19dedf171a7d4ea704224004e262996969e2b004caf6",
+      "file_size": 1942,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Crispy Chilli Corn"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "loaded_nachos_394ffcf96f14.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/loaded_nachos_394ffcf96f14.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c6d/3baf2d090d1458bc42db53e9df4dfc6d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "394ffcf96f144993e71682847cec0ea82a6313437cff6585ebb0d53fdd5e8709",
+      "file_size": 2203,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Loaded Nachos"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "christmas_star_pizza_chicken_2961354ca33a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/christmas_star_pizza_chicken_2961354ca33a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bd7/f79d9b5fe4020e3d48315be605489bd7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2961354ca33a36c99553d4b86382801937adce27aa2589141e46689e4c7126ec",
+      "file_size": 1850,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Christmas Star Pizza Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "crispy_chicken_pops_fea668505e2b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/crispy_chicken_pops_fea668505e2b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/641/4b813703e1c46580dd57507caf278641.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fea668505e2b56ddae06e485bae6ce0ce3b5f3d66aa5efef71d8af652b25559b",
+      "file_size": 1839,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Crispy Chicken Pops"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "bang_bang_potato_39258cd6fdb5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/bang_bang_potato_39258cd6fdb5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/160/3df737c3c76cecab6d36bf8781261160.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "39258cd6fdb501927f981bfa04b5a07caf90d9ef989c91e1e08602c2fe2efe3d",
+      "file_size": 2631,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Bang Bang Potato"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "loaded_nachos_chicken_006a86e0114f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/loaded_nachos_chicken_006a86e0114f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7d5/1cef753d35d0fc28b25c975f5c41f7d5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "006a86e0114ff6b82461b7bee487bd2e4a67c6dd48c0443ee66a43ebdfa6100d",
+      "file_size": 2419,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Loaded Nachos Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "onion_ring_5010c80644ac.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/onion_ring_5010c80644ac.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dfb/82ddf1667348ec95ffd5b75699684dfb.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5010c80644aca13b8e583e114f15b6bcb493e37a856ac615a090afae37ba9762",
+      "file_size": 2561,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Onion Ring"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ghee_roast_egg_9624f21502a0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/ghee_roast_egg_9624f21502a0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/742/7aa8eee273291c0f28557f1f64f54742.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9624f21502a0fda0d63d872dbe732e63a379232f42216080bc6e53f1913d6035",
+      "file_size": 2112,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ghee Roast Egg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chilli_pepper_egg_6a6b5fedc18c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chilli_pepper_egg_6a6b5fedc18c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/386/ffa2b817d0545a5a6b9183442bbb7386.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6a6b5fedc18c42d024a7774bd6f6d54a6301eecdd791f6b4a324b95c3d4d5fd4",
+      "file_size": 1897,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Pepper Egg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "lisbon_fish_finger_f07d50d18c67.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/lisbon_fish_finger_f07d50d18c67.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f74/dc4e247032c8d73cd500d1d337ad2f74.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f07d50d18c673a15310687d6c508a6c26792e89406f31c835620cdf9ce55c961",
+      "file_size": 1883,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Lisbon Fish Finger"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kodi_chips_97c6fdcc74aa.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/kodi_chips_97c6fdcc74aa.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/51d/935c5e82d3cf22d141bfcb743092151d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "97c6fdcc74aa4d0bd8487ad443a2049ee7c30ad3f0b70f7aaf892435c354d2f5",
+      "file_size": 3307,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kodi Chips"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "woak_tossed_egg_chilli_18623e4347c0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/woak_tossed_egg_chilli_18623e4347c0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/242/c8a02c4e370cbd803a9bd09832c66242.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "18623e4347c02829ccb1bdf940f04c776e2491d1ac6832161cece67bce8bbefa",
+      "file_size": 2893,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Woak Tossed Egg Chilli"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chutney_podi_peanut_masala_5c362dd4bc78.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chutney_podi_peanut_masala_5c362dd4bc78.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/50b/2411812fae7f164be0ab3011612c050b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5c362dd4bc7873d50244c57943b5677695193a4eca522a19a116f36c196edfac",
+      "file_size": 1536,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chutney Podi Peanut Masala"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "peri_peri_fries_e5f42f11da49.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/peri_peri_fries_e5f42f11da49.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/860/47ee110a951b2a2e3b9fee97e9299860.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e5f42f11da4945e72c5d5c3075e8c12158e73ff14c855365b1971b953a15b418",
+      "file_size": 2368,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Peri Peri Fries"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "french_fries_83eb7adbb0b5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/french_fries_83eb7adbb0b5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/4bf/0130bd63d6a00a8ea2b3eb7a72ee94bf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "83eb7adbb0b5400ab2ed33fe72a7eba4266e0c5f65aaef28d916571d051f8e6c",
+      "file_size": 2260,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "French Fries"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "classic_tuscan_tomato_c75cce7bf582.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/classic_tuscan_tomato_c75cce7bf582.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/6ae/87712fecf16c900bc5349562ec5be6ae.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c75cce7bf5824501d5e7ee5f9110a7fd831c0346970127b74ebc4b0d8d859cc3",
+      "file_size": 1761,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Classic Tuscan Tomato"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "manchow_veg_00025d24c98b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/manchow_veg_00025d24c98b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/4f9/78f840a51224761d2df1153b35b614f9.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "00025d24c98baca604f51431b01025b66eb5a36790ddf960a328f94ebe3b93ce",
+      "file_size": 1792,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Manchow Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cream_of_mushroom_truffle_85ca418fe4c3.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/cream_of_mushroom_truffle_85ca418fe4c3.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d8f/e0c183fa22ef03e669359c7512912d8f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "85ca418fe4c3e6aa654aad9e257fcbe0c37031ddd76939dd5e99c36a0ae717da",
+      "file_size": 1742,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cream Of Mushroom Truffle"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "drumstick_soup_ddda0baa3505.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/drumstick_soup_ddda0baa3505.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f65/1a11c541286127624dc48bca7e5caf65.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ddda0baa35054651b3995417ac49436cf553eb100c5ff4b9b34a5ccbce2bf5d5",
+      "file_size": 1632,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Drumstick Soup"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "manchow_chicken_59e112db9344.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/manchow_chicken_59e112db9344.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3a1/d1fbe94b95ecb860ba8eae6974c5d3a1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "59e112db934448f48667273a17c2baa4f30ebf57e0f1342efba9fff6fc0f71af",
+      "file_size": 1340,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Manchow Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "raw_mango_papaya_salad_1f3f724b61af.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/raw_mango_papaya_salad_1f3f724b61af.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ff8/497162527e34f9903b8d8644a7714ff8.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1f3f724b61af688dc65dfb1f3bd28961628ab5fad44c8002f8da10fe19ab3937",
+      "file_size": 1496,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Raw Mango & Papaya Salad"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "watermelon_mint_feta_c56a06e2409f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/watermelon_mint_feta_c56a06e2409f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/631/a4198438943f05e3aaa86c31d1f5c631.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c56a06e2409f9c98b14281bfb1dac7e7c6bd3c353f3d2c14f5c758aeb19c064a",
+      "file_size": 2690,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Watermelon Mint Feta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "sprouts_cucumber_avocado_d675d51659d3.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/sprouts_cucumber_avocado_d675d51659d3.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7d9/79a78c63bc6c475b561f137532da67d9.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d675d51659d3cd95346f56c7757cda3ff73aea546d1db73347435e546a0039a1",
+      "file_size": 2281,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Sprouts, Cucumber & Avocado"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_cherry_pineapple_50116e221df3.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/cheese_cherry_pineapple_50116e221df3.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/49f/fa55475c238ee8dbf37ae29772c2d49f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "50116e221df39f47a0379fc9eb9ee04e9c5e0bde2c6b47596aff3d9d562fa1f4",
+      "file_size": 2057,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Cherry Pineapple"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mexican_corn_salad_veg_40afd2bf9ae2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/mexican_corn_salad_veg_40afd2bf9ae2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/164/4c5cc587964986fbc8f9a53fcc306164.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "40afd2bf9ae2925dbe4cf63aa47cea9a98a9f5839938de77205d4332d36ad6f0",
+      "file_size": 1668,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mexican Corn Salad Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mexican_corn_salad_chicken_f695f649038e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/mexican_corn_salad_chicken_f695f649038e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/852/c2fc6d0321647e1c422eb6b6c1e92852.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f695f649038e9d6910fabe1b273e5a88af849a31e15e13ca5e447550bdf06fbe",
+      "file_size": 1693,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mexican Corn Salad Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "caesar_veg_532780b30f9c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/caesar_veg_532780b30f9c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/13a/597602dd983725c49f91da83580ea13a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "532780b30f9cf0a48ca35442ff23b52684541bff54dc6106a7b59b5dacd4cd0e",
+      "file_size": 2256,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Caesar Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "caesar_chicken_805e4c979a53.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/caesar_chicken_805e4c979a53.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f70/7f28b946756a29c60e7d324e4f3eef70.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "805e4c979a536e3c8943c22a2876704ec659ca6ad670e189ea228e417a8abc3d",
+      "file_size": 1599,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Caesar Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "fresh_cut_fruits_824fe43626f2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/fresh_cut_fruits_824fe43626f2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e54/56ce7b9951907e105c264e5b47d7ce54.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "824fe43626f20f405bd362c53df7028297ea66579f836c9e6f1b08faf7850aaf",
+      "file_size": 2096,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Fresh Cut Fruits"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "greek_garden_chicken_73fa8ecb93a0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/greek_garden_chicken_73fa8ecb93a0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bba/7b8d5b5bbaf9ad2e361f28b47d0e6bba.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "73fa8ecb93a002e842f31e6e3f13fc937a5bd976b697a6434b5e48f6469a01bb",
+      "file_size": 2430,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Greek Garden Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "greek_garden_veg_306183e2fc0d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/greek_garden_veg_306183e2fc0d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c45/a2624a4d01658c8bf734f2ba1239bc45.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "306183e2fc0d854fbf81a4d556e80b02d05b7b5f956f8422f4a085166d5c53c0",
+      "file_size": 2351,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Greek Garden Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "green_salad_c14997b3b1a8.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/green_salad_c14997b3b1a8.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dda/98cf6e88934f38f4b2023363e0f3fdda.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c14997b3b1a81fda15509185daede100515d02c3dac01c08870d9c3b57797e06",
+      "file_size": 2290,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Green Salad"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "garden_harvest_pizza_ef92f09a1805.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/garden_harvest_pizza_ef92f09a1805.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b35/253d6c3a19db4b9b4f195eb410c03b35.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ef92f09a1805442595fc5efc26be503e539de71760d2c235ef7f7a96006f01d4",
+      "file_size": 2872,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Garden Harvest Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "truffle_whisper_pizza_258d3ebc4856.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/truffle_whisper_pizza_258d3ebc4856.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/84e/6e03bfec3780cb9d235598729a8dd84e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "258d3ebc485611cbb2a9bae9c9e4d42f49b24c8b92401253db7e25f23f66c4e8",
+      "file_size": 3132,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Truffle Whisper Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "margherita_pizza_d63414351964.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/margherita_pizza_d63414351964.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0b3/f75f455738872a5d8f6c266d469f70b3.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d63414351964199ebc2f976edd636cbcea75964374a0221d2aaf068f9ca06d78",
+      "file_size": 2543,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Margherita Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_tikka_pizza_2716d43854dc.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chicken_tikka_pizza_2716d43854dc.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3cd/76e878ceb0245af13a30fe1d3a44c3cd.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2716d43854dc142d903933492259f610a3f646eced346b2dd64f3141e8e371bb",
+      "file_size": 3142,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Tikka Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "green_goddess_chicken_pizza_e30955ffb34e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/green_goddess_chicken_pizza_e30955ffb34e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a89/f4f466943ab9aa6bcc513690bef97a89.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e30955ffb34e7f4553c0906613f50f1d9e44a18874efbc27cc742ae27b4ffed1",
+      "file_size": 2826,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Green Goddess Chicken Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_affair_pizza_0e7ed3988c5d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/cheese_affair_pizza_0e7ed3988c5d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5c1/a73ed5ea0452430cf8bb213ae61aa5c1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0e7ed3988c5d6e1d6b556efee01e10946b7a034633b9f4146aa8b59d71dc7d43",
+      "file_size": 3072,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Affair Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pesto_paneer_pizza_2b4be11ef107.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pesto_paneer_pizza_2b4be11ef107.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9d9/063e78f925e97d914fd46c49a037e9d9.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2b4be11ef107ad1501136789962519fbce0a2b5fbcac2e17e130d413555bee8e",
+      "file_size": 3018,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pesto Paneer Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ppp_pesto_pizza_pasta_3ba66a9cc8be.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/ppp_pesto_pizza_pasta_3ba66a9cc8be.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/6d4/29d0c58cf1a262cfaa385cbdbb98e6d4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3ba66a9cc8be34ebe20c2027a25c61d182a1ebfdb027126082dc617f94584e29",
+      "file_size": 1893,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ppp Pesto Pizza Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pollo_piccante_pizza_b226677776c6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pollo_piccante_pizza_b226677776c6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e39/9dfa7d25fa4070f246dcb1adf9b71e39.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b226677776c61138900f5af2cfcac85dc062d05eef347e24f11e18920f665374",
+      "file_size": 3429,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pollo Piccante Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "fire_kiss_pizza_39667ffc17eb.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/fire_kiss_pizza_39667ffc17eb.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b64/14460b3c63bfbfe68976a675aa941b64.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "39667ffc17eb6f9628f0ac36d5110b2d962acd2d8b9199d2afd5fee2464f7aec",
+      "file_size": 2866,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Fire Kiss Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pepper_dry_chicken_362c55ec0d2e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pepper_dry_chicken_362c55ec0d2e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ec9/46cadf4e8f4d345d42dcb1e9788b1ec9.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "362c55ec0d2e47d8479937695a75d82a6b5dd24a05098876a9f00ca7173803ae",
+      "file_size": 1983,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pepper Dry Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ghee_roast_chicken_284e33772495.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/ghee_roast_chicken_284e33772495.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f15/f13260d02c4ae6387a508a754226bf15.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "284e337724954353b29dcc7b35b815422cf1eab08045596b0d55e2e153c7d410",
+      "file_size": 3315,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ghee Roast Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "banana_flower_cutlet_26deeccebe5f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/banana_flower_cutlet_26deeccebe5f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7a5/820ef3544ab113d31e3e8f934ce317a5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "26deeccebe5ff07b657aa2856843ddc0d99b736100a93957751937f6c29686e5",
+      "file_size": 2755,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Banana Flower Cutlet"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "andhra_chilli_paneer_9e7fd81cebae.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/andhra_chilli_paneer_9e7fd81cebae.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9eb/0f933e1983b01aba3042eca9370c69eb.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9e7fd81cebae7b58631da000273f91b58d9cd6d83b2783ff06ace03577c64889",
+      "file_size": 2496,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Andhra Chilli Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kodava_chilli_pork_52ceff0f1980.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/kodava_chilli_pork_52ceff0f1980.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9b3/9c7c20197d440da53587875646dc59b3.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "52ceff0f1980b8cb97d7e105f970174797a4270c839f52c4d3dc9070072be2e7",
+      "file_size": 2282,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kodava Chilli Pork"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ghee_roast_paneer_a962900f4aaa.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/ghee_roast_paneer_a962900f4aaa.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/697/7726c335a57259a4a81696352aed6697.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a962900f4aaacccc5e4b8995820f659c5728e5177ecda04d81f62e3060d69f1b",
+      "file_size": 2703,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ghee Roast Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ghee_roast_prawns_d0274e3d0091.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/ghee_roast_prawns_d0274e3d0091.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f20/62ed20e781044ff0a62dba67dadb0f20.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d0274e3d0091be67c80ec8b081c30857c77f74271ed2db762c952f7134fdb458",
+      "file_size": 3142,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ghee Roast Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pepper_fry_baby_corn_ed83a530d392.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pepper_fry_baby_corn_ed83a530d392.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c94/4bdab5709a86f64f038c861da2d6fc94.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ed83a530d39247085695603aed6192122689a930470d65eb298bc1a364534d0f",
+      "file_size": 3163,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pepper Fry Baby Corn"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ghee_roast_mushroom_f74cec0f4533.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/ghee_roast_mushroom_f74cec0f4533.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9e2/69da57d72d8f7b84079fb8d35e07f9e2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f74cec0f4533bc57b850d0a9880307c269792ccaa6924387c34a18da9a464a18",
+      "file_size": 1963,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ghee Roast Mushroom"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "andhra_chilli_chicken_a507b0e69722.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/andhra_chilli_chicken_a507b0e69722.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/468/684902a356b34c450b4257577ba85468.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a507b0e697220e76a9aa9c4147d5c748ad72fa75cd005be2cf18c8109d1ab7af",
+      "file_size": 2088,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Andhra Chilli Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "coconut_curry_leaf_prawns_5997cbbca972.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/coconut_curry_leaf_prawns_5997cbbca972.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/31e/96f7bda1255cfcfe2402c3f9e052031e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5997cbbca97273d06daad287969c70748136f892c30ae7659842666ca7d73397",
+      "file_size": 2400,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Coconut Curry Leaf Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chettinad_chicken_e8f69fbe66a9.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chettinad_chicken_e8f69fbe66a9.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7ce/6a000aae754916c1bfc7109bc460f7ce.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e8f69fbe66a9a3fe1d0a2c52137c74e846684cf085712e6dceef9fcc369e414f",
+      "file_size": 2597,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chettinad Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pepper_fry_paneer_330c0dceca8f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pepper_fry_paneer_330c0dceca8f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/81d/cb12741bd8fdea00a406d0ea99f4081d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "330c0dceca8f34d5cc278ddc038614bc4b144005ed2c10f99a4edcc9c29234ba",
+      "file_size": 2633,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pepper Fry Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "rayalaseema_chicken_fry_6c4f95454b8d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/rayalaseema_chicken_fry_6c4f95454b8d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7dc/e3404ad9b65a40a4015b2de83612c7dc.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6c4f95454b8da9d6c58832241bc18fcf1b3f81143fc09955b0d53d6cd7bd3878",
+      "file_size": 2245,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Rayalaseema Chicken Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "nalgonda_mutton_fry_1396623f2941.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/nalgonda_mutton_fry_1396623f2941.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9d3/65c971e349affcc11fbc7c09bd48d9d3.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1396623f29416401d983d53d393c78c4062389aa96b159ac1b4b8657f5ad989d",
+      "file_size": 2774,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Nalgonda Mutton Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pepper_dry_mutton_a066b24f3c8b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pepper_dry_mutton_a066b24f3c8b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9af/8ce1306c084054af7720db4d12a189af.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a066b24f3c8b3c34d70e82ec4e69decdb237fd4871af3e8fa8237d7cff63b9bb",
+      "file_size": 2951,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pepper Dry Mutton"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "coconut_curry_leaf_tofu_1cf3f41c65c2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/coconut_curry_leaf_tofu_1cf3f41c65c2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/929/3bb79293a82acc460eb081731c345929.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1cf3f41c65c255cbb573632db7334b8cc12543bebf30bce5ea4ea7635792c0c9",
+      "file_size": 2224,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Coconut Curry Leaf Tofu"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tawa_fry_pomfret_e46f7205d742.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tawa_fry_pomfret_e46f7205d742.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ef4/624e905ca26e9f3346049f32e72aeef4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e46f7205d742e46291944bc791ffcafef958196fe5bb79fa4e96243928a327be",
+      "file_size": 2412,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tawa Fry Pomfret"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tawa_fry_seer_749fb430f1c9.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tawa_fry_seer_749fb430f1c9.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/948/045396fb7f15e1192fd50ac1e1abe948.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "749fb430f1c9c2b4a705eb1fb2bdeee6374d70eceea7cdd3c09e15f609ffbb11",
+      "file_size": 2201,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tawa Fry Seer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "honey_chilli_lotus_c2669741021e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/honey_chilli_lotus_c2669741021e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3e5/a5e27cf329bddf8308056dda879513e5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c2669741021e97ebcc039d6e8085129269a3b943e47a21c6251531bb79ab7d25",
+      "file_size": 2133,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Honey Chilli Lotus"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "drums_of_heaven_a8a42d77d676.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/drums_of_heaven_a8a42d77d676.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b33/a857f61c4b58a442ee95af48aaa6bb33.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a8a42d77d676f5794e4dff854c27c251f091b7d22c001fd7687e458a0928114b",
+      "file_size": 2564,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Drums Of Heaven"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tai_pei_chicken_7db9e114a68a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tai_pei_chicken_7db9e114a68a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c14/31fd6499e43e56ec18c4419cef0b7c14.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7db9e114a68afa912dbf1b40d150fdf2b9c81b5affb1d0afda27675df4c96be8",
+      "file_size": 2924,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tai Pei Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "thai_basil_fish_f7885a21d85f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/thai_basil_fish_f7885a21d85f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b91/ea9549ff2ace686062b2786f78a6bb91.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f7885a21d85f5af88ed214be77989d67fda245d547bb504c50d631f88fb34ab2",
+      "file_size": 3308,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Thai Basil Fish"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tai_pei_paneer_1cac63d09086.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tai_pei_paneer_1cac63d09086.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b2c/a7c279759a92e0c9e1830df8057bfb2c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1cac63d0908694e6827357c76cb8dfa8550f26fd655dbfe1663a7259f125fbd5",
+      "file_size": 3309,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tai Pei Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "aam_panna_chilly_panner_804d004a0ff8.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/aam_panna_chilly_panner_804d004a0ff8.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/696/9a6e55945375eeb714e4ca9f90ba7696.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "804d004a0ff8b36fa790d6b6a06ea6b5e9c02c4a1ff91811105039e8c85438f6",
+      "file_size": 1692,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Aam Panna Chilly Panner"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "wok_tossed_chili_43e03644f141.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/wok_tossed_chili_43e03644f141.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/637/7b8250fc6d77d889e349598bb75f6637.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "43e03644f141abb5d06a6dcbbb8b2e8157b27054dfdf160a5ae54a5a7f98b10a",
+      "file_size": 2095,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Wok Tossed Chili"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "bangkok_chicken_rolls_e44be9bd6954.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/bangkok_chicken_rolls_e44be9bd6954.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f3f/8d3248ec018e917c85417466c6b58f3f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e44be9bd695466fea91b89713333691c97d5c513326d89c9a0c87e6b1d4f0bf9",
+      "file_size": 1921,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Bangkok Chicken Rolls"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "salt_n_pepper_water_chestnut_2f1cf5786478.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/salt_n_pepper_water_chestnut_2f1cf5786478.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e88/aff728e5f429ffb1e28800bccc60ee88.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2f1cf578647879cce0500b5ada74d1d227dd16aee78c44aee350970ace9a355e",
+      "file_size": 2632,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Salt N Pepper Water Chestnut"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "sprout_tofu_chili_82ac39eac40a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/sprout_tofu_chili_82ac39eac40a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/19b/df9fdd62dbeeac1d8f9d228fe00df19b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "82ac39eac40a2cd329bb5604b25763b1f489a889a3a527715e26c5c6968476a8",
+      "file_size": 3313,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Sprout & Tofu Chili"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "butter_garlic_prawn_a06bd6ccbc75.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/butter_garlic_prawn_a06bd6ccbc75.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/94f/f299b8cc6f11ce527c56454770ed394f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a06bd6ccbc754cef37a7fa971df637d3a5bdb7efbe38bb6d2741394fca715126",
+      "file_size": 2238,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Butter Garlic Prawn"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "spinach_corn_croquettes_c2613a90c644.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/spinach_corn_croquettes_c2613a90c644.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c2e/347bb35ae0e2d56e11e1ef957da69c2e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c2613a90c644f2e93760b1ad319bb9e4794ba1f026b52dc26abfd555eaa81821",
+      "file_size": 2454,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Spinach & Corn Croquettes"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_wings_bbq_94031ab7d6f7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chicken_wings_bbq_94031ab7d6f7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/791/4ad08db6790f2ccf0dc17b812ff0b791.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "94031ab7d6f7ebfe0408c8bea84bd1c9a76f26536e939d0717c9b65f4e68bbed",
+      "file_size": 2450,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Wings Bbq"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_wings_cilantro_chilli_261cbfa86cf7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chicken_wings_cilantro_chilli_261cbfa86cf7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2f6/0c973bbacc2e923f18e7a429633362f6.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "261cbfa86cf786a194db48a5befada92228a34b7fcd0527b241fa444bf1859e1",
+      "file_size": 3004,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Wings Cilantro Chilli"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chili_butter_corn_ribs_3b815ebb3ccc.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chili_butter_corn_ribs_3b815ebb3ccc.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/586/d292c23b22f3cb774ee6b818f2265586.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3b815ebb3ccce65cda49daf5c62a60e263c244cd8bb074bc275c98be940c2c9d",
+      "file_size": 2747,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chili Butter Corn Ribs"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_wings_peri_peri_ada960f6a633.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chicken_wings_peri_peri_ada960f6a633.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/64f/d963da4ab81cfce265c0990d46b2464f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ada960f6a633eb091b2b591de872a8970942879f8f6b31024b1ca3799dad3770",
+      "file_size": 3035,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Wings Peri Peri"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "get_my_chicken_tikka_a8c7fc730357.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/get_my_chicken_tikka_a8c7fc730357.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/383/614f02804d90aa0e16b4b6e8a1a4e383.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a8c7fc7303572bb0e94b35c34fbfdf0f6997898876aed693bfeb732dc2db71b4",
+      "file_size": 2740,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Get My Chicken Tikka"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shish_tawook_chicken_5cdc28933024.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/shish_tawook_chicken_5cdc28933024.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/60e/d5feaef24988208ee35d5afd7976060e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5cdc28933024ec0c072a34e34d323869d055f79ae174031dca08bfb586a486cb",
+      "file_size": 2613,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Shish Tawook Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kali_mirch_chicken_tikka_a3cec5bf890f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/kali_mirch_chicken_tikka_a3cec5bf890f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/692/3a050173422dba31fcdec42443165692.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a3cec5bf890fbc9cea0d7c86fa491c9ff0137da0555893b2c9a2fa335bd642ef",
+      "file_size": 2337,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kali Mirch Chicken Tikka"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_stuffed_mushroom_tikka_4dd433506a88.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/cheese_stuffed_mushroom_tikka_4dd433506a88.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ab4/c6756eec02cb193deb31f7139d57eab4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4dd433506a88af1c6662595c5a9ad4e5ccd38451d9e774314805e17a227273c1",
+      "file_size": 2662,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese-Stuffed Mushroom Tikka"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_fish_tikka_55127e56500b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tandoori_fish_tikka_55127e56500b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/760/d6dd30aa5977ab108043889fd59e8760.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "55127e56500b1b661ce1e7d7aeb52bdf31733d7977aeab6ebd717a123f1652ff",
+      "file_size": 3474,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Fish Tikka"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "three_way_of_chicken_tangri_a3adb42b3c05.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/three_way_of_chicken_tangri_a3adb42b3c05.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bda/b26d1da978b8b083a29542a39f32abda.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a3adb42b3c0560a932ac277bb72309611890af8e4da30b1b7e032dcdd347f7db",
+      "file_size": 3384,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Three Way Of Chicken Tangri"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "peri_peri_paneer_tikka_103839dbe1a3.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/peri_peri_paneer_tikka_103839dbe1a3.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3ab/1cbbbf904fa3ddaeb05bffcb605383ab.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "103839dbe1a346333382d3dd9e55fc784a1c5e71cf068a372b5957e754173773",
+      "file_size": 2754,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Peri Peri Paneer Tikka"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pahadi_paneer_tikka_aceb8de82dec.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pahadi_paneer_tikka_aceb8de82dec.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/aba/e7eabcbc57f97b92f7e99e0365d78aba.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "aceb8de82dec863d1d175c28aa1f3342deec60d27214be688a39ae50da025bbe",
+      "file_size": 1740,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pahadi Paneer Tikka"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "legacy_dahi_ke_kebab_705010ef2529.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/legacy_dahi_ke_kebab_705010ef2529.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7d1/47126e0f8e77b2dc0631100244e137d1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "705010ef2529d8055aa1dc0b9cf501445a856f782d98dd4ea5c2f40181fdc26c",
+      "file_size": 2554,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Legacy Dahi Ke Kebab"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "badam_malai_broccoli_03650c0514b5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/badam_malai_broccoli_03650c0514b5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/cf0/27fdd69f037f8ce3b7a27c8b6613ccf0.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "03650c0514b5ba4f268b28c8121916bffcc1e12e7652627935dbeeffdff8756d",
+      "file_size": 2429,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Badam Malai Broccoli"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_soya_chaap_5315a9cb0401.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tandoori_soya_chaap_5315a9cb0401.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/903/2ef806bc3170f129043075958125f903.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5315a9cb04012647b2a77ac5619ed171cf1f9becc0658e9b0ffd2b1b747eea33",
+      "file_size": 1914,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Soya Chaap"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "parcha_kebab_e99de6186910.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/parcha_kebab_e99de6186910.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dbf/84c8adcf1703a39e3e3c1b3d8b747dbf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e99de61869103f42ed3ed63f28d56a9b06ce20a71cd2e28deec07be2db17ad15",
+      "file_size": 2192,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Parcha Kebab"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "lamb_seekh_kebab_9f6fa008df56.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/lamb_seekh_kebab_9f6fa008df56.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c83/203174dfc3f833a6ad150ac9074b8c83.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9f6fa008df56cd85de9d75d00dfe44e1d864f67040acb82028b08e8124e1cb71",
+      "file_size": 2595,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Lamb Seekh Kebab"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ajwaini_tandoori_prawns_05aa6b74bd58.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/ajwaini_tandoori_prawns_05aa6b74bd58.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/4b5/9150d960819ac96474aa49d6ea06f4b5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "05aa6b74bd58414aebf3c14f2f77c420fef3e01fbe2c70f435b014f109ed591c",
+      "file_size": 3195,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ajwaini Tandoori Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_gyoza_fe94cc701820.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chicken_gyoza_fe94cc701820.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8b2/7e121ef1e68ec01ef6410b64103f78b2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fe94cc70182042062975f8f34cd78dfe7b4bb3a15ddfb1d13b938a5dc50df5d1",
+      "file_size": 1810,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Gyoza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "minced_veggies_and_water_chestnut_6537c7f0587e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/minced_veggies_and_water_chestnut_6537c7f0587e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/103/830f0be0b342d3a4d13923a006cf7103.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6537c7f0587ec6b40bdbdd5b0581b952b481b9d37942566e5e9909944bcc4506",
+      "file_size": 1397,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Minced Veggies And Water Chestnut"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "garlic_scallion_chicken_3a59408a7fa2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/garlic_scallion_chicken_3a59408a7fa2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/35b/85c761c16ae63d812ab53f177827435b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3a59408a7fa29ebf853aa903203d341e84e13c50cf230d592492b20d568b2d75",
+      "file_size": 1227,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Garlic Scallion Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "forest_mushroom_bao_fb936e051400.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/forest_mushroom_bao_fb936e051400.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b9e/ee8e5cdd2cb76ccf1c2feac9ef01fb9e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fb936e051400e65be7d54a5f35ca9345a20518df6383580f8561e303b264f06e",
+      "file_size": 1886,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Forest Mushroom Bao"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_paneer_bao_0ec67cee9af5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tandoori_paneer_bao_0ec67cee9af5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a29/3f03b008ffc13078527e955aef853a29.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0ec67cee9af56e96c35775525078720ff581463f82a6b0b9f65160b24fc228e7",
+      "file_size": 2671,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Paneer Bao"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "teriyaki_bao_chicken_78266e9b628f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/teriyaki_bao_chicken_78266e9b628f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/569/1aa81c8cce182cdcdab5a04538fce569.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "78266e9b628ffbd52373d0ec00124dce4739a28a60fd48fcc7458162e599b7a6",
+      "file_size": 2154,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Teriyaki Bao Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "coastal_roast_bao_892b2280e5f0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/coastal_roast_bao_892b2280e5f0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c1b/dfd91932a2043e0161f890e76f80ac1b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "892b2280e5f049ab6cc9c121628b6d63d07f6548eb58e52b1a18f4b887296d48",
+      "file_size": 2222,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Coastal Roast Bao"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kimchi_veg_bao_5fea7baff2e2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/kimchi_veg_bao_5fea7baff2e2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/39c/aefdbc539aec62db6ce1f79b7153739c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5fea7baff2e2464dca9a11bfccb0cecee7aeab3272f1708118891595ff817381",
+      "file_size": 2892,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kimchi Veg Bao"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "thai_basil_chicken_shumai_09f0dd042e57.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/thai_basil_chicken_shumai_09f0dd042e57.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0b5/f4937ee99b70ca4a154a2a62a8a340b5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "09f0dd042e57c58a2fc7eb9d981190738e12e64abaf031ee7eeef675914ea03e",
+      "file_size": 2667,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Thai Basil Chicken Shumai"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "teriyaki_bao_prawns_84d6245ae7e8.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/teriyaki_bao_prawns_84d6245ae7e8.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ccb/3d8019c8cb8aadf64a9982eb9d4c9ccb.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "84d6245ae7e852b7f54b4bad974b3df29b81eb12e5a7107d77583a3467ce4cc8",
+      "file_size": 2129,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Teriyaki Bao Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "prawn_hargao_9ff1a0108138.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/prawn_hargao_9ff1a0108138.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/6a0/e47317fb6940af9dd5701ef2d2a346a0.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9ff1a0108138b1404cd98f9c632b86eb2faaa8912891a48d12bfa09064665270",
+      "file_size": 1945,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Prawn Hargao"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "salmon_nigiri_6b5067c8df0c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/salmon_nigiri_6b5067c8df0c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b8d/c44038be728e83ae6c34b802f0073b8d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6b5067c8df0c570db7c24f8e3bb32902a7b8eb97c5c51f67335d56ec68b03ec8",
+      "file_size": 2076,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Salmon Nigiri"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tuna_nigiri_eae6d376cf31.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tuna_nigiri_eae6d376cf31.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2e4/fd37f30cd145190ff55cdce1c81e82e4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "eae6d376cf3174fd20d95714d943246cb7144359c1857c24ba9049ed6d70d9a5",
+      "file_size": 1345,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tuna Nigiri"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tempura_veg_roll_53631598a669.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tempura_veg_roll_53631598a669.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a8f/9d293f8e29cc697175685af0614bea8f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "53631598a6696860a5aac4f9837d5e26e5a74a3323c4af6c4096ddad3e53f066",
+      "file_size": 1579,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tempura Veg Roll"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "teriyaki_tofu_roll_8723f2cf232e.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/teriyaki_tofu_roll_8723f2cf232e.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8cf/a56bbd8805e92b0a00772febaf03a8cf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "8723f2cf232e3c7dea241a10594fbb29fb1d7234cf934b9cdb6c1980a09b15f9",
+      "file_size": 4037,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Teriyaki Tofu Roll"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shiitake_carrot_futomaki_f8dcf6d22397.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/shiitake_carrot_futomaki_f8dcf6d22397.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8ed/7974aeb428cd8852f05df8fca72d58ed.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f8dcf6d22397966e5d8cf0213a70e9e4e4e7e93385c6005ee8bb09bac22b1b52",
+      "file_size": 1880,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Shiitake & Carrot Futomaki"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_katsu_roll_0e5adf7a1fb7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chicken_katsu_roll_0e5adf7a1fb7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/670/88cb7f8eea4b385654901672644ca670.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0e5adf7a1fb783035543192de57f47f34722caab2a71ff8822391401040874a2",
+      "file_size": 2019,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Katsu Roll"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ebi_fry_futomaki_049e57dadb31.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/ebi_fry_futomaki_049e57dadb31.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c8b/efa9f4117ed587cb65d49f89dfb14c8b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "049e57dadb3123fa196486cfe81cac21adb1324ee57dada61b88c277db444016",
+      "file_size": 1915,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ebi Fry Futomaki"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "dynamite_roll_cf2f3a018d84.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/dynamite_roll_cf2f3a018d84.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/41a/43e8a6eb6479f047416bd922fdf7a41a.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "cf2f3a018d84bd2f4e77d732e5bee37ad86007a082e9e2a029a5d2b8b9830acd",
+      "file_size": 1378,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Dynamite Roll"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "alfredo_chicken_30a4be9a2082.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/alfredo_chicken_30a4be9a2082.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/97c/d4a85a8a037550a910e215ddc6cf597c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "30a4be9a2082390e8b7c7cf489d6d262ea7e7f42e9e0ff49d38c4c3a83e6b7e8",
+      "file_size": 2097,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Alfredo Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shared_photo_4cb4ce4185ad.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/shared_photo_4cb4ce4185ad.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/539/04dae4ea1a3fe7b40492489e39a05539.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4cb4ce4185adb713d00ba1a80c093cbfdd44ebf0d7343f919f374b69497507e2",
+      "file_size": 1965,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Arrabbiata Veg",
+        "Arrabbiata Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pesto_veg_b172d7854997.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pesto_veg_b172d7854997.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/736/c100a0fb5edad233ad25fa011b3b1736.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b172d7854997322377a7957f73cfad083df1f09724342e5cdbc5e6e2dbb5d428",
+      "file_size": 2342,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pesto Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "alfredo_prawns_c85a080782b5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/alfredo_prawns_c85a080782b5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/91a/dcc246efc4b22291def55a750584d91a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c85a080782b545f568acc849b88e9f7ac3b289870593b97f54581a228ce96bb1",
+      "file_size": 2346,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Alfredo Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "spaghetti_aglio_e_olio_chicken_bc8bcba83d16.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/spaghetti_aglio_e_olio_chicken_bc8bcba83d16.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/67d/97d6dcc385213713872065033a59167d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "bc8bcba83d167644fabd4724c914290183fdfa7e14fd6547c170b8b52e0abb3d",
+      "file_size": 2356,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Spaghetti Aglio E Olio Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "spaghetti_aglio_e_olio_veg_ffa79fff4101.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/spaghetti_aglio_e_olio_veg_ffa79fff4101.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/6cf/3259c0f0e1d528d42aa6ec36a52276cf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ffa79fff4101e01c360f8f4d0438966bb0088276cf0389a7275d47f4072def8a",
+      "file_size": 2466,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Spaghetti Aglio E Olio Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pork_ribs_1a4df0a0febc.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pork_ribs_1a4df0a0febc.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b77/0b7e1aa867d1d07a12e7e78d89a83b77.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1a4df0a0febc79d46d7dce456a110206b85adfaa9f779cd06cd1635c6281d4b8",
+      "file_size": 1580,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pork Ribs"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "arrabbiata_prawns_61eae7ac28de.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/arrabbiata_prawns_61eae7ac28de.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/52f/cd006b7508a20ba585f6323aa37ed52f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "61eae7ac28de76f3ef331a484c7e161c5c4284616dd601472508908a01cb4206",
+      "file_size": 2232,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Arrabbiata Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pesto_chicken_6b0e3afebf58.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pesto_chicken_6b0e3afebf58.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b2e/01963a652274ee5963c7bfece02cab2e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6b0e3afebf587e7ad07d1f86c7e49a2484a1e1f56c5dde20e9afe2e993b9c550",
+      "file_size": 2362,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pesto Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pesto_prawns_2b3e146fcd96.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/pesto_prawns_2b3e146fcd96.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/00e/ca37668d4f0158a920e96f335fb6700e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2b3e146fcd969c0f206cc54a1f1b07bf13cd57ee7285331315c3808979907635",
+      "file_size": 2413,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pesto Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "spaghetti_aglio_e_olio_prawns_a3203c01b31c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/spaghetti_aglio_e_olio_prawns_a3203c01b31c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/4e1/0c45852817961922df343e0cd889e4e1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a3203c01b31cd5eea08e9c7f92d1f4b66cef34b74b6178f7ead67d39888c0078",
+      "file_size": 2245,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Spaghetti Aglio E Olio Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "korean_kimchi_fried_rice_veg_4356ddf88c59.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/korean_kimchi_fried_rice_veg_4356ddf88c59.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/536/5ff8ae6d90f6c1e61c35518d490a7536.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4356ddf88c59740da5278129a22ef4917cf1d92eebd6b0fe3b67866ff8ddebf2",
+      "file_size": 3345,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Korean Kimchi Fried Rice Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "korean_kimchi_fried_rice_chicken_fddf7ea70126.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/korean_kimchi_fried_rice_chicken_fddf7ea70126.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/851/bcb3ecbf0480280da97431586672a851.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "fddf7ea70126d92c81cd2415d8aeffa47eb768d87c909fcf4224a3b02e9603ca",
+      "file_size": 4166,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Korean Kimchi Fried Rice Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "korean_kimchi_fried_rice_egg_3ee2ce024fe7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/korean_kimchi_fried_rice_egg_3ee2ce024fe7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c9a/5732424d9c57ecebc37754f3e4aa0c9a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3ee2ce024fe715df34c0deb6974320b475d8cf6203db9b5ea6c83b96dee977b6",
+      "file_size": 2654,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Korean Kimchi Fried Rice Egg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "korean_kimchi_noodles_veg_11d6a7f0cf2f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/korean_kimchi_noodles_veg_11d6a7f0cf2f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3f2/4a6b0531d42b3a541f01f51e629db3f2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "11d6a7f0cf2f0c2bfe1f8adc5c5b6c306cb6123e0938a59429c9fd572aec4941",
+      "file_size": 1704,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Korean Kimchi Noodles Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "korean_kimchi_fried_rice_prawns_01a2c7a720c6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/korean_kimchi_fried_rice_prawns_01a2c7a720c6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ff1/296bfe07797e77e4890a832d0cdceff1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "01a2c7a720c65993bef70a987cf679a1b3afa864ea869cf0eaf142e4efa6dac2",
+      "file_size": 3595,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Korean Kimchi Fried Rice Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "korean_kimchi_noodles_chicken_530daea80c87.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/korean_kimchi_noodles_chicken_530daea80c87.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7a2/43bffdb42b609c745ff88d5a1c6497a2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "530daea80c87248b0b3a91c5e9b109e407d33261aebdc89d2e9e037f06655777",
+      "file_size": 3026,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Korean Kimchi Noodles Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "korean_kimchi_noodles_prawns_c6d702b53160.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/korean_kimchi_noodles_prawns_c6d702b53160.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/154/5da88009ecfd5dd26d2f66f3a54c5154.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c6d702b53160e62d58d60d1fc9c9137fc3ed24abc3626d8f326e0c0e55d92ff8",
+      "file_size": 1678,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Korean Kimchi Noodles Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "korean_kimchi_noodles_egg_3fc14db700c1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/korean_kimchi_noodles_egg_3fc14db700c1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bb7/67b2c59fc119ad967fa4de892ef75bb7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3fc14db700c1e1af613b20d1e5d2e5921d931aaaf84b7258c011f851a49a2971",
+      "file_size": 1749,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Korean Kimchi Noodles Egg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tofu_in_black_bean_sauce_ebe95545cbfb.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tofu_in_black_bean_sauce_ebe95545cbfb.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/831/d857e263cc83db1044331b128e6c7831.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ebe95545cbfb19fc6850b91df90256f83a223af5019262115cda2fd1d418e8eb",
+      "file_size": 2539,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tofu In Black Bean Sauce"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mongolian_vegetable_gravy_5e1d50876104.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/mongolian_vegetable_gravy_5e1d50876104.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b72/8b1fd985262b8c13cb23219f2ef6ab72.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5e1d50876104f4dcd7e4d633ec62118a7533a0639b378c041efa54dd6901903b",
+      "file_size": 2241,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mongolian Vegetable Gravy"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_in_black_pepper_sauce_8582c703b739.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chicken_in_black_pepper_sauce_8582c703b739.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/873/324faf3866ea03b7a932c2752d825873.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8582c703b73974cfb55c3c7f721142d8c58b5b15f92f88c76f4e83f7e0237175",
+      "file_size": 2444,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken In Black Pepper Sauce"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "butter_chicken_908006d43e4d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/butter_chicken_908006d43e4d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b1a/5a04fb25776e8c4b91203c5fe906db1a.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "908006d43e4d87706a1be917d6ebfc2e35f821ee23869bf83a2728c249249e6c",
+      "file_size": 1398,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Butter Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "murgh_tikka_lababdar_e47217402fb8.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/murgh_tikka_lababdar_e47217402fb8.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5a9/e75ee4c047c0cff4c945b2d8cc6155a9.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e47217402fb826386106ab95d9743074d8ccd947e7afbbb4c992a7f130a2f74c",
+      "file_size": 1627,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Murgh Tikka Lababdar"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shaam_savera_e61d4b18969a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/shaam_savera_e61d4b18969a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b58/1cb0c39f91e1717cdcd7ff4e35a69b58.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e61d4b18969a9766dd8ee1e5252000153b0336915f89803af44a189d19eee1e9",
+      "file_size": 1737,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Shaam Savera"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kadhai_chicken_6d5fb34e0bc1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/kadhai_chicken_6d5fb34e0bc1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dc1/5374c4056fd9b08d728120e7adb4fdc1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6d5fb34e0bc1d32430dc4a163d5211a458d4de285262e6fa056b221e4bb22929",
+      "file_size": 3589,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kadhai Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_butter_masala_d66e681f8a0a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/paneer_butter_masala_d66e681f8a0a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5d6/8c8ff1038d5d1aa38cc28aec741d25d6.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d66e681f8a0a4395934f738807fb9970c0454ffc642a72afe7a4f37d9fd3a627",
+      "file_size": 1907,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Butter Masala"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "dal_makhani_eba13949680f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/dal_makhani_eba13949680f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e8e/0330701e4732d0f4ebf6932027373e8e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "eba13949680fec57d52d775e58924ecab18922b51e2d72c7b67a4acdf99c5955",
+      "file_size": 3143,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Dal Makhani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kadhai_paneer_71b20d686a9c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/kadhai_paneer_71b20d686a9c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/297/4614248f371ba6b1bd8b501c756ba297.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "71b20d686a9c5812c48b4c1503386e9afcf5077e26bb60e46897c289f00a430b",
+      "file_size": 3767,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kadhai Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mix_veg_curry_d4a0efeeebec.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/mix_veg_curry_d4a0efeeebec.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8b2/ae4e83a4b26b300169909979a270b8b2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d4a0efeeebec6fe6ab0ae581b35306aa1778dfaf5c56b27ca3985671a999f172",
+      "file_size": 1922,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mix Veg Curry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_tikka_masala_5838cb4951bd.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/paneer_tikka_masala_5838cb4951bd.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/317/55b408e4225e9b88935d9b5b31e0e317.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5838cb4951bd0729314d5ff694e2d7086fa2a1974481f79d41f2e641dc99ce4c",
+      "file_size": 1818,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Tikka Masala"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mangalore_mushroom_masala_a083b4f446b5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/mangalore_mushroom_masala_a083b4f446b5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5f4/959a5b0d55493093f224ab231cb0a5f4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a083b4f446b5a822f53a11a02367d7ece74695ab18a3510ae446c2497ae01d2d",
+      "file_size": 2934,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mangalore Mushroom Masala"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "koli_saaru_96cc92bc61cb.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/koli_saaru_96cc92bc61cb.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2f6/f3a4a6480223700d49b173b21616b2f6.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "96cc92bc61cbdfe3dff0c8189f8d66d393bcc9ab67551b09dc55c51187dc39b7",
+      "file_size": 1713,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Koli Saaru"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mangalore_gassi_chicken_e8a98035c518.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/mangalore_gassi_chicken_e8a98035c518.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/6c0/352876546a8c95d4b48b4c3f119346c0.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e8a98035c5186b27e2919f4a310f209b75ec7aa09fa692513eb53d7b0f3e81c0",
+      "file_size": 2967,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mangalore Gassi Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tadke_wali_dal_a280741bf332.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tadke_wali_dal_a280741bf332.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/29e/81b8398da02374c9861ab4ca6ea0629e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a280741bf332fa4713bedc4a018e00dcc8fd37da3d3b3c0d7fc9f64fdc9ea8f9",
+      "file_size": 3357,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tadke Wali Dal"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mangalore_gassi_prawns_d33f6092e1df.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/mangalore_gassi_prawns_d33f6092e1df.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e52/de0ea64c82f0e4b66fb72c295938ae52.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d33f6092e1dff4b9607393840ea179ca351e1a4184741a949e99e12681d8036c",
+      "file_size": 1534,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mangalore Gassi Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_65_biryani_ffaa8070dac7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chicken_65_biryani_ffaa8070dac7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/419/eef1f51f13882e3ed6d4e86b2fee0419.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ffaa8070dac7e96aa11f3040173fa69359fd2003815cbd078ce60756baf3b118",
+      "file_size": 2867,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken 65 Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "hyderabadi_dum_biryani_chicken_cf2a93c36b99.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/hyderabadi_dum_biryani_chicken_cf2a93c36b99.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/49d/392c9c88602609782eeba458eb03649d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "cf2a93c36b9988cad1985a1b686c0abcd0877076398a450034114d6a0e20cce4",
+      "file_size": 2555,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Hyderabadi Dum Biryani Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "dal_khichdi_10156e997c8b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/dal_khichdi_10156e997c8b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e69/4ae8ca294726e99e4da10cb258a32e69.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "10156e997c8bd0e8340b652b58468cc694688446e0c508a7c17bab4359b52ab5",
+      "file_size": 1632,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Dal Khichdi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_donne_biryani_66139ab55bc4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/chicken_donne_biryani_66139ab55bc4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8eb/7dafb9fb7bb030a82971e34e370408eb.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "66139ab55bc43e529968fd083d58c85d55b0ee587c126fe143e2520dc00c20b2",
+      "file_size": 1636,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Donne Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_naan_garlic_8e120ce53fd6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tandoori_naan_garlic_8e120ce53fd6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3a6/ae09f329bac42882253506f630f5e3a6.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8e120ce53fd619caaab7457322d89c3061ef2e98f17b86aa05d416fa0cbdef5a",
+      "file_size": 3040,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Naan Garlic"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "hyderabadi_dum_biryani_veg_c1f0cdff117d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/hyderabadi_dum_biryani_veg_c1f0cdff117d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d52/0b6110f1e0825ae164c6bf5d2736ad52.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c1f0cdff117d9ce1e360b8e26076af50295decb16c3dd5f0c00732686fffff12",
+      "file_size": 2770,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Hyderabadi Dum Biryani Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_donne_biryani_9ce11ebb7621.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/mutton_donne_biryani_9ce11ebb7621.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/16d/78a9bee6c2145dcc16da9c3de0d5416d.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "9ce11ebb7621c215b15279a0601a2fbe7d69dea0b0e592a86fde18ddbd5e44d6",
+      "file_size": 1818,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Donne Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "curd_rice_6dfb81f08848.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/curd_rice_6dfb81f08848.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/cda/3177918a53562bec0839c6a1431edcda.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6dfb81f0884887df4e44c90ef262ceac591ab3ce2a3ef83ae58c5630973b631e",
+      "file_size": 2545,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Curd Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_roti_butter_925dd6fe40df.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tandoori_roti_butter_925dd6fe40df.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/4be/6cccfe2909497286de6ef6d17b0c14be.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "925dd6fe40df5248997c94607b74f070342757ca0a4cf5b3f07088903d96b61c",
+      "file_size": 1433,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Roti Butter"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kulcha_butter_2db96adbbe08.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/kulcha_butter_2db96adbbe08.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/43e/f69a99d921cd992dbd2306bfa028d43e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2db96adbbe0810db9841a73c380fde6a4f2769452679af8441428a8eb0a4ff66",
+      "file_size": 3501,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kulcha Butter"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "jeera_rice_4e9311352536.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/jeera_rice_4e9311352536.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2ae/dfc29f70749bb174e9acff9d510c02ae.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4e9311352536cc554c3b6ea1ec944d148a096e69c3a01397f10f4e2899d51230",
+      "file_size": 2976,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Jeera Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "steamed_rice_bef23dfc8225.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/steamed_rice_bef23dfc8225.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e71/ed9cfee66f4f32c8ee1678dd111b9e71.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "bef23dfc82259ba452c0c18bba34436a4d205f040d04e85a8deefd2b529b4f64",
+      "file_size": 2273,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Steamed Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_naan_butter_6b8f7d3cef0e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tandoori_naan_butter_6b8f7d3cef0e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/819/0d584185351ba5045c23a40bd156a819.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6b8f7d3cef0e33f984c1265f6e0892ea89f33c2ec7981c1feac3e3c895b9ea66",
+      "file_size": 3494,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Naan Butter"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_naan_plain_94a3fa246902.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tandoori_naan_plain_94a3fa246902.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1ab/35032a434106460a57e91f6468d521ab.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "94a3fa246902c54b180371190c1fae7217d2861adb501f6ed9bd1b1dc51d59d0",
+      "file_size": 1510,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Naan Plain"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_roti_plain_39c0b7b69d40.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tandoori_roti_plain_39c0b7b69d40.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/361/dbc9846b47fb5cbc4138315c38c5c361.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "39c0b7b69d405a6149d82dbe11a481f785236f9a5997f34198dbd9acda1985fa",
+      "file_size": 3163,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Roti Plain"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "whole_wheat_lacha_paratha_8ac8e912ae10.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/whole_wheat_lacha_paratha_8ac8e912ae10.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/4ca/c4861106b63b4ab7e96f0cef7a2564ca.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8ac8e912ae10f81c4073e20b4f916bccff2c7607ad57f0b80588fbee3dfd435c",
+      "file_size": 3111,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Whole Wheat Lacha Paratha"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "walnut_brownie_65a97140acd3.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/walnut_brownie_65a97140acd3.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d7f/6bc0cb6065068ac32227807fbdb49d7f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "65a97140acd382773a0d76f8da7b5c579565df92480cc69f53530158a77c8590",
+      "file_size": 1836,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Walnut Brownie"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tiramisu_00d252599245.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/tiramisu_00d252599245.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ef5/1c660c88aa54ef532c7a3bb692383ef5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "00d25259924585570ff59c9c4c4d1cb15e2c89aab2c0881657d79b6d08c10754",
+      "file_size": 1899,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tiramisu"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "berry_tres_leches_355341225229.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/berry_tres_leches_355341225229.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/675/4b6acd4eaad5ba7d0efd76379e409675.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "355341225229d49cc146c342d75867c2963ade0dbd26fe3fc9b5f48ae63da004",
+      "file_size": 2080,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Berry Tres Leches"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "basque_cheesecake_0b15b94088b2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/basque_cheesecake_0b15b94088b2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/753/9df2252c51cbed8526d32f8a94f6c753.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0b15b94088b2854c9a1f9e002c89508b358de16c916d9bafcf72bde82be80856",
+      "file_size": 3570,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Basque Cheesecake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "legacy_kunafa_jamun_cheesecake_58cac50e32b1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/legacy_kunafa_jamun_cheesecake_58cac50e32b1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/860/4f564e79357019bb574fb6e6df8c0860.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "58cac50e32b157d8be51714d1103c7f26f71dbd4550058432909e486318ef820",
+      "file_size": 1955,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Legacy Kunafa Jamun Cheesecake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "hazelnut_choco_pull_me_up_3f6d7feb0840.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/legacy_brewing_company/source_photos/hazelnut_choco_pull_me_up_3f6d7feb0840.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/62f/157d018bd6a315faf1dbbcd1ef06b62f.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3f6d7feb0840730485f73686d8100dd8389ad4e788cab0c74dff039fe3e2b1a3",
+      "file_size": 2148,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Hazelnut Choco Pull Me Up"
+      ]
+    }
+  ],
+  "errors": []
+}

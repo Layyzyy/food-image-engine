@@ -1,0 +1,2 @@
+restaurant_name,restaurant_slug,food_name,category,subcategory,dietary_label,price,currency,description,description_status,photo_indicator,photo_download_status,photo_source_url,local_photo_path,photo_width,photo_height,photo_sha256,customizable,add_button_enabled,menu_source_url,extracted_on,menu_row_id
+Hotel Kengeri Navayuga,hotel_kengeri_navayuga,White Rice Half,Main Course Veg,,veg,55,INR,,not_listed,absent,not_listed,,,,,,False,True,https://www.zomato.com/bangalore/hotel-kengeri-navayuga-kengeri-bangalore/order,2026-12-29,hotel_kengeri_navayuga:0017

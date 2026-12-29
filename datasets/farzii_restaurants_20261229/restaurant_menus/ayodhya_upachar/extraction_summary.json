@@ -1,0 +1,48 @@
+{
+  "restaurant": "Ayodhya Upachar",
+  "restaurant_slug": "ayodhya_upachar",
+  "source_url": "https://www.zomato.com/bangalore/ayodhya-upachar-banashankari/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 151,
+  "menu_count_displayed": 151,
+  "category_count": 17,
+  "photos_listed": 150,
+  "photo_rows_downloaded": 146,
+  "unique_photo_files": 146,
+  "missing_photos": 1,
+  "photo_download_failures": 4,
+  "categories": {
+    "Hot Beverages (7am to 9.30pm)": 4,
+    "Breakfast (All Day)": 11,
+    "Dosa Items": 9,
+    "Rava Dosa": 1,
+    "Snacks (BONDA)": 1,
+    "Snacks (PAKODA)": 1,
+    "Evning Snacks": 2,
+    "Chinese Starters": 18,
+    "Chinese Combo": 5,
+    "Rice & Noodles": 16,
+    "Jain Rice Items (JAIN ITEM)": 6,
+    "Chats & Pav Bhaji": 17,
+    "Fresh Fruit Juice": 5,
+    "Ice Cream Scoop": 9,
+    "Milkshakes": 28,
+    "Special Ice Cream": 11,
+    "Lassi & Buttermilk": 7
+  },
+  "dietary_labels": {
+    "veg": 151
+  },
+  "description_status": {
+    "partial": 75,
+    "listed": 74,
+    "not_listed": 2
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

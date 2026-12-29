@@ -1,0 +1,287 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/house-of-vadapav-1-banashankari-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "paneer_vada_pav_ee40f26f2c41.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/paneer_vada_pav_ee40f26f2c41.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b5f/40bc51381dacf799633e374e15909b5f.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ee40f26f2c411918628c9c0a7d70ea8d93db76aa03234a48316d0887489f16fd",
+      "file_size": 1174,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Vada Pav"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "samosa_pav_d11c6aa0e972.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/samosa_pav_d11c6aa0e972.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/cf4/f7516b1e15212b790639c67f74c17cf4.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d11c6aa0e9728b088a468c07d97d3b649a3ff34e9ee0a51c889ba19f04fae50b",
+      "file_size": 1160,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Samosa Pav"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_corn_steamed_momos_5_pieces_492cc4c33681.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/cheese_corn_steamed_momos_5_pieces_492cc4c33681.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b2a/8f694e4c30cbac23f460e201df149b2a.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "492cc4c33681fd5251f01de646e793f39d5db26e1afe0cec54ec9702ee6566ab",
+      "file_size": 2020,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Corn Steamed Momos [5 Pieces]"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "special_maharaja_vada_pav_a8966de00023.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/special_maharaja_vada_pav_a8966de00023.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b45/b118fb66d84f8b9a2ad450673d8e8b45.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a8966de0002391adfa0a029f9e17c5e0b75afe5707a8661c3f5300546c2c6ddb",
+      "file_size": 1117,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Special Maharaja Vada Pav"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "special_makka_palak_vada_pav_8b3a656fa851.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/special_makka_palak_vada_pav_8b3a656fa851.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c1f/28fc525905a9d898dc27299accc78c1f.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8b3a656fa8518626fdac6581c527ddb23888125c8edebbb6ec46b8f6fe479c28",
+      "file_size": 1206,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Special Makka Palak Vada Pav"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "special_paneer_vada_pav_50a4de3e0d03.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/special_paneer_vada_pav_50a4de3e0d03.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bfc/7b6acf697d589b51a84084c5a967cbfc.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "50a4de3e0d032b39cc31bc0a5d2b2e3ba546aa050a810b2439edb13e94d45779",
+      "file_size": 1034,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Special Paneer Vada Pav"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "special_cheesy_corn_vada_pav_f4e7d32d0153.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/special_cheesy_corn_vada_pav_f4e7d32d0153.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7b6/8c492d8d8848b6a3c17e5886c05a17b6.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f4e7d32d0153840e04117565b30947f2d82d93405a8ef14fcee2e854af33c1eb",
+      "file_size": 1362,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Special Cheesy Corn Vada Pav"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "salted_fries_7e02758eaf35.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/salted_fries_7e02758eaf35.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9d5/2f86e5b800df7f5706a28765904c49d5.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7e02758eaf35a508a9e5f2079fda140e54c9392c3e273b3a34da314a45f9de8a",
+      "file_size": 1645,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Salted Fries"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "peri_peri_fries_2056b129f651.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/peri_peri_fries_2056b129f651.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/61d/956ef830a53bb2464696e9ce270e161d.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2056b129f6519c196b5e4b8ed12603cf9ab6bb3794f5fb55f3cd466180d7a14a",
+      "file_size": 2219,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Peri Peri Fries"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheesy_fries_65b8800155c9.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/cheesy_fries_65b8800155c9.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dad/3edfd1110076215f9cc769d89a947dad.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "65b8800155c9b0fc8d99a104de16c1419f160e2ffac8f022f5bdfc0d362fa751",
+      "file_size": 2154,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheesy Fries"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kesar_pista_kulfi_19f9f8c94d8b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/kesar_pista_kulfi_19f9f8c94d8b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/431/e3d165edd7c67bbd8b61b631f3357431.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "19f9f8c94d8bbfb5a75f6408ca480ead78157a999a8b5743efcc1c8ad2b05dc0",
+      "file_size": 2502,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kesar Pista Kulfi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pista_badam_kulfi_a7b911928f22.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/pista_badam_kulfi_a7b911928f22.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/883/81fd0461a00a8ed8e48b115d27954883.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a7b911928f224760eac785ea213b1d91929ea25ed75b59d0a70567fdad2e33e6",
+      "file_size": 1734,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pista Badam Kulfi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "elaichi_special_kulfi_db2a70db672d.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/elaichi_special_kulfi_db2a70db672d.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a4e/faa09cfdc941ed566a008787bbfcca4e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "db2a70db672dd97ad4bc108e375ac2c76a3352a7746d4f6f07dfb73e031b851d",
+      "file_size": 574,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Elaichi Special Kulfi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mango_malai_kulfi_b922fbf39a4e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/mango_malai_kulfi_b922fbf39a4e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f41/9f4cdc60b20dfc59f7ec387adeda8f41.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b922fbf39a4e9eed4811bc5cece635b4e542428366e23622e136fc9f3367c7a8",
+      "file_size": 789,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mango Malai Kulfi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kesar_badam_kulfi_c6e3788900f4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/kesar_badam_kulfi_c6e3788900f4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/204/92a4a34d197863b0460e6c25d699d204.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c6e3788900f4c236572d3465a0c0b4ecfa3c67c9cc6ea1935f3081a8870fc888",
+      "file_size": 1729,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kesar Badam Kulfi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "dry_fruit_kulfi_19a472bd97fa.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/dry_fruit_kulfi_19a472bd97fa.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e02/31a159ebabcf257c2902f870c5d56e02.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "19a472bd97fae287e467285d9ee400225ee150a4786ba2cd445e7d8c8e42e47e",
+      "file_size": 1409,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Dry Fruit Kulfi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "blackcurrant_kulfi_29efbf6dd7d5.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/blackcurrant_kulfi_29efbf6dd7d5.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/703/7891cc77920b4a7935b4d152d1b27703.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "29efbf6dd7d525248371864244f147fb498dab734554c4bc418c9e295f190c5e",
+      "file_size": 934,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Blackcurrant Kulfi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "coconut_kulfi_8677631a28e5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/coconut_kulfi_8677631a28e5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/6fc/4b0b0e40dd63bbbb62c4b56d6ad446fc.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8677631a28e5b971a7f33305028026bc94f1287bc2180867cbf6c9248248c6ec",
+      "file_size": 762,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Coconut Kulfi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "royal_malai_kulfi_6fbd86c58bd9.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/royal_malai_kulfi_6fbd86c58bd9.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a8f/f45e1de4bc49f0a7687bdbb3fbd31a8f.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6fbd86c58bd9a72c12e59c0938e284477868374215d8822f7d0abbab700e2548",
+      "file_size": 755,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Royal Malai Kulfi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chocodelight_kulfi_9dc6cb7a402e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/house_of_vadapav/source_photos/chocodelight_kulfi_9dc6cb7a402e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b0a/399bafbf83e003eef202236e4edd0b0a.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9dc6cb7a402e7c624c0554ed9ce6bf50afdc45d5f37b9f70f5c56090a24e7029",
+      "file_size": 2240,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "ChocoDelight Kulfi"
+      ]
+    }
+  ],
+  "errors": []
+}

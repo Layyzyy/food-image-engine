@@ -1,0 +1,406 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/aaliyah-cafe-nagarbhavi-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "veg_pizza_6ecd364e48d9.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/veg_pizza_6ecd364e48d9.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bfd/84590e4a12c07459602d88e918302bfd.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6ecd364e48d98867bd96ba205072bbcd133a26cf89d987d396706b9ac8d0773e",
+      "file_size": 4483,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_corn_pizza_b1db1b2098bd.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/cheese_corn_pizza_b1db1b2098bd.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/868/f31e4deaddcc92c8a0c28ebfb8647868.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b1db1b2098bdd19d857b18a06a3e7ff5379251d28a9bb23a5835b397a517ca78",
+      "file_size": 2096,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Corn Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_pizza_718722008f5c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/chicken_pizza_718722008f5c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/733/a5246420f793c36df28fbc013a460733.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "718722008f5ca2b05e3d0952518add6f17dcf6ecdf64aa179313229eed579089",
+      "file_size": 4538,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_pizza_69648b9c3975.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/paneer_pizza_69648b9c3975.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dfe/c4137259c445c746ef3d6a4bb5144dfe.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "69648b9c39755e462ef0b08c3e4143c54bf87dcfc3c2ab80c12b8dab32ee5920",
+      "file_size": 1982,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "margherita_pizza_3bbcc1e839e8.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/margherita_pizza_3bbcc1e839e8.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/00c/445d64feade571e145c56f70dfe1500c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3bbcc1e839e8414648701fc89a3048903257480e249650a46b3da5aa5090e160",
+      "file_size": 3432,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Margherita Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shared_photo_b488e14a1586.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/shared_photo_b488e14a1586.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ea3/b417d1ac1e463bcd4fd91d5d594e5ea3.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b488e14a15861e034737b24a2e27eb4d347bc06251f1b5fd4608c62db09511cf",
+      "file_size": 2218,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Grilled Sandwich",
+        "Chicken Grilled Sandwich"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_burger_8f7645f1d14c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/veg_burger_8f7645f1d14c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/690/370b6933c8e1707eb16df4f322b75690.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8f7645f1d14c8107301f20b4bda3cf3e314bad294f5365698973cd2c0aac19ac",
+      "file_size": 2679,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Burger"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_burger_c4f9b001e75f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/chicken_burger_c4f9b001e75f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/cd8/db1f71eab4b280129d42f53903530cd8.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c4f9b001e75f5b440dd21f3523715462d067863304508e8b8c7e96aaa7aede19",
+      "file_size": 2870,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Burger"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shared_photo_71ebb217a6fd.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/shared_photo_71ebb217a6fd.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/25b/d31585fe7192a9d0466803395034f25b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "71ebb217a6fd81ece89de17d06614eb80165f489b7ea1ffb5198c965c4392ba4",
+      "file_size": 2385,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Masala Vada Pav",
+        "Cheese Vada Pav"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "french_fries_65ca1fe116d7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/french_fries_65ca1fe116d7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a82/aaaaf2618932143d7d69b135aec8ca82.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "65ca1fe116d732d91f0d34b3fe4e5ccd72ef6a7cd9256d31f2e442f6957dd49b",
+      "file_size": 2643,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "French Fries"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "schezwan_vada_pav_2e0678216400.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/schezwan_vada_pav_2e0678216400.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d62/bf95714b91fbe2b7edc0190d49ee9d62.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2e06782164002d4ea36267581a4072ac1f9b7d301bae6081ff0da87ba41f4a90",
+      "file_size": 2814,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Schezwan Vada Pav"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mix_veg_steamed_momos_6_pieces_594f84f4b90d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/mix_veg_steamed_momos_6_pieces_594f84f4b90d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8cc/7965d9b2ebc8fd931741f0617281a8cc.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "594f84f4b90daf1d7574f347c7037d3edee00f77408d81b312405ee4c0057fc6",
+      "file_size": 1732,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mix Veg Steamed Momos (6 Pieces)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shared_photo_1c97247ee66b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/shared_photo_1c97247ee66b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/fc7/78972bab49cb492b388e79f05b8f3fc7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1c97247ee66b55e56d4d6827a5fea8a03fae8de69704aa6306e56924713dfd16",
+      "file_size": 2486,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Steamed Momos (6 Pieces)",
+        "Cheese Corn Steamed Momos (6 Pieces)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shared_photo_4f846970a848.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/shared_photo_4f846970a848.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ae6/f24262411a6fd760d4719194e60c9ae6.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4f846970a84819515bcde18459d486a14941c631d8d7390292d4153454e78a6c",
+      "file_size": 2605,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mix Veg Fried Momos (6 Pieces)",
+        "Paneer Fried Momos (6 Pieces)",
+        "Cheese Corn Fried Momos (6 Pieces)",
+        "Chicken Fry Momos"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_steam_momos_b2a73a652eac.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/chicken_steam_momos_b2a73a652eac.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7af/1550cb475445e9538e0f16d7f335e7af.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b2a73a652eac05dc7e3a1a570ef178efb50c372c2184a7d02cda02751b507c4d",
+      "file_size": 2261,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Steam Momos"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "oreo_milkshake_b4ee74462080.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/oreo_milkshake_b4ee74462080.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/68c/09c54dc9e82a128b306bd3b22f00768c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "b4ee7446208026cd3b42cc8ed11613807e1131dc152b7fa6e5e48ab1faf09785",
+      "file_size": 972,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Oreo Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "strawberry_milkshake_ddcf6ad4deaf.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/strawberry_milkshake_ddcf6ad4deaf.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2b2/c009c199ff6c703e3b4f9277c41f02b2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "ddcf6ad4deaf57ca1437608251614ba7c01f9718bd5689b7c5131b59b811aa65",
+      "file_size": 452,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Strawberry Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "blueberry_milkshake_576d5cb1bf1e.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/blueberry_milkshake_576d5cb1bf1e.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b68/3db603af63c402fda6475a1a399c5b68.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "576d5cb1bf1ed13702d6db83cbeb55c298a593997114540d99dd7c7eb688102f",
+      "file_size": 770,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Blueberry Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shared_photo_26f4d986ba28.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/shared_photo_26f4d986ba28.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c69/7cbc5330a161658f5eafccbf4f6f9c69.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "26f4d986ba281220a46ffc1aca7983fff9b6662448e93389575e281c8dda75af",
+      "file_size": 885,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chocolate Milkshake",
+        "Cold Coffee"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "butter_fruit_juice_cc7655d3226c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/butter_fruit_juice_cc7655d3226c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/50b/916d9a900ee6bde2a0553fcdd1cfa50b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "cc7655d3226c387374e6dc66679ccda54252c82d364b0ab1331cfe7472bff378",
+      "file_size": 1048,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Butter Fruit Juice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pineapple_juice_1c7e3c3584cc.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/pineapple_juice_1c7e3c3584cc.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e41/6190f960bed6407ce748b2fde5e08e41.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1c7e3c3584ccc31144a6f5998b65b904a692a253943e61be1cc4979e8d0e8ee2",
+      "file_size": 1022,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pineapple Juice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mosambi_juice_fb25071dda6c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/mosambi_juice_fb25071dda6c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/529/ac61f57a3803f1de8117e5f99c793529.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fb25071dda6c79cce587eb82a3161ceab250b0a66fc4c72ab0bab9fca81c4ebd",
+      "file_size": 1539,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mosambi Juice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "apple_juice_7a28b3485d7f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/apple_juice_7a28b3485d7f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f03/0631e720d791074d46550e4bf825cf03.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7a28b3485d7faa75cd0005a615ca517c7bc2f58cc1c4451f554023aee1807d34",
+      "file_size": 1064,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Apple Juice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "watermelon_juice_355511aaa0e0.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/watermelon_juice_355511aaa0e0.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f5b/498c331191c1658f7721f22170272f5b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "355511aaa0e0e8e7f31a65e4bc7fc53ced069df747d1765b68cef4e0d301977e",
+      "file_size": 1818,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Watermelon Juice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "muskmelon_juice_f51d4ce87ba5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/muskmelon_juice_f51d4ce87ba5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/575/6bce7860071d5eb1eb569aca8e639575.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f51d4ce87ba51a144e83abcb2033a127ddb4c1ab95622431098f9a432a028f22",
+      "file_size": 1160,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Muskmelon Juice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "strawberry_boba_72f1595a155f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/strawberry_boba_72f1595a155f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b7f/72c4558acfb001ba676b6e277688cb7f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "72f1595a155fe6ddb5ab05d7054f7bc2b8c662c02c93e81826371956bee6bb56",
+      "file_size": 976,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Strawberry Boba"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "matcha_boba_78ce53be6fbf.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/matcha_boba_78ce53be6fbf.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/13d/41fed9d905012c7c8a7a4a887393013d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "78ce53be6fbfeba05c9fe1711451ca678244377ab460a6d099218955c31df217",
+      "file_size": 594,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Matcha Boba"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "thai_ice_tea_boba_088286a65880.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/aaliyah_cafe/source_photos/thai_ice_tea_boba_088286a65880.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bcf/50bfc2034e4a3e2951fe18657b1e2bcf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "088286a65880d822fd17c0048d2832e04b1e8e4cffcd503c2e93cc19d15834e5",
+      "file_size": 1241,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Thai ice tea boba"
+      ]
+    }
+  ],
+  "errors": []
+}

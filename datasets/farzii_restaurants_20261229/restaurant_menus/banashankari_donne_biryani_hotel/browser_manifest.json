@@ -1,0 +1,77 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/banashankari-donne-biryani-hotel-banashankari-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "chicken_donne_biryani_5dd89ba796ea.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/banashankari_donne_biryani_hotel/source_photos/chicken_donne_biryani_5dd89ba796ea.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0b4/61df28ec38945a168c47e4c714b380b4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5dd89ba796ea4dc567592a6f1f35db7f249631a89f33333f478efb3e78b8c2aa",
+      "file_size": 2668,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken donne Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_kebab_biryani_b030d08cd3ec.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/banashankari_donne_biryani_hotel/source_photos/chicken_kebab_biryani_b030d08cd3ec.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ea1/a9e5b099ea3f5d6aac956777fdce0ea1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b030d08cd3ece4db140e78618822de9933074afffbd081e53475ecd438670ad6",
+      "file_size": 3314,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Kebab Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_kebab_250_g_b7a15a5e8e61.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/banashankari_donne_biryani_hotel/source_photos/chicken_kebab_250_g_b7a15a5e8e61.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/222/92b710dce075d76615695642eb266222.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b7a15a5e8e61b52dd6f6efd898401b290efb46044c17b851e9a24ef2cd3ea7e4",
+      "file_size": 2240,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Kebab [250 g]"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_fry_c8f8b61a0cc7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/banashankari_donne_biryani_hotel/source_photos/chicken_fry_c8f8b61a0cc7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1e6/8ec84fd72c8b313d682322694667e1e6.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c8f8b61a0cc7145f1ca4fceda4a024a96f48adc11045b6e8d12f4735abb39639",
+      "file_size": 2342,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "boti_masala_88524f84787e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/banashankari_donne_biryani_hotel/source_photos/boti_masala_88524f84787e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/318/38e64c7d9a41b00610f01aa4dbe47318.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "88524f84787e792951d490a40ce33b4b2822c49b1e3f5710d982304f52b83b50",
+      "file_size": 2319,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Boti Masala"
+      ]
+    }
+  ],
+  "errors": []
+}

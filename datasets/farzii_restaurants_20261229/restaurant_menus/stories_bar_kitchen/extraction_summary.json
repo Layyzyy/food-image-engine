@@ -1,0 +1,42 @@
+{
+  "restaurant": "Stories Bar & Kitchen",
+  "restaurant_slug": "stories_bar_kitchen",
+  "source_url": "https://www.zomato.com/bangalore/stories-bar-kitchen-rajajinagar-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "completed",
+  "menu_items": 110,
+  "menu_count_displayed": 110,
+  "category_count": 10,
+  "photos_listed": 74,
+  "photo_rows_downloaded": 74,
+  "unique_photo_files": 74,
+  "missing_photos": 36,
+  "photo_download_failures": 0,
+  "categories": {
+    "Mains / Sizzler": 2,
+    "Indian curries": 19,
+    "Appetizers": 25,
+    "Asian Combo": 10,
+    "Indian Combo": 3,
+    "Pizza & Pasta": 10,
+    "Soups & Salads": 4,
+    "Desserts": 3,
+    "Small Bites": 17,
+    "Staples": 17
+  },
+  "dietary_labels": {
+    "non-veg": 43,
+    "veg": 67
+  },
+  "description_status": {
+    "partial": 73,
+    "not_listed": 22,
+    "listed": 15
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

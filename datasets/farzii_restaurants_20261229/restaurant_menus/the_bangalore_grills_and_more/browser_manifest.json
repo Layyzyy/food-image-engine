@@ -1,0 +1,147 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/the-bangalore-grills-and-more-banashankari-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "chicken_biryani_40bb5c972871.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/chicken_biryani_40bb5c972871.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/fe1/6fe617eb42599aec825f94fca8db8fe1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "40bb5c972871d358b9abf1967358e86f30e4fa283697c2478fa8cee39a7a768c",
+      "file_size": 2748,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "egg_biryani_24079839fcb6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/egg_biryani_24079839fcb6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/891/273c6acd0f81281c72a216d441307891.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "24079839fcb6c57753d823a7e5faccb465ff551c23af7c5c3603cb1651a38a35",
+      "file_size": 2189,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Egg biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_kabab_87d1a3fc9bb0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/chicken_kabab_87d1a3fc9bb0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3cc/1aa3579cc89aacb3ced1f73954bfc3cc.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "87d1a3fc9bb0b89774ca526a479a4486f990e38215e13076834b1ae5e063b1b9",
+      "file_size": 2233,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Kabab"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chilli_chicken_d80987719ef6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/chilli_chicken_d80987719ef6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/fac/df410c8613d27131024c0048ab486fac.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d80987719ef6b0b6ba14e424d000b63b33bbdc3ab97e4237ff0ab0857b8a21cd",
+      "file_size": 2913,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_fry_9c3517d75158.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/chicken_fry_9c3517d75158.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f9e/255e48f9493a8cfb886f713a02e57f9e.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9c3517d751583fbd33b6c0aaaf1a740d6139da73b90b75f4e7971bb49f126853",
+      "file_size": 2446,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_biryani_rice_b0609651f428.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/chicken_biryani_rice_b0609651f428.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/853/099560a8cf4805554649b9df3d8a0853.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b0609651f4286d154085eac694b116e8b23a0e52dfa384960e29239f14bbbade",
+      "file_size": 2351,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Biryani Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_pepper_fry_a5d9df980fa5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/chicken_pepper_fry_a5d9df980fa5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/fca/c67b6c5c1ef1efc8e2b8f5dfe97b8fca.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a5d9df980fa50f5b3325adf8c824b4ecda331bccdfb91479ca8432bc85c5dd14",
+      "file_size": 2838,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken pepper fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_masala_712dc04d092a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/chicken_masala_712dc04d092a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/479/f8c7058fdff83d6865ad214b0c5cb479.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "712dc04d092a542a049a3e61031fdf65d531dc137deeeb9a0cda9f98f88ab810",
+      "file_size": 2105,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Masala"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_lollipop_45aec8c1a561.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/chicken_lollipop_45aec8c1a561.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/aec/c62180646de2d42faf3d74c669f9faec.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "45aec8c1a5615c09de5a281db141719d9e0cb5e0257b9df093be4aae9549b04b",
+      "file_size": 2916,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken lollipop"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_masala_cd8cd9278f9d.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/the_bangalore_grills_and_more/source_photos/mutton_masala_cd8cd9278f9d.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/fd6/9ce579eb62da03f156957744ef802fd6.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "cd8cd9278f9d3f818a2e8512b1c96e42863ba8a4c8bd371ae4b45e78731fd34a",
+      "file_size": 4956,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Masala"
+      ]
+    }
+  ],
+  "errors": []
+}

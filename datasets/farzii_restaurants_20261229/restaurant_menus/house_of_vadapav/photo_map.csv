@@ -1,0 +1,21 @@
+food_name,source_filename,menu_row_id,category
+Paneer Vada Pav,paneer_vada_pav_ee40f26f2c41.avif,house_of_vadapav:0002,Vada Pav
+Samosa Pav,samosa_pav_d11c6aa0e972.avif,house_of_vadapav:0015,Vada Pav
+Cheese Corn Steamed Momos [5 Pieces],cheese_corn_steamed_momos_5_pieces_492cc4c33681.avif,house_of_vadapav:0016,Momos
+Special Maharaja Vada Pav,special_maharaja_vada_pav_a8966de00023.avif,house_of_vadapav:0021,Special Vada Pav
+Special Makka Palak Vada Pav,special_makka_palak_vada_pav_8b3a656fa851.avif,house_of_vadapav:0022,Special Vada Pav
+Special Paneer Vada Pav,special_paneer_vada_pav_50a4de3e0d03.avif,house_of_vadapav:0023,Special Vada Pav
+Special Cheesy Corn Vada Pav,special_cheesy_corn_vada_pav_f4e7d32d0153.avif,house_of_vadapav:0024,Special Vada Pav
+Salted Fries,salted_fries_7e02758eaf35.avif,house_of_vadapav:0025,French Fries
+Peri Peri Fries,peri_peri_fries_2056b129f651.avif,house_of_vadapav:0026,French Fries
+Cheesy Fries,cheesy_fries_65b8800155c9.avif,house_of_vadapav:0027,French Fries
+Kesar Pista Kulfi,kesar_pista_kulfi_19f9f8c94d8b.avif,house_of_vadapav:0035,Kulfi
+Mango Malai Kulfi,mango_malai_kulfi_b922fbf39a4e.avif,house_of_vadapav:0036,Kulfi
+Pista Badam Kulfi,pista_badam_kulfi_a7b911928f22.avif,house_of_vadapav:0037,Kulfi
+Elaichi Special Kulfi,elaichi_special_kulfi_db2a70db672d.webp,house_of_vadapav:0038,Kulfi
+Kesar Badam Kulfi,kesar_badam_kulfi_c6e3788900f4.avif,house_of_vadapav:0039,Kulfi
+Dry Fruit Kulfi,dry_fruit_kulfi_19a472bd97fa.avif,house_of_vadapav:0040,Kulfi
+Coconut Kulfi,coconut_kulfi_8677631a28e5.avif,house_of_vadapav:0041,Kulfi
+Royal Malai Kulfi,royal_malai_kulfi_6fbd86c58bd9.avif,house_of_vadapav:0042,Kulfi
+Blackcurrant Kulfi,blackcurrant_kulfi_29efbf6dd7d5.webp,house_of_vadapav:0043,Kulfi
+ChocoDelight Kulfi,chocodelight_kulfi_9dc6cb7a402e.avif,house_of_vadapav:0044,Kulfi

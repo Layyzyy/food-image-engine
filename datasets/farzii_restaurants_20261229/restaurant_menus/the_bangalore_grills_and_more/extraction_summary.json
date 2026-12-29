@@ -1,0 +1,37 @@
+{
+  "restaurant": "The Bangalore Grills And More",
+  "restaurant_slug": "the_bangalore_grills_and_more",
+  "source_url": "https://www.zomato.com/bangalore/the-bangalore-grills-and-more-banashankari-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 17,
+  "menu_count_displayed": 17,
+  "category_count": 5,
+  "photos_listed": 12,
+  "photo_rows_downloaded": 10,
+  "unique_photo_files": 10,
+  "missing_photos": 5,
+  "photo_download_failures": 2,
+  "categories": {
+    "Biryani": 3,
+    "Chicken Starters": 6,
+    "Mutton starters": 2,
+    "Shawarma": 5,
+    "Grill & Broasted": 1
+  },
+  "dietary_labels": {
+    "non-veg": 16,
+    "egg": 1
+  },
+  "description_status": {
+    "partial": 10,
+    "listed": 1,
+    "not_listed": 6
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

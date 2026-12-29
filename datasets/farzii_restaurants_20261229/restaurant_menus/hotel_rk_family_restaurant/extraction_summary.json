@@ -1,0 +1,40 @@
+{
+  "restaurant": "Hotel RK Family Restaurant",
+  "restaurant_slug": "hotel_rk_family_restaurant",
+  "source_url": "https://www.zomato.com/bangalore/hotel-rk-family-restaurant-uttarahalli-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 178,
+  "menu_count_displayed": 178,
+  "category_count": 9,
+  "photos_listed": 131,
+  "photo_rows_downloaded": 125,
+  "unique_photo_files": 125,
+  "missing_photos": 47,
+  "photo_download_failures": 6,
+  "categories": {
+    "Breakfast": 2,
+    "Biriyani": 4,
+    "Main Course": 70,
+    "Soups": 11,
+    "Starters": 42,
+    "Roti Items": 9,
+    "Rice": 16,
+    "Noodles": 14,
+    "Rolls": 10
+  },
+  "dietary_labels": {
+    "non-veg": 90,
+    "egg": 5,
+    "veg": 83
+  },
+  "description_status": {
+    "not_listed": 178
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

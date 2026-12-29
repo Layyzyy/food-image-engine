@@ -1,0 +1,31 @@
+{
+  "restaurant": "Basaveshwara Food Corner",
+  "restaurant_slug": "basaveshwara_food_corner",
+  "source_url": "https://www.zomato.com/bangalore/basaveshwara-food-corner-yeshwantpur-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 21,
+  "menu_count_displayed": 21,
+  "category_count": 2,
+  "photos_listed": 6,
+  "photo_rows_downloaded": 4,
+  "unique_photo_files": 4,
+  "missing_photos": 15,
+  "photo_download_failures": 2,
+  "categories": {
+    "Starters": 10,
+    "Dosa": 11
+  },
+  "dietary_labels": {
+    "veg": 21
+  },
+  "description_status": {
+    "not_listed": 21
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

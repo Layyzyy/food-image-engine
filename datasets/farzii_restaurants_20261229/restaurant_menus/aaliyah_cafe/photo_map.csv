@@ -1,0 +1,36 @@
+food_name,source_filename,menu_row_id,category
+Veg Pizza,veg_pizza_6ecd364e48d9.avif,aaliyah_cafe:0001,Pizza
+Margherita Pizza,margherita_pizza_3bbcc1e839e8.avif,aaliyah_cafe:0002,Pizza
+Cheese Corn Pizza,cheese_corn_pizza_b1db1b2098bd.avif,aaliyah_cafe:0003,Pizza
+Chicken Pizza,chicken_pizza_718722008f5c.avif,aaliyah_cafe:0004,Pizza
+Paneer Pizza,paneer_pizza_69648b9c3975.avif,aaliyah_cafe:0005,Pizza
+Veg Grilled Sandwich,shared_photo_b488e14a1586.avif,aaliyah_cafe:0006,Burgers and Sandwiches
+Chicken Grilled Sandwich,shared_photo_b488e14a1586.avif,aaliyah_cafe:0007,Burgers and Sandwiches
+Veg Burger,veg_burger_8f7645f1d14c.avif,aaliyah_cafe:0009,Burgers and Sandwiches
+Chicken Burger,chicken_burger_c4f9b001e75f.avif,aaliyah_cafe:0010,Burgers and Sandwiches
+Masala Vada Pav,shared_photo_71ebb217a6fd.avif,aaliyah_cafe:0011,Snacks and Chaat
+Schezwan Vada Pav,schezwan_vada_pav_2e0678216400.avif,aaliyah_cafe:0012,Snacks and Chaat
+French Fries,french_fries_65ca1fe116d7.avif,aaliyah_cafe:0014,Snacks and Chaat
+Cheese Vada Pav,shared_photo_71ebb217a6fd.avif,aaliyah_cafe:0015,Snacks and Chaat
+Mix Veg Steamed Momos (6 Pieces),mix_veg_steamed_momos_6_pieces_594f84f4b90d.avif,aaliyah_cafe:0017,Momos
+Mix Veg Fried Momos (6 Pieces),shared_photo_4f846970a848.avif,aaliyah_cafe:0018,Momos
+Paneer Steamed Momos (6 Pieces),shared_photo_1c97247ee66b.avif,aaliyah_cafe:0019,Momos
+Paneer Fried Momos (6 Pieces),shared_photo_4f846970a848.avif,aaliyah_cafe:0020,Momos
+Cheese Corn Steamed Momos (6 Pieces),shared_photo_1c97247ee66b.avif,aaliyah_cafe:0021,Momos
+Cheese Corn Fried Momos (6 Pieces),shared_photo_4f846970a848.avif,aaliyah_cafe:0022,Momos
+Chicken Steam Momos,chicken_steam_momos_b2a73a652eac.avif,aaliyah_cafe:0023,Momos
+Chicken Fry Momos,shared_photo_4f846970a848.avif,aaliyah_cafe:0024,Momos
+Oreo Milkshake,oreo_milkshake_b4ee74462080.webp,aaliyah_cafe:0025,Milkshakes
+Blueberry Milkshake,blueberry_milkshake_576d5cb1bf1e.webp,aaliyah_cafe:0026,Milkshakes
+Strawberry Milkshake,strawberry_milkshake_ddcf6ad4deaf.webp,aaliyah_cafe:0027,Milkshakes
+Chocolate Milkshake,shared_photo_26f4d986ba28.avif,aaliyah_cafe:0028,Milkshakes
+Cold Coffee,shared_photo_26f4d986ba28.avif,aaliyah_cafe:0030,Milkshakes
+Butter Fruit Juice,butter_fruit_juice_cc7655d3226c.avif,aaliyah_cafe:0031,Fresh Fruit Juice
+Pineapple Juice,pineapple_juice_1c7e3c3584cc.avif,aaliyah_cafe:0032,Fresh Fruit Juice
+Apple Juice,apple_juice_7a28b3485d7f.avif,aaliyah_cafe:0033,Fresh Fruit Juice
+Mosambi Juice,mosambi_juice_fb25071dda6c.avif,aaliyah_cafe:0034,Fresh Fruit Juice
+Watermelon Juice,watermelon_juice_355511aaa0e0.webp,aaliyah_cafe:0035,Fresh Fruit Juice
+Muskmelon Juice,muskmelon_juice_f51d4ce87ba5.avif,aaliyah_cafe:0036,Fresh Fruit Juice
+Thai ice tea boba,thai_ice_tea_boba_088286a65880.avif,aaliyah_cafe:0037,Boba
+Matcha Boba,matcha_boba_78ce53be6fbf.webp,aaliyah_cafe:0038,Boba
+Strawberry Boba,strawberry_boba_72f1595a155f.avif,aaliyah_cafe:0039,Boba

@@ -1,0 +1,42 @@
+{
+  "restaurant": "Biryani Bazaar",
+  "restaurant_slug": "biryani_bazaar",
+  "source_url": "https://www.zomato.com/bangalore/biryani-bazaar-btm-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "completed",
+  "menu_items": 85,
+  "menu_count_displayed": 85,
+  "category_count": 9,
+  "photos_listed": 18,
+  "photo_rows_downloaded": 18,
+  "unique_photo_files": 18,
+  "missing_photos": 67,
+  "photo_download_failures": 0,
+  "categories": {
+    "Biryani": 8,
+    "Combos": 6,
+    "Starters": 10,
+    "Main Course": 29,
+    "Breads": 9,
+    "Rice": 3,
+    "Chinese": 16,
+    "Fried Rice": 3,
+    "Snack": 1
+  },
+  "dietary_labels": {
+    "veg": 40,
+    "non-veg": 39,
+    "egg": 6
+  },
+  "description_status": {
+    "not_listed": 72,
+    "listed": 9,
+    "partial": 4
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

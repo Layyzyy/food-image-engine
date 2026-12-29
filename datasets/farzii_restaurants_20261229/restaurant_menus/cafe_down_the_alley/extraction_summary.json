@@ -1,0 +1,54 @@
+{
+  "restaurant": "Café Down The Alley",
+  "restaurant_slug": "cafe_down_the_alley",
+  "source_url": "https://www.zomato.com/bangalore/caf%C3%A9-down-the-alley-banashankari/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 104,
+  "menu_count_displayed": 104,
+  "category_count": 21,
+  "photos_listed": 46,
+  "photo_rows_downloaded": 44,
+  "unique_photo_files": 43,
+  "missing_photos": 58,
+  "photo_download_failures": 2,
+  "categories": {
+    "Maggi": 5,
+    "Omelette": 4,
+    "Chomp Chomp (Quick Bites)": 5,
+    "Veg Starter": 12,
+    "Non-veg Starter": 7,
+    "Burgers": 5,
+    "Croissant Sandwich": 8,
+    "Pasta": 7,
+    "Pizza (11\"Thin Crust)": 6,
+    "Rice": 5,
+    "Waffles": 3,
+    "Desserts": 3,
+    "Salads": 3,
+    "Cold Coffee": 4,
+    "Ice Tea": 4,
+    "Chocolate,": 3,
+    "Smoothie": 6,
+    "Mojitos": 5,
+    "Fresh Fruit Juice": 1,
+    "Healthy Juice": 1,
+    "Ready To Eat": 7
+  },
+  "dietary_labels": {
+    "veg": 72,
+    "non-veg": 22,
+    "egg": 10
+  },
+  "description_status": {
+    "not_listed": 77,
+    "listed": 10,
+    "partial": 17
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

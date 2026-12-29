@@ -1,0 +1,40 @@
+{
+  "restaurant": "Nammura Upachara",
+  "restaurant_slug": "nammura_upachara",
+  "source_url": "https://www.zomato.com/bangalore/nammura-upachara-basaveshwara-nagar/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 77,
+  "menu_count_displayed": 77,
+  "category_count": 9,
+  "photos_listed": 34,
+  "photo_rows_downloaded": 33,
+  "unique_photo_files": 33,
+  "missing_photos": 43,
+  "photo_download_failures": 1,
+  "categories": {
+    "South Indian": 25,
+    "Soups": 4,
+    "Starters": 14,
+    "Rice": 2,
+    "Chinese": 13,
+    "Fried Rice and Noodles": 10,
+    "Snacks": 1,
+    "Desserts": 1,
+    "Drinks (Beverages)": 7
+  },
+  "dietary_labels": {
+    "veg": 77
+  },
+  "description_status": {
+    "partial": 64,
+    "not_listed": 2,
+    "listed": 11
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

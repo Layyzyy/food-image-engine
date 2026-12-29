@@ -1,0 +1,53 @@
+{
+  "restaurant": "Legacy Brewing Company",
+  "restaurant_slug": "legacy_brewing_company",
+  "source_url": "https://www.zomato.com/bangalore/legacy-brewing-company-1-rajarajeshwari-nagar-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 213,
+  "menu_count_displayed": 213,
+  "category_count": 20,
+  "photos_listed": 178,
+  "photo_rows_downloaded": 175,
+  "unique_photo_files": 174,
+  "missing_photos": 35,
+  "photo_download_failures": 3,
+  "categories": {
+    "Arka Fruit Juica": 2,
+    "Christmas Special Food": 7,
+    "The Brew Board": 15,
+    "Soups & Ramen": 5,
+    "Salad": 12,
+    "Burgers": 3,
+    "Neapolitan Pizza": 15,
+    "Appetizers/Starters": 24,
+    "Pan Asian": 10,
+    "Continental": 8,
+    "Tandoor": 13,
+    "Dim Sum & Bao": 14,
+    "Nigiri - Sushi": 2,
+    "Maki - Sushi": 8,
+    "Grills & Pastas": 14,
+    "Rice Noddles & Curry": 9,
+    "Pan Asian Mains": 6,
+    "Curry & Coastal": 14,
+    "Indian Rice & Breads": 22,
+    "Desserts": 10
+  },
+  "dietary_labels": {
+    "veg": 111,
+    "non-veg": 94,
+    "egg": 8
+  },
+  "description_status": {
+    "not_listed": 49,
+    "listed": 147,
+    "partial": 17
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}
