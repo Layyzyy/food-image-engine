@@ -1,0 +1,147 @@
+food_name,source_filename,menu_row_id,category
+Badam Milk,badam_milk_64048dd76c4f.webp,ayodhya_upachar:0001,Hot Beverages (7am to 9.30pm)
+Ginger Coffee,ginger_coffee_0ea49c852733.avif,ayodhya_upachar:0002,Hot Beverages (7am to 9.30pm)
+Coffee,coffee_a6e1d57d4c9b.avif,ayodhya_upachar:0003,Hot Beverages (7am to 9.30pm)
+Tea,tea_0b7b192fb70a.avif,ayodhya_upachar:0004,Hot Beverages (7am to 9.30pm)
+Carrot Halwa (100 gms),carrot_halwa_100_gms_3f2876eb2ee5.avif,ayodhya_upachar:0005,Breakfast (All Day)
+Dry Avalakki Mosaru,dry_avalakki_mosaru_1c2747abbf51.avif,ayodhya_upachar:0006,Breakfast (All Day)
+Gulab Jamun 1 Pc,gulab_jamun_1_pc_0cd98f9c34d6.avif,ayodhya_upachar:0007,Breakfast (All Day)
+Kara Bath,kara_bath_b7c7456c0d5d.avif,ayodhya_upachar:0008,Breakfast (All Day)
+Single Idly Vada,single_idly_vada_c758ac113673.avif,ayodhya_upachar:0009,Breakfast (All Day)
+Chow Chow Bath.,chow_chow_bath_d843837ab031.avif,ayodhya_upachar:0010,Breakfast (All Day)
+Idli (2 Pieces),idli_2_pieces_2f527e9396c6.avif,ayodhya_upachar:0011,Breakfast (All Day)
+Kesari Bath,kesari_bath_3d841b3a5a4b.avif,ayodhya_upachar:0012,Breakfast (All Day)
+Vada (1 Piece),vada_1_piece_8bf0cb666731.avif,ayodhya_upachar:0013,Breakfast (All Day)
+Rava Idli (1 Piece),rava_idli_1_piece_2c7378a444a1.avif,ayodhya_upachar:0014,Breakfast (All Day)
+2 Idli 1 Vada,2_idli_1_vada_4a1c571ce1f5.avif,ayodhya_upachar:0015,Breakfast (All Day)
+Plain Dosa,plain_dosa_edc9701957f0.avif,ayodhya_upachar:0016,Dosa Items
+Butter Plain Dosa,butter_plain_dosa_14379fc069b5.avif,ayodhya_upachar:0017,Dosa Items
+Masala Dosa.,masala_dosa_690d9a5cab79.avif,ayodhya_upachar:0018,Dosa Items
+Set Dosa (3 Pieces),set_dosa_3_pieces_70f185d8f1d8.avif,ayodhya_upachar:0019,Dosa Items
+Paper Plain Dosa,paper_plain_dosa_934b22741b50.avif,ayodhya_upachar:0020,Dosa Items
+Onion Dosa.,onion_dosa_ff0c755be357.avif,ayodhya_upachar:0021,Dosa Items
+Open Dosa,open_dosa_af016bdd2d14.avif,ayodhya_upachar:0022,Dosa Items
+Butter Masala Dosa,butter_masala_dosa_33c6a174e9a7.avif,ayodhya_upachar:0023,Dosa Items
+Paper Masala Dosa,paper_masala_dosa_fb9ca2512ae1.avif,ayodhya_upachar:0024,Dosa Items
+Rava Dosa.,rava_dosa_c65ca5537606.avif,ayodhya_upachar:0025,Rava Dosa
+ALOO / VEG BONDA (2 pcs),aloo_veg_bonda_2_pcs_cfb97d25df13.avif,ayodhya_upachar:0026,Snacks (BONDA)
+PAKODA (2 pcs),pakoda_2_pcs_cf12adc59591.avif,ayodhya_upachar:0027,Snacks (PAKODA)
+Bonda Soup.,bonda_soup_ca72af569154.avif,ayodhya_upachar:0028,Evning Snacks
+Manglore Bajji (4 Pieces),manglore_bajji_4_pieces_8957774309a4.avif,ayodhya_upachar:0029,Evning Snacks
+French Fries,french_fries_8bf597a2e2e0.avif,ayodhya_upachar:0030,Chinese Starters
+Gobi Manchurian Gravy,gobi_manchurian_gravy_e70c88967e77.avif,ayodhya_upachar:0031,Chinese Starters
+Paneer Kurkre,paneer_kurkre_9ed1a3f00e8d.avif,ayodhya_upachar:0032,Chinese Starters
+Paneer Manchurian Gravy,paneer_manchurian_gravy_263614617980.avif,ayodhya_upachar:0033,Chinese Starters
+Gobi Manchurian.,gobi_manchurian_dbd04a23922a.avif,ayodhya_upachar:0034,Chinese Starters
+Gobi Chilly,gobi_chilly_0a32cf2ca659.avif,ayodhya_upachar:0035,Chinese Starters
+Gobi Pepper Dry,gobi_pepper_dry_d8aeb0c3fa8f.avif,ayodhya_upachar:0036,Chinese Starters
+Baby Corn Chilly,baby_corn_chilly_380d37e725c2.avif,ayodhya_upachar:0037,Chinese Starters
+Baby Corn Manchurian,baby_corn_manchurian_2cb91f791ead.jpg,ayodhya_upachar:0038,Chinese Starters
+Tomato Soup,tomato_soup_ab0abccca9c4.avif,ayodhya_upachar:0039,Chinese Starters
+Baby Corn Pepper Dry,baby_corn_pepper_dry_3880d7cc8240.avif,ayodhya_upachar:0040,Chinese Starters
+Mushroom Chilly,mushroom_chilly_c8f74b8ca02a.avif,ayodhya_upachar:0041,Chinese Starters
+Mushroom Manchurian,mushroom_manchurian_899826040795.avif,ayodhya_upachar:0042,Chinese Starters
+Mushroom Pepper Dry,mushroom_pepper_dry_124da79e69c1.avif,ayodhya_upachar:0043,Chinese Starters
+Paneer Chilly,paneer_chilly_2945c1606f88.avif,ayodhya_upachar:0044,Chinese Starters
+Paneer Manchurian,paneer_manchurian_a75dc2809ed4.avif,ayodhya_upachar:0045,Chinese Starters
+Paneer Pepper Dry,paneer_pepper_dry_8b17c33037ac.avif,ayodhya_upachar:0046,Chinese Starters
+Veg Manchurian,veg_manchurian_76ae9c27768d.avif,ayodhya_upachar:0047,Chinese Starters
+Gobi Manchurian And Veg Fried Rice Combo,gobi_manchurian_and_veg_fried_rice_combo_a7991fd0792c.avif,ayodhya_upachar:0048,Chinese Combo
+Veg Noodles Combo (Veg Noodles + Mushroom Pepper Dry),veg_noodles_combo_veg_noodles_mushroom_pepper_dry_7d4345af1e9d.avif,ayodhya_upachar:0049,Chinese Combo
+Singapore Fried Rice Combo (Singapore Fried Rice + Gobi Chilly),singapore_fried_rice_combo_singapore_fried_rice_gobi_chilly_a489d36d3fc5.avif,ayodhya_upachar:0050,Chinese Combo
+Jeera Rice Combo (Jeera Rice + Paneer Pepper Dry),jeera_rice_combo_jeera_rice_paneer_pepper_dry_83506c9fb52f.avif,ayodhya_upachar:0051,Chinese Combo
+Schezwan Noodles Combo (Schezwan Noodles + Baby Corn Pepper Dray),schezwan_noodles_combo_schezwan_noodles_baby_corn_pepper_dray_2daee008cbc2.avif,ayodhya_upachar:0052,Chinese Combo
+Curd Rice..,curd_rice_6588ecfe972d.avif,ayodhya_upachar:0053,Rice & Noodles
+Veg Noodles.,veg_noodles_f3e62affe9a9.jpg,ayodhya_upachar:0054,Rice & Noodles
+White Rice(plain Rice),white_rice_plain_rice_c196b51d75bd.avif,ayodhya_upachar:0055,Rice & Noodles
+Mushroom Noodles,mushroom_noodles_3bea612c414b.avif,ayodhya_upachar:0056,Rice & Noodles
+Veg Fried Rice,veg_fried_rice_66e2bc19b253.avif,ayodhya_upachar:0057,Rice & Noodles
+Ghee Rice,ghee_rice_85b88860d336.avif,ayodhya_upachar:0058,Rice & Noodles
+Paneer Noodles,paneer_noodles_f61cd74901a0.jpg,ayodhya_upachar:0059,Rice & Noodles
+Jeera Rice,jeera_rice_c29504860024.avif,ayodhya_upachar:0060,Rice & Noodles
+Schezwan Noodles,schezwan_noodles_9e3642a46383.avif,ayodhya_upachar:0061,Rice & Noodles
+Mushroom Fried Rice.,mushroom_fried_rice_76f5d89ab16e.avif,ayodhya_upachar:0062,Rice & Noodles
+Singapore Noodles,singapore_noodles_018466ac475a.avif,ayodhya_upachar:0063,Rice & Noodles
+Paneer Fried Rice.,paneer_fried_rice_09563c555f34.avif,ayodhya_upachar:0064,Rice & Noodles
+Schezwan Fried Rice,schezwan_fried_rice_dda797b11848.avif,ayodhya_upachar:0065,Rice & Noodles
+Singapore Fried Rice,singapore_fried_rice_593361cf69cf.avif,ayodhya_upachar:0066,Rice & Noodles
+Tripple Fried Rice,tripple_fried_rice_2fba3e7471ae.avif,ayodhya_upachar:0067,Rice & Noodles
+Ayodhya Special Fried Rice,ayodhya_special_fried_rice_2bc7e68b5e91.avif,ayodhya_upachar:0068,Rice & Noodles
+Ghee Rice (JAIN),ghee_rice_jain_c77a92aa75e7.avif,ayodhya_upachar:0069,Jain Rice Items (JAIN ITEM)
+JAIN Curd Rice,jain_curd_rice_111a08b1ee1b.avif,ayodhya_upachar:0070,Jain Rice Items (JAIN ITEM)
+Plain Rice (white Rice),plain_rice_white_rice_5f8d24f29b6d.avif,ayodhya_upachar:0071,Jain Rice Items (JAIN ITEM)
+Jeera Rice (JAIN),jeera_rice_jain_27a6e9f2ec20.avif,ayodhya_upachar:0072,Jain Rice Items (JAIN ITEM)
+Palak Rice (JAIN),palak_rice_jain_380ed8fd3cff.avif,ayodhya_upachar:0073,Jain Rice Items (JAIN ITEM)
+Paneer Fried Rice (JAIN),paneer_fried_rice_jain_fd4d3157c51e.avif,ayodhya_upachar:0074,Jain Rice Items (JAIN ITEM)
+Pav Bhaji.,pav_bhaji_b391a75b44fb.avif,ayodhya_upachar:0075,Chats & Pav Bhaji
+Samosa,samosa_554612d59b31.avif,ayodhya_upachar:0076,Chats & Pav Bhaji
+Masala Puri.,masala_puri_716911d73711.avif,ayodhya_upachar:0077,Chats & Pav Bhaji
+Paneer Pav Bhaji,paneer_pav_bhaji_74f52713569c.avif,ayodhya_upachar:0078,Chats & Pav Bhaji
+Cheese Pav Bhaji,cheese_pav_bhaji_bc4985a7faac.avif,ayodhya_upachar:0079,Chats & Pav Bhaji
+Pani Puri,pani_puri_d2cfaa4d9c52.avif,ayodhya_upachar:0080,Chats & Pav Bhaji
+Cheese Masala Pav,cheese_masala_pav_fb605fa91b98.avif,ayodhya_upachar:0081,Chats & Pav Bhaji
+Masala Pav,masala_pav_9a6ccdd7f0ff.avif,ayodhya_upachar:0082,Chats & Pav Bhaji
+Samosa Masala,samosa_masala_7a5f468629e6.avif,ayodhya_upachar:0083,Chats & Pav Bhaji
+Paneer Masala Pav,paneer_masala_pav_d8e95564b6a8.avif,ayodhya_upachar:0085,Chats & Pav Bhaji
+Bhel Puri,bhel_puri_ee2b80ee038b.avif,ayodhya_upachar:0086,Chats & Pav Bhaji
+Dahi Batata Puri,dahi_batata_puri_ac99226e5ea9.avif,ayodhya_upachar:0087,Chats & Pav Bhaji
+Dahi Papdi Chat,dahi_papdi_chat_b49cca46343d.avif,ayodhya_upachar:0088,Chats & Pav Bhaji
+Dahi Puri.,dahi_puri_7d8afe4407fb.avif,ayodhya_upachar:0089,Chats & Pav Bhaji
+Sev Puri,sev_puri_8944dad1dc15.jpg,ayodhya_upachar:0090,Chats & Pav Bhaji
+Special Pakodi Bhel,special_pakodi_bhel_fa1edd00452a.avif,ayodhya_upachar:0091,Chats & Pav Bhaji
+Lemon Juice,lemon_juice_a029a07abe79.avif,ayodhya_upachar:0092,Fresh Fruit Juice
+Grape Juice,grape_juice_3e91f13f685b.webp,ayodhya_upachar:0093,Fresh Fruit Juice
+Mosambi Juice,mosambi_juice_89baf1c23bbe.avif,ayodhya_upachar:0094,Fresh Fruit Juice
+Pineapple Juice,pineapple_juice_53c3777928d3.avif,ayodhya_upachar:0095,Fresh Fruit Juice
+Water Melon Juice,water_melon_juice_1f8e2b909403.avif,ayodhya_upachar:0096,Fresh Fruit Juice
+Strawberry Ice Cream,strawberry_ice_cream_1dc3803a308e.avif,ayodhya_upachar:0097,Ice Cream Scoop
+Vanilla Ice Cream,vanilla_ice_cream_d0d486a9af83.avif,ayodhya_upachar:0098,Ice Cream Scoop
+Black Currant Ice Cream,black_currant_ice_cream_eb1d86206b96.avif,ayodhya_upachar:0099,Ice Cream Scoop
+Butterscotch Icecream,butterscotch_icecream_99aed5f0cc20.avif,ayodhya_upachar:0100,Ice Cream Scoop
+Chocolate Ice Cream,chocolate_ice_cream_093540674f9b.avif,ayodhya_upachar:0101,Ice Cream Scoop
+Fig And Honey Ice Cream,fig_and_honey_ice_cream_8c910e40743b.avif,ayodhya_upachar:0102,Ice Cream Scoop
+Mango Ice Cream,mango_ice_cream_506eeed507d3.avif,ayodhya_upachar:0103,Ice Cream Scoop
+Pista Ice Cream,pista_ice_cream_e3a1ea72a3ae.avif,ayodhya_upachar:0104,Ice Cream Scoop
+Tutti Frutti Ice Cream,tutti_frutti_ice_cream_101be633378e.avif,ayodhya_upachar:0105,Ice Cream Scoop
+Cold Coffee,cold_coffee_389c3cbd60f1.avif,ayodhya_upachar:0106,Milkshakes
+Badam Milkshake,badam_milkshake_369d6d88bfd4.avif,ayodhya_upachar:0107,Milkshakes
+Banana Milkshake,banana_milkshake_09e99c0e5436.avif,ayodhya_upachar:0108,Milkshakes
+Papaya Milkshake,papaya_milkshake_abc51998a73c.avif,ayodhya_upachar:0109,Milkshakes
+Ragi Milkshake,ragi_milkshake_3ee1b3c948cd.avif,ayodhya_upachar:0110,Milkshakes
+Ragi Vanilla Milkshake,ragi_vanilla_milkshake_1c5707f61275.avif,ayodhya_upachar:0111,Milkshakes
+Musk Melon Milkshake,musk_melon_milkshake_ac6595369441.avif,ayodhya_upachar:0112,Milkshakes
+Apple Milkshake,apple_milkshake_dd8932358089.avif,ayodhya_upachar:0114,Milkshakes
+Butter Fruit Milkshake,butter_fruit_milkshake_3c7fce031211.jpg,ayodhya_upachar:0115,Milkshakes
+Butterscotch Icecream Milkshake,butterscotch_icecream_milkshake_630cec028ea4.avif,ayodhya_upachar:0116,Milkshakes
+Mango Icecream Milkshake,mango_icecream_milkshake_48387b216ec5.avif,ayodhya_upachar:0119,Milkshakes
+Ragi Badam Milkshake,ragi_badam_milkshake_5b49def782bb.avif,ayodhya_upachar:0121,Milkshakes
+Sapota Milkshake,sapota_milkshake_80f9d1919578.webp,ayodhya_upachar:0122,Milkshakes
+Strawberry Ice Cream Milkshake,strawberry_ice_cream_milkshake_36be62cd8004.avif,ayodhya_upachar:0123,Milkshakes
+Vanilla Ice Cream Milkshake,vanilla_ice_cream_milkshake_54d9f41f74bb.webp,ayodhya_upachar:0124,Milkshakes
+Anjeer Milkshake,anjeer_milkshake_810d9e745874.avif,ayodhya_upachar:0125,Milkshakes
+Ragi Chocolate Milkshake,ragi_chocolate_milkshake_30bf877c620a.avif,ayodhya_upachar:0126,Milkshakes
+Cherry Milkshake,cherry_milkshake_ca5bd63a8384.avif,ayodhya_upachar:0127,Milkshakes
+Falooda Milkshake,falooda_milkshake_9db540bd6afa.avif,ayodhya_upachar:0128,Milkshakes
+Lychee Milkshake,lychee_milkshake_e79b349cac58.avif,ayodhya_upachar:0129,Milkshakes
+Oreo Milkshake,oreo_milkshake_b04a14bbb89f.avif,ayodhya_upachar:0130,Milkshakes
+Sharjah Milkshake,sharjah_milkshake_ff5bed4a1eaf.avif,ayodhya_upachar:0131,Milkshakes
+Mixed Dryfruit Milkshake,mixed_dryfruit_milkshake_df83dafb75ad.avif,ayodhya_upachar:0132,Milkshakes
+Ragi Dry Fruit Milkshake,ragi_dry_fruit_milkshake_05a1c3344c07.avif,ayodhya_upachar:0133,Milkshakes
+Fruit Salad,fruit_salad_896b6f80b7fe.avif,ayodhya_upachar:0134,Special Ice Cream
+Double Sundae,double_sundae_77dbc8c29caa.avif,ayodhya_upachar:0135,Special Ice Cream
+Fruit Salad With Ice Cream,fruit_salad_with_ice_cream_0afe69d93b89.avif,ayodhya_upachar:0136,Special Ice Cream
+Strawberry Sundae,strawberry_sundae_54d0f7cb0d1f.avif,ayodhya_upachar:0137,Special Ice Cream
+Vanilla Fudge,vanilla_fudge_ae00f2cc7b42.webp,ayodhya_upachar:0138,Special Ice Cream
+Ayodhya Special Ice Cream,ayodhya_special_ice_cream_53f79eca6b73.avif,ayodhya_upachar:0139,Special Ice Cream
+Banana Split,banana_split_c2d7264669c8.avif,ayodhya_upachar:0140,Special Ice Cream
+Falooda Ice Cream,falooda_ice_cream_cf728707c6a4.webp,ayodhya_upachar:0141,Special Ice Cream
+Gudbud,gudbud_d236b3ef9688.avif,ayodhya_upachar:0142,Special Ice Cream
+Dry Fruit Special Ice Cream,dry_fruit_special_ice_cream_0bb6a4367c62.avif,ayodhya_upachar:0143,Special Ice Cream
+Honeymoon Special Ice Cream,honeymoon_special_ice_cream_04e2ff25dc96.avif,ayodhya_upachar:0144,Special Ice Cream
+Butter Milk,butter_milk_ffa9a4dfb409.avif,ayodhya_upachar:0145,Lassi & Buttermilk
+Sweet Lassi,sweet_lassi_bcc1e2cb1370.webp,ayodhya_upachar:0146,Lassi & Buttermilk
+Banana Lassi,banana_lassi_dffbd15466fa.avif,ayodhya_upachar:0147,Lassi & Buttermilk
+Fruit Lassi,fruit_lassi_605e070ff824.avif,ayodhya_upachar:0148,Lassi & Buttermilk
+Chocolate Lassi,chocolate_lassi_9c2cf840bd40.webp,ayodhya_upachar:0149,Lassi & Buttermilk
+Ragi Lassi,ragi_lassi_4f4a874de4e5.avif,ayodhya_upachar:0150,Lassi & Buttermilk
+Strawberry Lassi,strawberry_lassi_d126adccce75.avif,ayodhya_upachar:0151,Lassi & Buttermilk

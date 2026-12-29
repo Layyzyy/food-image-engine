@@ -1,0 +1,231 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/hotel-kengeri-navayuga-kengeri-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "chicken_chops_534486064368.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/chicken_chops_534486064368.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0b0/a968c026e3e808474b2a088e844500b0.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5344860643686c6ee32050647868c959582e8976e3bd7f7c95a29510b82ce95f",
+      "file_size": 1690,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Chops"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_halli_fry_72330de3bac1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/chicken_halli_fry_72330de3bac1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/98d/f3b89373d1a88ae43f89db983e34198d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "72330de3bac11a7ba7578d5a6caad8441987c34d9071a1bd03711c7e9f106efd",
+      "file_size": 3030,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Halli Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_kabab_956097829eda.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/chicken_kabab_956097829eda.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/318/81b54077660dec48b3714aa0a6e30318.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "956097829edab1a762823a63822ca0722b7a5823cc08d9a8710eba31e0e55d51",
+      "file_size": 2650,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Kabab"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_leg_piece_full_99e2dafc4291.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/chicken_leg_piece_full_99e2dafc4291.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/889/9747bb6b40513f23a25895ec75e0a889.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "99e2dafc4291a0b0abaf1115258b97bd4fb93eb1a88fd403969c8c8004dde369",
+      "file_size": 3459,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Leg Piece Full"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_lolipop_9b0bd22bfb81.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/chicken_lolipop_9b0bd22bfb81.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/515/80cd03ef7210d06e21cc28c9959b4515.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "9b0bd22bfb81aaf8e4674148f07fa0655178f799916071b57b8c3a4c0feff7f6",
+      "file_size": 1388,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Lolipop"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_leg_piece_half_740c4ab6b603.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/chicken_leg_piece_half_740c4ab6b603.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/73b/9dc23ff5e72e381aec5d0df682ede73b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "740c4ab6b6030b073b4691f0520026aaca116d5a79493ffc92aeb284ca30b04e",
+      "file_size": 3504,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Leg Piece Half"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_urbadu_1defd83c22aa.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/chicken_urbadu_1defd83c22aa.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/60a/45af542eafb3390cf552fb86a35ab60a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1defd83c22aa334846f4e9d542edbabcf18a6a10d060234b572b3462676649f3",
+      "file_size": 3533,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Urbadu"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pepper_chicken_7c2dc7de63dc.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/pepper_chicken_7c2dc7de63dc.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/988/ccd348284158a177037e2fdd81c6f988.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7c2dc7de63dc8f31b917dd3b2e187eba6c1e804f4c5f52564f55520ee8054e2b",
+      "file_size": 3271,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pepper Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chilli_chicken_18c98df9e1ce.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/chilli_chicken_18c98df9e1ce.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f71/91890859c48fe6eff14cb4c07a937f71.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "18c98df9e1ce0c8e670da18768cff7b95c831c7daf342d646179ad92c665290f",
+      "file_size": 1472,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_chops_cd53e37c9f6f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/mutton_chops_cd53e37c9f6f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9f4/cf865ec0c328b4e918c932bf873e39f4.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "cd53e37c9f6fa6414493301ef39783f5568802807bd525fab62f0ab05e3d02bb",
+      "file_size": 2018,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Chops"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_kurma_06b1ac4851b5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/mutton_kurma_06b1ac4851b5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/511/41a0ba0551fcd63c2eb2a4d3c2237511.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "06b1ac4851b546e9f76aef788d29225591aa728994f064dd69e01d6a67c42e1d",
+      "file_size": 1336,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Kurma"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_fry_e5ad5f21a42d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/mutton_fry_e5ad5f21a42d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/884/c48560acc5ef4c4cbab1722b28eb9884.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e5ad5f21a42d011772edb3ea9b10cda76b70d576396af12860015fe5ea67a445",
+      "file_size": 3002,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "biriyani_rice_fd496d32a62b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/biriyani_rice_fd496d32a62b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0bc/434c65dcd6127cdd0899878a3b2120bc.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fd496d32a62bd3e22c8a02486f619e111c8824f3377ca5718fd496fcfea94ef5",
+      "file_size": 1528,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Biriyani Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "white_rice_full_6f22036e25e7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/white_rice_full_6f22036e25e7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dd1/995dca912ca1e7baa07e168576035dd1.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6f22036e25e7435ea221b42bbccf319fc8ce1c59cb87a421cb226d2f41bfb467",
+      "file_size": 1397,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "White Rice Full"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_biryani_457a5a9e9c9e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/mutton_biryani_457a5a9e9c9e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dd4/667ce1361f53ec24d3bd0a2067741dd4.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "457a5a9e9c9e89cc2426a6667318d092123ffecfec358f98adbf33d046d454e1",
+      "file_size": 2708,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_biryani_61398680a765.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/hotel_kengeri_navayuga/source_photos/chicken_biryani_61398680a765.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2d8/735e0a5ae65122728849977356c822d8.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "61398680a7653e490e032fe39cbf3c4a62433a4152916244649a25075f60788f",
+      "file_size": 1268,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Biryani"
+      ]
+    }
+  ],
+  "errors": []
+}

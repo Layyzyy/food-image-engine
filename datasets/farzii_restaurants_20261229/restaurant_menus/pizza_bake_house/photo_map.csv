@@ -1,0 +1,48 @@
+food_name,source_filename,menu_row_id,category
+Peppy Paneer Pizza,peppy_paneer_pizza_3e275fe9ab00.webp,pizza_bake_house:0006,Pizza
+Cheesy Classic Pizza,cheesy_classic_pizza_a4fc0f1cfd5f.avif,pizza_bake_house:0007,Pizza
+Tandoori Paneer Pizza,shared_photo_88271ff6b712.avif,pizza_bake_house:0008,Pizza
+Green Paradise Pizza,green_paradise_pizza_364508531e3b.avif,pizza_bake_house:0009,Pizza
+Pasta Pizza,pasta_pizza_5155afc6651b.avif,pizza_bake_house:0010,Pizza
+Sweet Corn Pizza,sweet_corn_pizza_21b15a458ee1.avif,pizza_bake_house:0011,Pizza
+Grilled Paneer Pizza,grilled_paneer_pizza_f92f80964c13.avif,pizza_bake_house:0012,Pizza
+Double Cheese Margherita Pizza,double_cheese_margherita_pizza_9a5a1c86bad9.avif,pizza_bake_house:0013,Pizza
+Paneer Makhani Pizza,paneer_makhani_pizza_b8ba87dff79a.avif,pizza_bake_house:0014,Pizza
+Paneer Onion Pizza,paneer_onion_pizza_27a407911066.avif,pizza_bake_house:0015,Pizza
+Onion Pizza,onion_pizza_3fdbb82a3727.avif,pizza_bake_house:0016,Pizza
+Mushroom Pizza,mushroom_pizza_682671f75b6c.avif,pizza_bake_house:0017,Pizza
+Schezwan Paneer Pizza,shared_photo_88271ff6b712.avif,pizza_bake_house:0019,Pizza
+Veg Exotic Pizza,veg_exotic_pizza_e0f09c17791a.avif,pizza_bake_house:0021,Pizza
+Veg Burger,veg_burger_79693effeb07.avif,pizza_bake_house:0028,Burgers and Sandwiches
+Veg Cheese Burger,veg_cheese_burger_09d67547a14d.avif,pizza_bake_house:0029,Burgers and Sandwiches
+Sweet Corn Sandwich,sweet_corn_sandwich_1957a521b69f.avif,pizza_bake_house:0032,Burgers and Sandwiches
+French Fries,french_fries_ed4bbc5145b4.avif,pizza_bake_house:0035,Snacks
+Veg Mixed Fried Momos [6 Pieces],veg_mixed_fried_momos_6_pieces_31d9c81c472e.avif,pizza_bake_house:0041,Momos
+Paneer Fried Momos [6 Pieces],paneer_fried_momos_6_pieces_697ad01f5f88.avif,pizza_bake_house:0042,Momos
+Cheese Corn Fried Momos [6 Pieces],cheese_corn_fried_momos_6_pieces_051558e33ca8.avif,pizza_bake_house:0043,Momos
+Vanilla Milkshake,vanilla_milkshake_a56a520160bc.avif,pizza_bake_house:0044,Drinks (Beverages)
+Strawberry Milkshake,strawberry_milkshake_9748e22da0e3.avif,pizza_bake_house:0045,Drinks (Beverages)
+Cold Coffee Milkshake,cold_coffee_milkshake_45dce8325b27.avif,pizza_bake_house:0046,Drinks (Beverages)
+Rose Milkshake,rose_milkshake_bd2c8d34dc72.avif,pizza_bake_house:0047,Drinks (Beverages)
+Fruit Punch Milkshake,fruit_punch_milkshake_b08896862b98.avif,pizza_bake_house:0048,Drinks (Beverages)
+Five Star Milkshake,five_star_milkshake_1de8610c1f2f.avif,pizza_bake_house:0049,Drinks (Beverages)
+Snicker Milkshake,snicker_milkshake_e03f21fa1938.avif,pizza_bake_house:0050,Drinks (Beverages)
+Butterscotch Milkshake,butterscotch_milkshake_e802203c43d7.avif,pizza_bake_house:0051,Drinks (Beverages)
+Chocolate Oreo Milkshake,chocolate_oreo_milkshake_7c216cac7c01.avif,pizza_bake_house:0052,Drinks (Beverages)
+Nutella Milkshake,nutella_milkshake_71663664f5ea.avif,pizza_bake_house:0053,Drinks (Beverages)
+Pineapple Milkshake,pineapple_milkshake_f260e20f3154.avif,pizza_bake_house:0054,Drinks (Beverages)
+Blue Temptation Milkshake,blue_temptation_milkshake_8f96b1bed000.avif,pizza_bake_house:0055,Drinks (Beverages)
+Blue Lagoon Mocktail,blue_lagoon_mocktail_93e44dc96709.avif,pizza_bake_house:0056,Drinks (Beverages)
+Virgin Mojito,virgin_mojito_6006e81055f1.avif,pizza_bake_house:0057,Drinks (Beverages)
+Fruit Punch Mocktail,fruit_punch_mocktail_41304dfe5748.avif,pizza_bake_house:0058,Drinks (Beverages)
+Sundowner Mocktail,sundowner_mocktail_f21a567fd65f.webp,pizza_bake_house:0059,Drinks (Beverages)
+Lady Lip Mocktail,lady_lip_mocktail_66e487dabc2c.jpg,pizza_bake_house:0067,Drinks (Beverages)
+Pina Colada Mocktail,pina_colada_mocktail_7bdad6e58e19.jpg,pizza_bake_house:0069,Drinks (Beverages)
+Coca-Cola (300 ml),coca_cola_300_ml_d909101f261e.avif,pizza_bake_house:0070,Drinks (Beverages)
+Choco Lava,choco_lava_d22daa1d8bd2.avif,pizza_bake_house:0071,Desserts
+Walnut Brownie,walnut_brownie_6f81c8e4222a.avif,pizza_bake_house:0072,Desserts
+Cheese Garlic Bread,cheese_garlic_bread_ec641a269728.jpg,pizza_bake_house:0073,Garlic Breads
+Vanilla Ice Cream,vanilla_ice_cream_140a1e19491a.jpg,pizza_bake_house:0079,Homely Scoops Homemade Ice Cream
+Strawberry Ice Cream,strawberry_ice_cream_590a25a3d7e3.jpg,pizza_bake_house:0080,Homely Scoops Homemade Ice Cream
+Butterscotch Ice Cream,butterscotch_ice_cream_ba3c64cc5d9b.jpg,pizza_bake_house:0082,Homely Scoops Homemade Ice Cream
+Coffee Ice Cream [1 Scoop],coffee_ice_cream_1_scoop_435f0617d40a.jpg,pizza_bake_house:0084,Homely Scoops Homemade Ice Cream

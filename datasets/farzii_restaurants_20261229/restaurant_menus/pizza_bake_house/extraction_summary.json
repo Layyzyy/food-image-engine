@@ -1,0 +1,44 @@
+{
+  "restaurant": "Pizza Bake House",
+  "restaurant_slug": "pizza_bake_house",
+  "source_url": "https://www.zomato.com/bangalore/pizza-bake-house-vijay-nagar-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 92,
+  "menu_count_displayed": 92,
+  "category_count": 12,
+  "photos_listed": 51,
+  "photo_rows_downloaded": 47,
+  "unique_photo_files": 46,
+  "missing_photos": 41,
+  "photo_download_failures": 4,
+  "categories": {
+    "Pizza": 22,
+    "Combos": 4,
+    "Pasta": 1,
+    "Burgers and Sandwiches": 7,
+    "Snacks": 6,
+    "Momos": 3,
+    "Drinks (Beverages)": 27,
+    "Desserts": 2,
+    "Garlic Breads": 2,
+    "Wraps": 3,
+    "Millet Pizza": 1,
+    "Homely Scoops Homemade Ice Cream": 14
+  },
+  "dietary_labels": {
+    "non-veg": 9,
+    "veg": 83
+  },
+  "description_status": {
+    "not_listed": 37,
+    "listed": 32,
+    "partial": 23
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

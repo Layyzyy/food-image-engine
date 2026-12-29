@@ -1,0 +1,1043 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/stories-bar-kitchen-rajajinagar-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "thai_green_curry_veg_410ed4a6a5e5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/thai_green_curry_veg_410ed4a6a5e5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ca8/8b62728b7aee6b193d87e5071e668ca8.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "410ed4a6a5e59b6f59aa50e26f0df43439afc9c312bb6e3c5bb9cfc457d4fb88",
+      "file_size": 2481,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Thai Green Curry Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kaju_masala_b3f995fc4c01.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/kaju_masala_b3f995fc4c01.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0c5/6f505279bdf030d448980de5d6cf70c5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b3f995fc4c01158b73579099144b1931bf81b362f2ccbe57a5b7d726eb694182",
+      "file_size": 2364,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kaju Masala"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "aloo_mutter_methi_masala_4eabf4eaf4cc.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/aloo_mutter_methi_masala_4eabf4eaf4cc.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c31/8b661c2613205813404b37c46123ec31.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4eabf4eaf4cc18f61a845d6ce1342a166cf25d7d6c60bb3104a3a6675759df13",
+      "file_size": 2056,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Aloo Mutter Methi Masala"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "dal_makahni_18caeaca84c1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/dal_makahni_18caeaca84c1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/19a/47fef438307232a3bd9e2d8bdba9d19a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "18caeaca84c12585eeec551d6f82549a074e89a77f5f34dd65a4a9c7b49749b7",
+      "file_size": 1816,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Dal Makahni"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "double_tadke_wali_dal_1874beaeccb1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/double_tadke_wali_dal_1874beaeccb1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/75d/40fc042727b9bc82c803c6fbae2f175d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1874beaeccb1ff44f8edff70d4352c89b28b00e70e198e8ce603ddcd47f6cf5a",
+      "file_size": 2131,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Double Tadke Wali Dal"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "sabji_handi_0daa67acc5fd.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/sabji_handi_0daa67acc5fd.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/da7/f9945b60c6a1cb2ad4372533741c6da7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0daa67acc5fd9b031a9ff2ba665f9f96c6ba4953e89928cd6f5bbf5f2f48e9e3",
+      "file_size": 2577,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Sabji Handi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_makhan_masala_82b19f6585ab.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/paneer_makhan_masala_82b19f6585ab.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8d4/dd45f570884c753d8ff0e911842c98d4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "82b19f6585abd03d544c2caa1c3004822845ae9734e7ddb1164f40ef00fe5131",
+      "file_size": 2429,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Makhan Masala"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "taka_tak_paneer_00d2656cce7c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/taka_tak_paneer_00d2656cce7c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/951/eeb98bb4bc3ccb00263001930b9fd951.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "00d2656cce7cd3e3eb46ac5f36c285c9ba2cada75d2964bee8a1cfa58652d899",
+      "file_size": 2971,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Taka Tak Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kadai_paneer_5b7a96367dfd.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/kadai_paneer_5b7a96367dfd.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/539/b55d125bfff8b5d3643f861b500e1539.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5b7a96367dfd4e2738d1fd2b4b81006c71f7ee327cacb696fd59926d75da4009",
+      "file_size": 3897,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kadai Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kadai_chicken_e99e24c58e41.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/kadai_chicken_e99e24c58e41.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/41c/44d3c8219aba2c85ea1c90742fa2841c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e99e24c58e418dc39e855bc17d391c8d6bac540887ea8a3bac226f58ecc1ad32",
+      "file_size": 3540,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kadai Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "butter_chicken_4943eba5c080.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/butter_chicken_4943eba5c080.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f5f/b1fca4664ef9f04ff2d5ecbe3e2ecf5f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4943eba5c0807b90b760dd83e70a9dae3144dbaf75020ba09d21648c640eee98",
+      "file_size": 1967,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Butter Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "butter_garlic_mushroom_d021a415510b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/butter_garlic_mushroom_d021a415510b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bb4/fdc3c44d820943d49cd07415c2e89bb4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d021a415510b1c0f478651a05ed8bcad90c86ac502955cde9220f61d3cbc16df",
+      "file_size": 2339,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Butter Garlic Mushroom"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "curry_leaf_prawns_dfa3ca03706e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/curry_leaf_prawns_dfa3ca03706e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/945/260ed92c4616eb82824035c34dd75945.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "dfa3ca03706e9bcdbb9e9df2022e71a7dc2fb82809df87206ab6e3ce54830d2a",
+      "file_size": 1764,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Curry Leaf Prawns"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "bengaluru_famous_belluli_kebab_67993fb1e898.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/bengaluru_famous_belluli_kebab_67993fb1e898.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7a9/e7f66df4e29abd0822ad04615362b7a9.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "67993fb1e898a3d92f555361b83c8b0994d97a86c7a97358f36d230a8d8bec50",
+      "file_size": 2303,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Bengaluru Famous Belluli Kebab"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "desi_65_tadka_lollypop_070898464336.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/desi_65_tadka_lollypop_070898464336.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c99/ad1823f2cbbf7421bd58ae4b53f00c99.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "070898464336f70246f2e70590ea4b95248cf14fbc84dc39c2c2f961e3b2a91a",
+      "file_size": 2230,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Desi 65 Tadka Lollypop"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "dragon_chicken_31f2e2252d73.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/dragon_chicken_31f2e2252d73.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e87/de62f28af7ea8b16d2d8c56923655e87.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "31f2e2252d73366b859d3e259b7c12e7d27bd71d9f233b4c1c66c5b9766ae0e3",
+      "file_size": 2467,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Dragon Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "dragon_babycorn_27d7fc351d2c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/dragon_babycorn_27d7fc351d2c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/633/8dcc98af0d97f73149ccbc4e368be633.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "27d7fc351d2c67080458902335eef0dd930b623d60125d1b9543e77b3a20a1f9",
+      "file_size": 3782,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Dragon Babycorn"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_papdi_roll_e12be9b44669.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/paneer_papdi_roll_e12be9b44669.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f18/339f6f75002d8cef43aca6aeafef2f18.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e12be9b44669348dce03e946ebcefc8fc9bd62fde91058d86aaa856508a68cb3",
+      "file_size": 1818,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Papdi Roll"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_pepper_fry_33902e6fa524.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/mushroom_pepper_fry_33902e6fa524.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/49b/d465b13ce65f7a13c434f07b1e81649b.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "33902e6fa524c6165fac29d79ec7c1cbf91219eb34e8495b875234e169b71ea8",
+      "file_size": 3694,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Pepper Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "madras_curry_onion_rings_023712a9c6e6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/madras_curry_onion_rings_023712a9c6e6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ca5/c4e1131fd46a76bf36d2fb7413a5eca5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "023712a9c6e6d3f60a1c01d74abe2b474d567feea3ace77e963915c0b754b409",
+      "file_size": 2108,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Madras Curry Onion Rings"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_chilli_dry_fba6db4d686e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/paneer_chilli_dry_fba6db4d686e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bb1/50add00e51dd636977716330c6f8cbb1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fba6db4d686eb816cad5014b5afd73e3919c7ee3c6efe6670ed6950ebfb8a658",
+      "file_size": 2304,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Chilli Dry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_pepper_fry_fbaee7e73948.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/paneer_pepper_fry_fbaee7e73948.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/397/16cca41cc1359a77c459bbb279229397.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fbaee7e739488102b926ee648b45b919f8a6c321471735a66cabaa986573fc3b",
+      "file_size": 3202,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Pepper Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "khathe_meethe_baby_corn_e7c0c4896aff.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/khathe_meethe_baby_corn_e7c0c4896aff.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/074/fdc78a486bdb3fce759381dcdb8ba074.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "e7c0c4896aff630efdacfd6bf655c1f7024f3334d234deee644867714dc340ea",
+      "file_size": 4417,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Khathe Meethe Baby Corn"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tangra_mushroom_chilli_536e0e2a01f4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/tangra_mushroom_chilli_536e0e2a01f4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/220/de50cae5d290d8571b1afa316d267220.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "536e0e2a01f40c4633bcf74933cab417470416928c49926f04650a98413716a0",
+      "file_size": 1950,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tangra Mushroom Chilli"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "andhra_chilli_chicken_31ecbada2139.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/andhra_chilli_chicken_31ecbada2139.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/87a/0c831f328888fda7b18004949d44b87a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "31ecbada2139c7bd0778765fe2b9bab97fc712171b53850bc716dff1747b3635",
+      "file_size": 2584,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Andhra Chilli Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ghee_roast_chicken_f611fcc549c0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/ghee_roast_chicken_f611fcc549c0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c7d/80c3ab1efa32d69d79207b1e631c5c7d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f611fcc549c074464eaffb983cd1ff29a3e5357d5986b3aff4b3802ec7f81ad3",
+      "file_size": 2857,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ghee Roast Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_pepper_fry_dd530779bfba.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/chicken_pepper_fry_dd530779bfba.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c8a/f6734a80f28e59d48e7b7538239dfc8a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "dd530779bfbaa1f91131c2925b06d10a74b473e4d73ae61ed1b03872c5584605",
+      "file_size": 3445,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Pepper Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "peri_peri_chicken_lollipop_694ac780f840.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/peri_peri_chicken_lollipop_694ac780f840.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/94a/a4b5442039a4c0bd18d819f3e3ec594a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "694ac780f8405f10ddcbcb7c68deaa1d18bbbcbf381ca76ffa7d1bd523a2f3b7",
+      "file_size": 3366,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Peri Peri Chicken Lollipop"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_ghee_roast_6ad366c569f4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/mutton_ghee_roast_6ad366c569f4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3ee/8ec2958218a9b480a7accaf3c4d833ee.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6ad366c569f4dac80509d469c9b52a577c78635e5150f2db1bbefe1170cac2c4",
+      "file_size": 2898,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Ghee Roast"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_ghee_roast_63a3cde86371.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/mushroom_ghee_roast_63a3cde86371.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/da7/7f547c93ae0d241047d73b785c645da7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "63a3cde863717c749b49d5d36d466d51577e6bc86b40c04f02b6b49234d01745",
+      "file_size": 1760,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Ghee Roast"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "naidu_s_mutton_pepper_fry_edb85cc91114.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/naidu_s_mutton_pepper_fry_edb85cc91114.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/01a/0f89870105d728536939974b04e9101a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "edb85cc9111480485ccbc47fd12621a658f57df5a971073eddd25cb54a54c90e",
+      "file_size": 2098,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Naidu'S Mutton Pepper Fry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "prawns_ghee_roast_ff94298075da.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/prawns_ghee_roast_ff94298075da.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8f2/f939d4dae483f2903e47a0c7d30b28f2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "ff94298075dafa53bc6dad079d86cf4b034b9c778bd44d67e1fa6bc69407db2b",
+      "file_size": 2464,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Prawns Ghee Roast"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_ghee_roast_3e1a81b5445b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/paneer_ghee_roast_3e1a81b5445b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d22/e33f469a422e7fd2655e9858c4cf6d22.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3e1a81b5445bd24f9c499348ea5babb86154a2bb52a4aa3c96bb0dbc07aa09f9",
+      "file_size": 2220,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Ghee Roast"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "classic_alfredo_sauce_pasta_a169a1c54b88.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/classic_alfredo_sauce_pasta_a169a1c54b88.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0ad/47c0d7a52d7744b5452c269a191310ad.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a169a1c54b881721c713022246cd1f7a469ba7c1b839abb3b323669edde4e492",
+      "file_size": 2437,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Classic Alfredo Sauce Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "peri_peri_chicken_pizza_1e40c08fcab6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/peri_peri_chicken_pizza_1e40c08fcab6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b0e/ffe9f0dc44d9a933bb92c469aa8bcb0e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1e40c08fcab6ed61f8ff2cdcb2a346d0100b71af53fc72fc5c052bf8a9b57a8a",
+      "file_size": 3293,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Peri Peri Chicken Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "arabiata_sauce_pasta_16976ea2c29b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/arabiata_sauce_pasta_16976ea2c29b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5bf/ed186c429c9c838ad82e2cb54ecc75bf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "16976ea2c29b9c63f4b371f1e7bb6684de6ef995fe7c808f7727342cf7f6603b",
+      "file_size": 2956,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Arabiata Sauce Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pommo_rose_sauce_pasta_d6c740c31852.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/pommo_rose_sauce_pasta_d6c740c31852.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a03/3f88a476e119c4bb20e27e7f700dba03.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d6c740c318523b499b157b7929738edee8919a8a188d0104a1a2a899400c9c22",
+      "file_size": 2230,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pommo Rose Sauce Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pesto_mesto_sauce_pasta_8c5f20590657.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/pesto_mesto_sauce_pasta_8c5f20590657.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/84b/289037510e9c7df143563a4aceb2f84b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8c5f20590657f19df1db237002ef4914eeedac096d8e4f723f302c752382fcda",
+      "file_size": 2760,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pesto Mesto Sauce Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mac_n_cheese_pasta_7aefda1178f3.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/mac_n_cheese_pasta_7aefda1178f3.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9e3/ad5a99258e3305a1e60b5fe1e0b239e3.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "7aefda1178f36a41c92a01826d58f65121c90db630a4d8015fafba59cc6515a5",
+      "file_size": 3583,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mac N Cheese Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "creamy_mushroom_sauce_fcff46062156.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/creamy_mushroom_sauce_fcff46062156.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c00/342443200d97611bf2c1ccb8289dec00.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fcff46062156f8fc926a797514e1fa85e9e1f21fa01e3f43132eb1ff01aa2b09",
+      "file_size": 2359,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Creamy Mushroom Sauce"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "caesar_salad_veg_64f860a16ee0.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/caesar_salad_veg_64f860a16ee0.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/cfc/cf3f3a658f7975ea75d3202f91163cfc.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "64f860a16ee0e7c39d5cd7fc795fda6a73e636f2266c4379b2534bec39155ce1",
+      "file_size": 4217,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Caesar Salad Veg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "caesar_salad_chicken_ae3005b82af5.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/caesar_salad_chicken_ae3005b82af5.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/4a2/bc9fa37b2e9185070616cab1fd5664a2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "ae3005b82af5355509934fc81459cb444e989eba5e8abe1c7e38e7119409b03f",
+      "file_size": 4492,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Caesar Salad Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "garden_green_salad_d5bcf3ce586b.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/garden_green_salad_d5bcf3ce586b.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0e3/34df222343eaa0a3a014d0aaa2ecb0e3.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "d5bcf3ce586bbf34fb321679ff4f3c38aed2fb727680e350f1428308fbdae96b",
+      "file_size": 4475,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Garden Green Salad"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "peri_peri_paneer_pizza_6e2930868125.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/peri_peri_paneer_pizza_6e2930868125.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d0d/e52182df2d27b8b25123b7a0c1de4d0d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6e2930868125bc78e5cd851ead2e3b309f0648ed9bd8b06aeb7d73c3c2c10a30",
+      "file_size": 3307,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Peri Peri Paneer Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_delight_pizza_e6fe5de6d451.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/veg_delight_pizza_e6fe5de6d451.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7f7/57de673b197db5ef893f9a8c47e6d7f7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "e6fe5de6d451a1670db59b7f0dddfed0bee9cd8e748a9d8dc12c5f067dbd3f86",
+      "file_size": 2372,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Delight Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "classic_margarita_pizza_fd7c3f9e1807.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/classic_margarita_pizza_fd7c3f9e1807.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/02e/6010650569367c5db7cbab6b1ac9902e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fd7c3f9e18078a15035b6169382d4fe35dd5c10ed91dcaf69e7f46b155c99a4f",
+      "file_size": 3280,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Classic Margarita Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "masala_cashew_crispy_d03827a20c7a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/masala_cashew_crispy_d03827a20c7a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e97/6eebc2c105766fa5d1e413364ea6ee97.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d03827a20c7a85db102a0b581e2630f7a3487b47c35399618bb1ad2bf5e6b7b7",
+      "file_size": 3573,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Masala Cashew Crispy"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "masala_scrambled_egg_50409eb7b518.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/masala_scrambled_egg_50409eb7b518.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f98/8d487f09588894a710986ff4882aff98.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "50409eb7b5186eacd99dec841e3cbbf802e358a3c84da3ffa1e9d6a96d9ddd7c",
+      "file_size": 2333,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Masala Scrambled Egg"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "egg_chilli_8bc4997e1ca2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/egg_chilli_8bc4997e1ca2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/122/9a29c95b2cfec2d4a2fe7781a106d122.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8bc4997e1ca2e88bc65a512fabf7831f1608b8ed66302db5b3625eb77445e887",
+      "file_size": 2306,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Egg Chilli"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "french_fries_dusted_36ae2460eb2d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/french_fries_dusted_36ae2460eb2d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/420/779c0138c82373366263a1f9762fe420.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "36ae2460eb2d003a6268d99f34f39f6602d433aaa5e252bdab966c1777c5eec8",
+      "file_size": 3097,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "French Fries Dusted"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "anda_bhaji_f524cbb58ae5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/anda_bhaji_f524cbb58ae5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e62/b3b66ea8e40bffccf4d11d55ec903e62.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f524cbb58ae5a6f53803b31c825f527e62a9a1c4342e5f794831dd95cc48741b",
+      "file_size": 2458,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Anda Bhaji"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_tender_83faeca0d6e4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/chicken_tender_83faeca0d6e4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/602/e7a615d5f9758c6ae87e3699e78bf602.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "83faeca0d6e427b01a22fa25915d41c15187f25ad10045c0b2db7e20878604e8",
+      "file_size": 4045,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Tender"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "french_fries_melted_9d01cf42189d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/french_fries_melted_9d01cf42189d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b26/da52815464c4021026fbe6d4f4f00b26.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9d01cf42189dee06eeb21c20483f6343a143411c0167e0be57d5a8b56f73abc9",
+      "file_size": 2155,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "French Fries Melted"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "french_fries_loaded_ba6f4902d666.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/french_fries_loaded_ba6f4902d666.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c72/8bb0626e1991fce8c6d1aa9727c96c72.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ba6f4902d6668f996fabe45d1b183cf51cd3a94d4f2f39d6042dfcf4bf5845ce",
+      "file_size": 2699,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "French Fries Loaded"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "naughty_nutties_mix_5befa0337f2f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/naughty_nutties_mix_5befa0337f2f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a30/8730d9afbc335f4c020bc74ca57f6a30.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5befa0337f2fda185c8b80f84e66a0be0e1a96d6dcbaf5a6f69335182204ca33",
+      "file_size": 1515,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Naughty Nutties Mix"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "honey_mirchi_potatoes_aec903e6e97c.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/honey_mirchi_potatoes_aec903e6e97c.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2cd/7a8f5a106f42edb13dce92b256e452cd.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "aec903e6e97ca61539f676291a3374f2108a688b77960e088d22478fd32fe21e",
+      "file_size": 5398,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Honey Mirchi Potatoes"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "gooey_brownies_342787c8d206.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/gooey_brownies_342787c8d206.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0ce/0df8e00bd8cc69029a465b8d24a490ce.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "342787c8d206e5e1aff5dc12f1fb91d7d33fda9a3f865ba8b8d1cf90ab3a04ac",
+      "file_size": 4026,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Gooey Brownies"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chilli_cheese_toast_b90daff57fd9.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/chilli_cheese_toast_b90daff57fd9.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c33/0db16042c1028e8765c36fdb28b08c33.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "b90daff57fd9729ca84d426889ba38132429c762ff025f2de9cd0a3ea1b7c4d6",
+      "file_size": 4873,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Cheese Toast"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "kerala_street_fried_chicken_01b8ad36723c.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/kerala_street_fried_chicken_01b8ad36723c.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/4a5/5f73c248cf0bb918650af41c17b494a5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "01b8ad36723cfe7bd4e3b0a829c94f027d76dceac8522e8e72376907e34197bb",
+      "file_size": 3678,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kerala Street Fried Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "peanut_chat_c0f8caa9c265.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/peanut_chat_c0f8caa9c265.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/64d/23b441e321a0b0abc08d3229e455964d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c0f8caa9c2652d087a3461f0133868611a70d7ae86a440be38a52f3beff1364c",
+      "file_size": 1687,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Peanut Chat"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_fingers_d8662b42da71.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/cheese_fingers_d8662b42da71.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dbf/1e127e33e193d95414e543f608db6dbf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d8662b42da713d3a4ea1159c47f6bf1ddc8e4e3451b62c576084b8434a14d02d",
+      "file_size": 3653,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Fingers"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ghee_rice_96e6d6d38e22.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/ghee_rice_96e6d6d38e22.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b29/244a7d1fedc48ac9efac3421cc8f7b29.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "96e6d6d38e22c53dac101133ef6c5c5534cdb418fabca03496801610fadaef82",
+      "file_size": 3333,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ghee Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "home_made_nachos_f19648e32a13.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/home_made_nachos_f19648e32a13.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d37/46b5401cb802c807160d31086678ad37.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "f19648e32a13812689398686080b0c710c590ce57cf410d16aa0f883a9a802b8",
+      "file_size": 3598,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Home Made Nachos"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "jeera_rice_3239452a8f47.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/jeera_rice_3239452a8f47.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5e5/9d8fdd9c3ec170fdc3c2d0fe2078f5e5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3239452a8f47eded6ea7dde9a8266020850c0921ed6b94aa12d8f2d014bf5cbc",
+      "file_size": 2652,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Jeera Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "dal_kichadi_2b63ee3ca140.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/dal_kichadi_2b63ee3ca140.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2be/b7285b28d119b485195a7024820632be.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2b63ee3ca140f6bbadc5a64ac35114996a02819a81f14bf18b8f52c7c610bb2b",
+      "file_size": 1917,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Dal Kichadi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "vegetable_dum_biryani_70f886625d77.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/vegetable_dum_biryani_70f886625d77.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7ee/7e44068caaac4353b76c9cd5ea4457ee.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "70f886625d77f981c34e3fb1d1d6de44c1f32bd0b22df0e511ce5aadb8382c23",
+      "file_size": 2715,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Vegetable Dum Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "curd_rice_3661c0bb6bcb.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/curd_rice_3661c0bb6bcb.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1ae/d6f13e8cd351cfab3f75438a9cd7f1ae.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3661c0bb6bcb53c7cb9ab4cef7488ed2f919119ecae37e9679a7a9de8d6101b0",
+      "file_size": 4299,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Curd Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_hakka_noodles_85099283f9a8.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/veg_hakka_noodles_85099283f9a8.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2bf/3f969ff46233c8e10f4bf658c9d0b2bf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "85099283f9a827f5a20e342e78717ec82d8726455ff416f5771874755d22bdc6",
+      "file_size": 3667,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Hakka Noodles"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "burnt_garlic_fried_rice_26f3c4547ec7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/burnt_garlic_fried_rice_26f3c4547ec7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/754/fa51a8e6231fe1a02c7a1a6989460754.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "26f3c4547ec77a7214ad93d8866c86f1de1b4203af1f84fc4ba05f70993bb682",
+      "file_size": 3832,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Burnt Garlic Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cantonese_noodles_934c0206442d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/cantonese_noodles_934c0206442d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a28/e2be43ff2fb48bde24d17aa8656dfa28.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "934c0206442df795ba2536308a9f97bf90ae96c418653b21180821746f78ac7f",
+      "file_size": 3237,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cantonese Noodles"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "schezwan_fried_rice_1bd1115c0418.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/schezwan_fried_rice_1bd1115c0418.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b26/cb2a52f9f226d75a8fb9150f684cbb26.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1bd1115c0418f807f5a362b07c5ef248c1b816a528bda1b52b76205ee98fd971",
+      "file_size": 3576,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Schezwan Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "schezwan_noodles_512da63bb360.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/schezwan_noodles_512da63bb360.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/035/6161184fc29c5e45ab8f533dc3cb9035.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "512da63bb36052d1efb03fbc82722da3c5ea70c05d9d2ae030e4ac9392b02a1f",
+      "file_size": 2723,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Schezwan Noodles"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "double_egg_biryani_719c6ef8eb5b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/double_egg_biryani_719c6ef8eb5b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/420/7887bb12e1992c88eaedff5c4daf0420.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "719c6ef8eb5b4b6491adc28079d1d948e6557b72d13aeb51b5765611b6a1ebea",
+      "file_size": 2911,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Double Egg Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "murgh_dum_biryani_d92ecfee39b5.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/stories_bar_kitchen/source_photos/murgh_dum_biryani_d92ecfee39b5.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3f5/06e36d97a8a3658f0bf062fc01d223f5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d92ecfee39b5b2c0bfd3dd5ae69b7ca5e646f8be93122e2ba7b1af6f0378c2d2",
+      "file_size": 2579,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Murgh Dum Biryani"
+      ]
+    }
+  ],
+  "errors": []
+}

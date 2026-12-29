@@ -1,0 +1,24 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/snack-hub-2-nagarbhavi-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "shared_photo_7916606c9ee1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/snack_hub/source_photos/shared_photo_7916606c9ee1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a00/e5e6da721d76819ea8c28577e9c47a00.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7916606c9ee154f4d12910575dc582b6004f9be06dca2ed85c8ae66a8f5862ef",
+      "file_size": 4244,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Maggie",
+        "Chicken Maggie",
+        "Double Masala Maggie",
+        "Masala Maggie"
+      ]
+    }
+  ],
+  "errors": []
+}

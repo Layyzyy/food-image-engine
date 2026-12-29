@@ -1,0 +1,37 @@
+{
+  "restaurant": "Sri Govindam Veg",
+  "restaurant_slug": "sri_govindam_veg",
+  "source_url": "https://www.zomato.com/bangalore/sri-govindam-veg-1-kengeri-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "review_required",
+  "menu_items": 66,
+  "menu_count_displayed": 66,
+  "category_count": 7,
+  "photos_listed": 3,
+  "photo_rows_downloaded": 2,
+  "unique_photo_files": 2,
+  "missing_photos": 63,
+  "photo_download_failures": 1,
+  "categories": {
+    "Hot Drinks": 5,
+    "South Indian": 10,
+    "Sweet": 1,
+    "Chinese": 27,
+    "Noodles": 7,
+    "Fried Rice": 11,
+    "Dosa": 5
+  },
+  "dietary_labels": {
+    "veg": 66
+  },
+  "description_status": {
+    "not_listed": 60,
+    "listed": 6
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

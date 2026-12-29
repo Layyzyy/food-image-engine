@@ -1,0 +1,17 @@
+food_name,source_filename,menu_row_id,category
+Chicken Chops,chicken_chops_534486064368.avif,hotel_kengeri_navayuga:0001,Chicken
+Chicken Halli Fry,chicken_halli_fry_72330de3bac1.avif,hotel_kengeri_navayuga:0002,Chicken
+Chicken Kabab,chicken_kabab_956097829eda.avif,hotel_kengeri_navayuga:0003,Chicken
+Chicken Leg Piece Full,chicken_leg_piece_full_99e2dafc4291.avif,hotel_kengeri_navayuga:0004,Chicken
+Chicken Leg Piece Half,chicken_leg_piece_half_740c4ab6b603.avif,hotel_kengeri_navayuga:0005,Chicken
+Chicken Lolipop,chicken_lolipop_9b0bd22bfb81.webp,hotel_kengeri_navayuga:0006,Chicken
+Chicken Urbadu,chicken_urbadu_1defd83c22aa.avif,hotel_kengeri_navayuga:0007,Chicken
+Chilli Chicken,chilli_chicken_18c98df9e1ce.avif,hotel_kengeri_navayuga:0008,Chicken
+Pepper Chicken,pepper_chicken_7c2dc7de63dc.avif,hotel_kengeri_navayuga:0009,Chicken
+Mutton Chops,mutton_chops_cd53e37c9f6f.avif,hotel_kengeri_navayuga:0010,Mutton Item
+Mutton Fry,mutton_fry_e5ad5f21a42d.avif,hotel_kengeri_navayuga:0011,Mutton Item
+Mutton Kurma,mutton_kurma_06b1ac4851b5.avif,hotel_kengeri_navayuga:0012,Mutton Item
+Biriyani Rice,biriyani_rice_fd496d32a62b.avif,hotel_kengeri_navayuga:0013,Main Course Non Veg
+Chicken Biryani,chicken_biryani_61398680a765.webp,hotel_kengeri_navayuga:0014,Main Course Non Veg
+Mutton Biryani,mutton_biryani_457a5a9e9c9e.avif,hotel_kengeri_navayuga:0015,Main Course Non Veg
+White Rice Full,white_rice_full_6f22036e25e7.avif,hotel_kengeri_navayuga:0016,Main Course Veg

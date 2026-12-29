@@ -1,0 +1,126 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/sri-krishna-nanda-gokul-veg-restaurant-1-banaswadi-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "idli.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/idli.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/82c/605c848ed654730a6e33c993812ef82c.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f5ca5ad5334b0ff75ba329017eb2c1e820a2dd0533cd550cd1bb137f4cdcd66a",
+      "file_size": 2771,
+      "width": 130,
+      "height": 130,
+      "food_name": "Idli"
+    },
+    {
+      "kind": "image",
+      "name": "single_idli_vada.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/single_idli_vada.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/675/7439176af4d1d44b4320e913d1a58675.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4518a860b2d53d4027213be074128c0328cd49fe5cba3f5abe81922a1b4cdf89",
+      "file_size": 1723,
+      "width": 130,
+      "height": 130,
+      "food_name": "Single Idli Vada"
+    },
+    {
+      "kind": "image",
+      "name": "plain_dosa.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/plain_dosa.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/13c/0d2eb32a9bc5e7926a3dabf3555d713c.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c47a8c05887c43b7fec575f8651945e6d6c7e2fd067d553341e508d316417f26",
+      "file_size": 2967,
+      "width": 130,
+      "height": 130,
+      "food_name": "Plain Dosa"
+    },
+    {
+      "kind": "image",
+      "name": "masala_dosa.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/masala_dosa.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2da/931e372accad60e76c9fc32dcff9c2da.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c8ad15feabcaf47027e1b0041a65904458462a6adec12a0ec1694a14ad34092b",
+      "file_size": 2740,
+      "width": 130,
+      "height": 130,
+      "food_name": "Masala Dosa"
+    },
+    {
+      "kind": "image",
+      "name": "set_dosa.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/set_dosa.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e57/c45a986f1e5193f8dc52cb14bc787e57.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e426f6924da1f69aa3efb73031e3e4730bbf128123c7aa76b0cc6ad5088a3e27",
+      "file_size": 3533,
+      "width": 130,
+      "height": 130,
+      "food_name": "Set Dosa"
+    },
+    {
+      "kind": "image",
+      "name": "butter_plain_dosa.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/butter_plain_dosa.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/201/0cc344c401174885d8d0e029724b3201.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6405a3b6b39d7f649f7d84cd9ac3f7e0dc1c3d59ac47ddceaadc8b14f9f6309d",
+      "file_size": 2170,
+      "width": 130,
+      "height": 130,
+      "food_name": "Butter Plain Dosa"
+    },
+    {
+      "kind": "image",
+      "name": "gobi_manchurian.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/gobi_manchurian.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/919/fd9347f8b1e158f2667a7ac600b22919.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d471bc618872acc3639026c40b9b59400e1d2a1239df82c77ad1591063c78bb9",
+      "file_size": 4370,
+      "width": 130,
+      "height": 130,
+      "food_name": "Gobi Manchurian"
+    },
+    {
+      "kind": "image",
+      "name": "paneer_manchurian.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/paneer_manchurian.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/cc9/e4b0af2cfb6aabaa2c0e82232cc94cc9.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "526fefe58aabbad377723870a359da81c245e352f4c42f722817b4d8ba6eed55",
+      "file_size": 3807,
+      "width": 130,
+      "height": 130,
+      "food_name": "Paneer Manchurian"
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_noodles.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/mushroom_noodles.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/08c/88856b27e4f5f8bb8dcce92cd975708c.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "75b8f3630f26aedde5a878f87759b616d4920cf899e60ebc1c08387726a608fc",
+      "file_size": 4166,
+      "width": 130,
+      "height": 130,
+      "food_name": "Mushroom Noodles"
+    },
+    {
+      "kind": "image",
+      "name": "veg_fried_rice.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/sri_krishna_nanda_gokul/source_photos/veg_fried_rice.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ed0/ee33a575354518f2debc4a47f603aed0.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "5f7ee1802f1b006d8c59137008e28ec10c63506c55e3796667a0dc583fab3362",
+      "file_size": 6264,
+      "width": 130,
+      "height": 130,
+      "food_name": "Veg Fried Rice"
+    }
+  ]
+}

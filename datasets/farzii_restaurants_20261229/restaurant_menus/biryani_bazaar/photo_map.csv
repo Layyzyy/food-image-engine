@@ -1,0 +1,19 @@
+food_name,source_filename,menu_row_id,category
+Hyderabadi Chicken Dum Biryani,hyderabadi_chicken_dum_biryani_efd14e5422ab.avif,biryani_bazaar:0002,Biryani
+Kolkata Chicken Biryani,kolkata_chicken_biryani_0ace764dc24a.jpg,biryani_bazaar:0004,Biryani
+Mutton Biryani,mutton_biryani_52d0aebae72e.avif,biryani_bazaar:0008,Biryani
+Chicken Combo,chicken_combo_c0280c833c3f.avif,biryani_bazaar:0011,Combos
+Butter Chicken Combo,butter_chicken_combo_156261ad288b.jpg,biryani_bazaar:0012,Combos
+Tandoori Chicken,tandoori_chicken_573e980c1fb3.jpg,biryani_bazaar:0018,Starters
+Boneless Chicken Hariyali Kabab [6 Pieces],boneless_chicken_hariyali_kabab_6_pieces_01f28d26c18c.avif,biryani_bazaar:0021,Starters
+Paneer Butter Masala,paneer_butter_masala_92dc57908d94.avif,biryani_bazaar:0030,Main Course
+Chicken Kassa,chicken_kassa_fc8c39b519db.avif,biryani_bazaar:0041,Main Course
+Mutton Kassa,mutton_kassa_76f13c3e3e28.avif,biryani_bazaar:0051,Main Course
+Tandoori Roti,tandoori_roti_791a6c290873.jpg,biryani_bazaar:0054,Breads
+Butter Naan,butter_naan_a9f5c2233fe4.avif,biryani_bazaar:0057,Breads
+Kulcha,kulcha_8d7432524d47.avif,biryani_bazaar:0059,Breads
+Jeera Rice,jeera_rice_c9d5e9b67ea8.jpg,biryani_bazaar:0063,Rice
+Steamed Rice,steamed_rice_9c18fba2b3b5.avif,biryani_bazaar:0064,Rice
+Paneer 65,paneer_65_26b71178341a.jpg,biryani_bazaar:0072,Chinese
+Chilli Chicken,chilli_chicken_ce3d02f9b101.avif,biryani_bazaar:0075,Chinese
+Chicken Lollipop [6 Pieces],chicken_lollipop_6_pieces_cefa82541aa4.avif,biryani_bazaar:0081,Chinese

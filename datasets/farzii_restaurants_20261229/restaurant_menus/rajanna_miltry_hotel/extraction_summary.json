@@ -1,0 +1,38 @@
+{
+  "restaurant": "Rajanna Miltry Hotel",
+  "restaurant_slug": "rajanna_miltry_hotel",
+  "source_url": "https://www.zomato.com/bangalore/rajanna-miltry-hotel-mg-road-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "completed",
+  "menu_items": 32,
+  "menu_count_displayed": 32,
+  "category_count": 7,
+  "photos_listed": 3,
+  "photo_rows_downloaded": 3,
+  "unique_photo_files": 3,
+  "missing_photos": 29,
+  "photo_download_failures": 0,
+  "categories": {
+    "Starters": 15,
+    "Main Course": 8,
+    "Breads": 2,
+    "Rice and Biryani": 3,
+    "South Indian": 2,
+    "Fried Rice": 1,
+    "Drinks (Beverages)": 1
+  },
+  "dietary_labels": {
+    "egg": 4,
+    "non-veg": 22,
+    "veg": 6
+  },
+  "description_status": {
+    "not_listed": 32
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

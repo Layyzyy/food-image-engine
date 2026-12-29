@@ -1,0 +1,35 @@
+{
+  "restaurant": "Sri Krishna Nanda Gokul Veg Restaurant",
+  "source_url": "https://www.zomato.com/bangalore/sri-krishna-nanda-gokul-veg-restaurant-1-banaswadi-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "menu_items": 35,
+  "categories": {
+    "South Indian": 4,
+    "Dosas": 11,
+    "Starters": 11,
+    "Fried Rice and Noodles": 9
+  },
+  "dietary_labels": {
+    "veg": 35
+  },
+  "photos_downloaded": 10,
+  "photos_not_listed": 25,
+  "description_status": {
+    "listed": 16,
+    "not_listed": 11,
+    "partial": 8
+  },
+  "price_range_inr": [
+    52,
+    235
+  ],
+  "photo_dimensions": [
+    130,
+    130
+  ],
+  "notes": [
+    "Prices and dietary labels are the values listed on the public order page at extraction time, not restaurant-verified production data.",
+    "Descriptions are factual summaries of visible descriptions; partial means the source displayed truncated text and not_listed means no description was available.",
+    "The ten downloaded photos are source thumbnails, preserved byte for byte in their actual formats. No photos were fabricated for missing items. Review rights and visual quality before publication."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "printed_menu_restaurants": 3,
+  "printed_menu_pages": 12,
+  "printed_menu_primary_rows": 193,
+  "printed_menu_alternate_rows": 82,
+  "printed_menu_item_counts": {
+    "grill_house": 5,
+    "wok_on_roll": 79,
+    "d_rooftop_dhaba": 109
+  },
+  "printed_menu_embedded_photo_rows": 87,
+  "printed_menu_dietary_labels": {
+    "non-veg": 49,
+    "egg": 1,
+    "not_stated": 94,
+    "veg": 49
+  }
+}

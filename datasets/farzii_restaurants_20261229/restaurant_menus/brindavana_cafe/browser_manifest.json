@@ -1,0 +1,595 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/brindavana-cafe-yelahanka-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "idli_single_7f793bc6a86e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/idli_single_7f793bc6a86e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/fff/96f9654aa725275780212c206bdb1fff.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7f793bc6a86ee3389c03c7023cdd6817c4b868287739e9ae28b3ad7bf73b0130",
+      "file_size": 1317,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Idli Single"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "double_idli_vade_7cb7b3367727.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/double_idli_vade_7cb7b3367727.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3cc/04425fabb17f1fda9f196da80c3d33cc.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7cb7b33677275e14b613eb29eb351acf63c6874fadad5b3d40be84246a645e9a",
+      "file_size": 1644,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Double Idli Vade"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chow_chow_bath_9997c74494cf.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/chow_chow_bath_9997c74494cf.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/797/2dd79154f0ee481da508cfb101309797.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9997c74494cfba5c83907ea7e382fd718276609542601f6270c000cd4c781fe9",
+      "file_size": 1425,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chow-Chow Bath"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ghee_pudi_thatte_idli_1no_3c5307341699.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/ghee_pudi_thatte_idli_1no_3c5307341699.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/dc9/58e2859e644239cd694103ecda611dc9.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3c5307341699e2c38edd7b128847bae742254de6c5093c7cf7254b0f13846c88",
+      "file_size": 2396,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ghee Pudi Thatte Idli (1no)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "idli_2_no_f6b08fa4de66.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/idli_2_no_f6b08fa4de66.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/83a/26448520e6f192c5b43d632a2387383a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f6b08fa4de662dd9d128d7f47730c6235ddc737938f6c2cdbf303a95c472953b",
+      "file_size": 1366,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Idli (2 No)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "rice_bath_8cccc9733f4d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/rice_bath_8cccc9733f4d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1d9/413865e18e74d74967457902ad2f81d9.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8cccc9733f4d4483db64b97c793d5373fae40c0d54e60893e51e9f0fc85bfdd5",
+      "file_size": 2273,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Rice Bath"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "single_idli_vade_4e0994e3c549.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/single_idli_vade_4e0994e3c549.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3cc/ac772ed6615a024e57f313b9a65b23cc.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4e0994e3c549652b4c36ddeb309089ec1bda50a2da6411d079beae27d4e7385d",
+      "file_size": 1416,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Single Idli Vade"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "khara_bath_ef191a2ed74f.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/khara_bath_ef191a2ed74f.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d10/2a4eed4fdc965741fbff7f6611d10d10.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "ef191a2ed74f71155114be05a6ca40a848031f21beabdaf4ba03666487a1e77b",
+      "file_size": 3874,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Khara Bath"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "curd_rice_baded3f944e0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/curd_rice_baded3f944e0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5ee/cb8358d91429c9247e4cb197dacb75ee.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "baded3f944e01d4ef1738af2a1ad3205b92f909f8218db48123857e0c1d8929b",
+      "file_size": 1433,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Curd Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "thatte_idli_1_no_e97eab3bc3b4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/thatte_idli_1_no_e97eab3bc3b4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/33e/67e35f8dfeba69322e1aef4f53f2433e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e97eab3bc3b4e45f2ce2d3bd176693a86493102a30329accd4420060d49b0db1",
+      "file_size": 1367,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Thatte Idli (1 No)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "babycorn_chilly_c84b7997020d.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/babycorn_chilly_c84b7997020d.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/abd/ea3e7593353cef4158d0fca575b49abd.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "c84b7997020d7be4f42822e305529389f15db5e83fcd6f4444ced8bda1d4b5dc",
+      "file_size": 2684,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Babycorn Chilly"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "babycorn_65_16ffee462746.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/babycorn_65_16ffee462746.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/002/a8990493ff46c44ab74e0320701ea002.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "16ffee462746c19f2f0b83512b3ea2237732de26069b9ef3fda100167ffe537e",
+      "file_size": 2268,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Babycorn 65"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "babycorn_pepper_dry_65efe6d48144.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/babycorn_pepper_dry_65efe6d48144.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/801/c8918403561dd1da8da8da3a1f4a6801.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "65efe6d481449141e485d7446ef0688dd484823292a668a1bb5c849dc2a51fd5",
+      "file_size": 2908,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Babycorn Pepper Dry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "crazy_paneer_ba7b56b091c6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/crazy_paneer_ba7b56b091c6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/939/c496f9de33c2fae7c095fb300c5e7939.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ba7b56b091c6a81e899170c59fde52d9bda307fe756838474f7aef29fbbefc6e",
+      "file_size": 2733,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Crazy Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "gobi_chilly_a07644e780a7.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/gobi_chilly_a07644e780a7.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/eb4/728e1a331de7f3b11875a3fa06e54eb4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "a07644e780a7af01cc29e4d9cfa385f44d8abcd29676d576c0922387bb2ed31c",
+      "file_size": 2642,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Gobi Chilly"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "gobi_65_adaa49fe03c5.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/gobi_65_adaa49fe03c5.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/78d/8ea74a1013488fed3c08e64588d3478d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "adaa49fe03c59897188b592fb1fc3a5f00aad36ce6716d3db88eb30628b9d8f3",
+      "file_size": 2920,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Gobi 65"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "babycorn_manchurian_d12bd2b52acc.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/babycorn_manchurian_d12bd2b52acc.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e46/f6bac48506289d4f2b160862aa595e46.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "d12bd2b52acc279021b2a6ec73449113af6ce3f03b0d47d3621de4079855c859",
+      "file_size": 2968,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Babycorn Manchurian"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_chilly_32bbfb4c983d.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/mushroom_chilly_32bbfb4c983d.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/425/c557a53a8233dc8ddf96a1d4934c9425.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "32bbfb4c983d8561f700a76db0a259b0da2b9196b54218721048021a6e5e1367",
+      "file_size": 2832,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Chilly"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_65_1e5390867db5.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/mushroom_65_1e5390867db5.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/249/0bd9f7039dd35d485fef2bbbb0438249.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "1e5390867db5ed529b6fecf259e5fde1f3cd02026af3ce3f5637fc5bfcb0745c",
+      "file_size": 2300,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom 65"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "gobi_manchurian_ff851b97a90d.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/gobi_manchurian_ff851b97a90d.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ce0/43825873bcdbff30b2c7b0ced0ddcce0.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "ff851b97a90ded77898e151b7ba9ab4f024eec1f3c4385cdb059f56981e51973",
+      "file_size": 3494,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Gobi Manchurian"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "gobi_pepper_dry_275727f0de42.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/gobi_pepper_dry_275727f0de42.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3fd/a17f900bafe117b3f61e7ab173a493fd.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "275727f0de42da649eaaa757eb665b004c8c45016860c955b12986aae94f594c",
+      "file_size": 3365,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Gobi Pepper Dry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "lemon_paneer_aabff98df217.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/lemon_paneer_aabff98df217.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7a5/1133c1c209608893abac84b131fd47a5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "aabff98df21743a34cda21225639f5ffb02fad70a289d76a875e5006fa3252c8",
+      "file_size": 2659,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Lemon Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_kabab_09e777b15d89.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/mushroom_kabab_09e777b15d89.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/37e/a50d2f4a80ac99971ec6b6693fdc837e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "09e777b15d896b613e93f606a2e7134a56310650840bb4384ffd32c48931d464",
+      "file_size": 2907,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Kabab"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_pepper_dry_27e1265dc26c.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/mushroom_pepper_dry_27e1265dc26c.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/69c/ab15acb78fd3c0d880594ed58332669c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "27e1265dc26c266d864884c550c090a8a5f8059ccb6a9c43fecdf843e9b0287b",
+      "file_size": 2800,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Pepper Dry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_manchurian_f51f2b0bcb93.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/mushroom_manchurian_f51f2b0bcb93.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f10/524adae04c2d31a35c6300e3cf602f10.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "f51f2b0bcb93bc657ffe10c8d5ef80f571e9f841bcc76b76406e0c7968a2309a",
+      "file_size": 3132,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Manchurian"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_chilly_48ed6d012f91.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/paneer_chilly_48ed6d012f91.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/599/9477c1045122915a4a226802bf88d599.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "48ed6d012f917953a691353284e2d03f3301b1e92bb04565c032f477a8632cd9",
+      "file_size": 2970,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Chilly"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_65_c06752b26435.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/paneer_65_c06752b26435.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/743/da2f8732ac0ad0064d1fa99bf6294743.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c06752b264355ac788b6ab4be00d9008f844dd97bae1fdac6e5f4125a448b0d7",
+      "file_size": 3126,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer 65"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_kabab_74fc657f3c18.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/paneer_kabab_74fc657f3c18.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/936/51d585aeddde7789a3b21955fa5a0936.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "74fc657f3c18936afcf6c6bf00e144af0a1cc022b3fe6caa505dca659011f63e",
+      "file_size": 2839,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Kabab"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tangy_babycorn_58de6ee12c1d.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/tangy_babycorn_58de6ee12c1d.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bb3/8a039df49a8db28262bc348826922bb3.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "58de6ee12c1d21b8dd61d57373bafacd516e0ad962654ec1e3b61e16e11e045d",
+      "file_size": 2332,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tangy Babycorn"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_pepper_dry_ba52f2afc701.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/paneer_pepper_dry_ba52f2afc701.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0fd/d1e793edc70a891bab24623aea6910fd.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "ba52f2afc701c9892d04670db5ed1d87f832450079bc2721ed045026bbe147d8",
+      "file_size": 2808,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Pepper Dry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tangy_paneer_9177862f14af.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/tangy_paneer_9177862f14af.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/439/f84fb5383ce2ec98fb3474c17a7b9439.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9177862f14afcc233c90146cf683ea9679efc8ad98d2522a75db78cae1d58547",
+      "file_size": 2703,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tangy Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_manchurian_35bff94fc7bd.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/paneer_manchurian_35bff94fc7bd.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/193/383ade694e55b53e772da4a37e892193.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "35bff94fc7bdc332cedaca511aba0771679cc88661612f0e17491629b1b8ac70",
+      "file_size": 2659,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Manchurian"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "burnt_chilli_garlic_fried_rice_625a5bf8a002.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/burnt_chilli_garlic_fried_rice_625a5bf8a002.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ad2/1a5c8c4d4ab292247de78fb6194a1ad2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "625a5bf8a002d2704c360b4565a536e81004bee16f33d7877985cc7b187bab98",
+      "file_size": 2646,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Burnt Chilli Garlic Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "burnt_chilli_garlic_noodles_3b81f4357ef2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/burnt_chilli_garlic_noodles_3b81f4357ef2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a0d/ec88042ad0396992bb9fa4ab24f4fa0d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3b81f4357ef282f974ba29ba5bfe66521febbf71b255f118040bdedb2af4d680",
+      "file_size": 2136,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Burnt Chilli Garlic Noodles"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_fried_rice_9b700707c288.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/paneer_fried_rice_9b700707c288.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e2a/1a16743496b89ba92cd6f31c57717e2a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9b700707c288d1da1acb65dc35df9d56f6bc5d035d6a79becfd3583c4a6ab3d1",
+      "file_size": 1911,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_noodles_1307dd980c07.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/mushroom_noodles_1307dd980c07.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/eee/056e3ed704bcae7e35a8f13ef3647eee.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "1307dd980c07ceaa158507545db64a85e5c36ebfc764206ab7a406735a6e6ec0",
+      "file_size": 2330,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Noodles"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_fried_rice_dfe857aa55f7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/mushroom_fried_rice_dfe857aa55f7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/08c/1d87457da80d34c6f27de883bd04308c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "dfe857aa55f7a0a19ebaa5cfd4b703001ae89d4a58176f44ac2ce98e40207b50",
+      "file_size": 2208,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_noodles_2ebfe3dd8db4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/paneer_noodles_2ebfe3dd8db4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e22/274e587273a2694d5dd777b92580de22.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2ebfe3dd8db447ab48f645bc2b78eb7afcacf65b41f255524405ed65949329cb",
+      "file_size": 1839,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Noodles"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "schezwan_fried_rice_faa5370efad3.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/schezwan_fried_rice_faa5370efad3.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/af8/9e1b8a46c10816694bda248753b49af8.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "faa5370efad3075c0e08fb4a25493cb405b3c6a938ce617aaabb70f254b267c2",
+      "file_size": 2226,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Schezwan Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_fried_rice_d250044aaef8.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/veg_fried_rice_d250044aaef8.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ecc/7deeafbeace8553321e5caa43e04eecc.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d250044aaef8e17514e626900fa5b27993e20024a01c324320ef1ad795b0281e",
+      "file_size": 1792,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_noodles_3e19e3ba0e58.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/veg_noodles_3e19e3ba0e58.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/50d/5ad69d6c0e5a31b888c59c505721950d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3e19e3ba0e58be6f690e97ebbefd1d11ff8f5f3e12419548efcf7682a3ff14e9",
+      "file_size": 2097,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Noodles"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "schezwan_noodles_de2e257aab35.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/brindavana_cafe/source_photos/schezwan_noodles_de2e257aab35.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a79/413af9827f3540ca82821871fc8c1a79.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "de2e257aab35f2df30cf34da6d7db7ee1917448c95e88ec5af9dc8e7b28292dd",
+      "file_size": 2424,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Schezwan Noodles"
+      ]
+    }
+  ],
+  "errors": []
+}

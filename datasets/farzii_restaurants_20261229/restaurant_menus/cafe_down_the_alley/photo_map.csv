@@ -1,0 +1,45 @@
+food_name,source_filename,menu_row_id,category
+Cheese Maggi,cheese_maggi_9ec84ef1bbb1.avif,cafe_down_the_alley:0001,Maggi
+Chicken Maggi,chicken_maggi_739f909780fb.avif,cafe_down_the_alley:0002,Maggi
+Chilli Maggi,chilli_maggi_930a5fb226fb.avif,cafe_down_the_alley:0003,Maggi
+Egg Maggi,egg_maggi_ddaf78a58be4.avif,cafe_down_the_alley:0004,Maggi
+Masala Maggi,masala_maggi_0388e4efa814.avif,cafe_down_the_alley:0005,Maggi
+Cheese Omelette,cheese_omelette_8d063b5fab49.avif,cafe_down_the_alley:0006,Omelette
+Masala Omelette,masala_omelette_e5f8aea11dc0.avif,cafe_down_the_alley:0007,Omelette
+Starks Mushroom Omelette,starks_mushroom_omelette_70194542d403.avif,cafe_down_the_alley:0009,Omelette
+Cheesy Jalapeno Nuggets,cheesy_jalapeno_nuggets_ad0377e9e602.avif,cafe_down_the_alley:0010,Chomp Chomp (Quick Bites)
+Chicken Garlic Fingers,chicken_garlic_fingers_706eadaf13b2.avif,cafe_down_the_alley:0011,Chomp Chomp (Quick Bites)
+French Fries,shared_photo_5de8539c014c.avif,cafe_down_the_alley:0012,Chomp Chomp (Quick Bites)
+Potato Wedges,potato_wedges_b898b36f3530.webp,cafe_down_the_alley:0013,Chomp Chomp (Quick Bites)
+Veg Nuggets,veg_nuggets_09b74396fbd1.avif,cafe_down_the_alley:0014,Chomp Chomp (Quick Bites)
+Chilli Mushroom,chilli_mushroom_5358a74f8dab.avif,cafe_down_the_alley:0016,Veg Starter
+Chilli Paneer,chilli_paneer_f703a8362f97.avif,cafe_down_the_alley:0017,Veg Starter
+French Fries.,shared_photo_5de8539c014c.avif,cafe_down_the_alley:0019,Veg Starter
+French Toast (egg),french_toast_egg_d19a758e56aa.avif,cafe_down_the_alley:0020,Veg Starter
+Honey Chilli Gobi,honey_chilli_gobi_0bdf071f6679.avif,cafe_down_the_alley:0021,Veg Starter
+Plain Nachos,plain_nachos_33e8c6e533df.avif,cafe_down_the_alley:0023,Veg Starter
+Veg Chilli Gobi,veg_chilli_gobi_b7156d83af89.avif,cafe_down_the_alley:0024,Veg Starter
+Chicken Nuggets.,chicken_nuggets_5818f63a8d03.avif,cafe_down_the_alley:0028,Non-veg Starter
+Chilli Chicken,chilli_chicken_3d6245cd9c7b.avif,cafe_down_the_alley:0031,Non-veg Starter
+Crispy Fried Chicken,crispy_fried_chicken_f18e7f9b993b.avif,cafe_down_the_alley:0032,Non-veg Starter
+Honey Chilli Chicken,honey_chilli_chicken_509d3798a7b5.webp,cafe_down_the_alley:0033,Non-veg Starter
+Crispy Chicken Burger,crispy_chicken_burger_78cf5ebc569c.jpg,cafe_down_the_alley:0034,Burgers
+Hulks Chicken Burger,hulks_chicken_burger_c9a9089687ff.avif,cafe_down_the_alley:0036,Burgers
+Chilli Cheese Sandwich,chilli_cheese_sandwich_e856d2bae91b.avif,cafe_down_the_alley:0040,Croissant Sandwich
+Egg Sandwich,egg_sandwich_062b8d55b122.avif,cafe_down_the_alley:0041,Croissant Sandwich
+Fresh Veggie Sandwich,fresh_veggie_sandwich_e577de4a854f.avif,cafe_down_the_alley:0043,Croissant Sandwich
+Tandoori Chicken Sandwich,tandoori_chicken_sandwich_52529c1e91bf.avif,cafe_down_the_alley:0045,Croissant Sandwich
+Chicken Alfredo Pasta,chicken_alfredo_pasta_be90e7f195ab.avif,cafe_down_the_alley:0047,Pasta
+Chicken Arabiata Pasta,chicken_arabiata_pasta_fd4c4a8ccdd9.avif,cafe_down_the_alley:0048,Pasta
+Chicken Lasagna,chicken_lasagna_2ebfcc64f186.avif,cafe_down_the_alley:0049,Pasta
+Raviolli Mushroom,raviolli_mushroom_022d05d98381.avif,cafe_down_the_alley:0050,Pasta
+Veg Alfredo Pasta,veg_alfredo_pasta_c1be37623023.avif,cafe_down_the_alley:0051,Pasta
+Veg Arabiata Pasta,veg_arabiata_pasta_e096fcbcb1df.avif,cafe_down_the_alley:0052,Pasta
+Veg Lasagna,veg_lasagna_01b05fc4c65f.avif,cafe_down_the_alley:0053,Pasta
+Farmhouse Pizza (11 Inch),farmhouse_pizza_11_inch_2885c05474c1.avif,cafe_down_the_alley:0055,"Pizza (11""Thin Crust)"
+Margherita Pizza,margherita_pizza_5823039230f2.avif,cafe_down_the_alley:0056,"Pizza (11""Thin Crust)"
+Chicken Pizza(11 Inch),chicken_pizza_11_inch_d64c383b85db.avif,cafe_down_the_alley:0057,"Pizza (11""Thin Crust)"
+Peri Peri Paneer Pizza(11 Inch),peri_peri_paneer_pizza_11_inch_c4791d36f141.avif,cafe_down_the_alley:0058,"Pizza (11""Thin Crust)"
+Tandoori Chicken Pizza(11 Inch),tandoori_chicken_pizza_11_inch_0d856ede86c0.avif,cafe_down_the_alley:0059,"Pizza (11""Thin Crust)"
+Devils Own,devils_own_4649f754f677.jpg,cafe_down_the_alley:0077,Cold Coffee
+Mango Smoothie,mango_smoothie_42f8f589da30.jpg,cafe_down_the_alley:0087,Smoothie

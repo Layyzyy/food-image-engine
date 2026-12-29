@@ -1,0 +1,24 @@
+restaurant_slug,restaurant,source_url,status,menu_items,menu_count_displayed,category_count,photos_listed,photo_rows_downloaded,unique_photo_files,missing_photos,photo_download_failures
+house_of_vadapav,House Of Vadapav,https://www.zomato.com/bangalore/house-of-vadapav-1-banashankari-bangalore/order,completed,56,56,8,20,20,20,36,0
+hotel_kengeri_navayuga,Hotel Kengeri Navayuga,https://www.zomato.com/bangalore/hotel-kengeri-navayuga-kengeri-bangalore/order,completed,17,17,4,16,16,16,1,0
+biryani_bazaar,Biryani Bazaar,https://www.zomato.com/bangalore/biryani-bazaar-btm-bangalore/order,completed,85,85,9,18,18,18,67,0
+snack_hub,Snack Hub,https://www.zomato.com/bangalore/snack-hub-2-nagarbhavi-bangalore/order,completed,89,89,17,4,4,1,85,0
+nammane_coffee,Nammane Coffee,https://www.zomato.com/bangalore/nammane-coffee-kengeri-bangalore/order,completed,57,57,8,0,0,0,57,0
+ayodhya_upachar,Ayodhya Upachar,https://www.zomato.com/bangalore/ayodhya-upachar-banashankari/order,review_required,151,151,17,150,146,146,1,4
+legacy_brewing_company,Legacy Brewing Company,https://www.zomato.com/bangalore/legacy-brewing-company-1-rajarajeshwari-nagar-bangalore/order,review_required,213,213,20,178,175,174,35,3
+the_bangalore_grills_and_more,The Bangalore Grills And More,https://www.zomato.com/bangalore/the-bangalore-grills-and-more-banashankari-bangalore/order,review_required,17,17,5,12,10,10,5,2
+pizza_bake_house,Pizza Bake House,https://www.zomato.com/bangalore/pizza-bake-house-vijay-nagar-bangalore/order,review_required,92,92,12,51,47,46,41,4
+basaveshwara_food_corner,Basaveshwara Food Corner,https://www.zomato.com/bangalore/basaveshwara-food-corner-yeshwantpur-bangalore/order,review_required,21,21,2,6,4,4,15,2
+rajanna_miltry_hotel,Rajanna Miltry Hotel,https://www.zomato.com/bangalore/rajanna-miltry-hotel-mg-road-bangalore/order,completed,32,32,7,3,3,3,29,0
+cake_world,Cake World Cakes Cafe N Resto,https://www.zomato.com/bangalore/cake-world-cakes-cafe-n-resto-nagarbhavi-bangalore/order,completed,221,221,13,0,0,0,221,0
+aaliyah_cafe,Aaliyah Cafe,https://www.zomato.com/bangalore/aaliyah-cafe-nagarbhavi-bangalore/order,review_required,39,39,7,36,35,28,3,1
+brindavana_cafe,Brindavana Cafe,https://www.zomato.com/bangalore/brindavana-cafe-yelahanka-bangalore/order,completed,48,48,4,42,42,42,6,0
+sri_govindam_veg,Sri Govindam Veg,https://www.zomato.com/bangalore/sri-govindam-veg-1-kengeri-bangalore/order,review_required,66,66,7,3,2,2,63,1
+cafe_down_the_alley,Café Down The Alley,https://www.zomato.com/bangalore/caf%C3%A9-down-the-alley-banashankari/order,review_required,104,104,21,46,44,43,58,2
+hotel_rk_family_restaurant,Hotel RK Family Restaurant,https://www.zomato.com/bangalore/hotel-rk-family-restaurant-uttarahalli-bangalore/order,review_required,178,178,9,131,125,125,47,6
+stories_bar_kitchen,Stories Bar & Kitchen,https://www.zomato.com/bangalore/stories-bar-kitchen-rajajinagar-bangalore/order,completed,110,110,10,74,74,74,36,0
+nammura_upachara,Nammura Upachara,https://www.zomato.com/bangalore/nammura-upachara-basaveshwara-nagar/order,review_required,77,77,9,34,33,33,43,1
+banashankari_donne_biryani_hotel,Banashankari Donne Biryani Hotel,https://www.zomato.com/bangalore/banashankari-donne-biryani-hotel-banashankari-bangalore/order,review_required,8,8,2,6,5,5,2,1
+grill_house,,https://www.zomato.com/bangalore/grill-house-1-banaswadi-bangalore,printed_menu_captured,,,,,,,,
+wok_on_roll,,https://www.zomato.com/bangalore/wok-on-roll-banashankari-bangalore,printed_menu_captured,,,,,,,,
+d_rooftop_dhaba,,https://www.zomato.com/bangalore/d-rooftop-dhaba-nagarbhavi-bangalore,printed_menu_captured,,,,,,,,

@@ -1,0 +1,49 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/rajanna-miltry-hotel-mg-road-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "chicken_lollipop_7018877c6ba0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/rajanna_miltry_hotel/source_photos/chicken_lollipop_7018877c6ba0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f05/0e85efdbb374add68a5a1d51904d9f05.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7018877c6ba03fa1ee030767f925d2901649234feed96d800553e3280b8e1ffd",
+      "file_size": 3395,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Lollipop"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_biryani_1f1b3c201ee8.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/rajanna_miltry_hotel/source_photos/chicken_biryani_1f1b3c201ee8.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b2f/c632b3b7afec9296f0797ef7b93dbb2f.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1f1b3c201ee867cfcd8785bda41d8fb69e314d2f74dbd35bbbb416559a938227",
+      "file_size": 3087,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Biryani"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mutton_biryani_459e3d00a06d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/rajanna_miltry_hotel/source_photos/mutton_biryani_459e3d00a06d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c75/3c0212e8e64d6dda6108b1b6b9633c75.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "459e3d00a06df183eb0afe998e740211bd9e3c9de5b27aaa494808a0e1783bc4",
+      "file_size": 3319,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mutton Biryani"
+      ]
+    }
+  ],
+  "errors": []
+}

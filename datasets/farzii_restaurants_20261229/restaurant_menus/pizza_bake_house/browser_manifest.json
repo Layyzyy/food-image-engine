@@ -1,0 +1,652 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/pizza-bake-house-vijay-nagar-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "shared_photo_88271ff6b712.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/shared_photo_88271ff6b712.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d9f/676787dd069f45755c673748f4c62d9f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "88271ff6b712d34013e04797e6059ac0add73e45b54306b26913abf34299d344",
+      "file_size": 3435,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Paneer Pizza",
+        "Schezwan Paneer Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheesy_classic_pizza_a4fc0f1cfd5f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/cheesy_classic_pizza_a4fc0f1cfd5f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c61/90028d72aeda1865ec5c0b9179c40c61.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a4fc0f1cfd5f499a5b668c5f0a904843bb2eecc55d9f146f74d00ec9f01473e2",
+      "file_size": 4141,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheesy Classic Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "peppy_paneer_pizza_3e275fe9ab00.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/peppy_paneer_pizza_3e275fe9ab00.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b53/67fd074eb33ee66c42acf474c0b69b53.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "3e275fe9ab0051bc7003456523e1763bfe460c27d266b927012f6b2fde1075b0",
+      "file_size": 3432,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Peppy Paneer Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "green_paradise_pizza_364508531e3b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/green_paradise_pizza_364508531e3b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b2a/45e3f69fabb7f1ff87dc1d69ef87db2a.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "364508531e3b49e69e109112818fe778d04146997af2ef1d3ac676c5090728c0",
+      "file_size": 4730,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Green Paradise Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pasta_pizza_5155afc6651b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/pasta_pizza_5155afc6651b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/34d/46b28aa0367aabfa31fb9b0bc216634d.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5155afc6651bae962cf3ca5b03ef08c94d91036998bebfbe8ac4691300bd8252",
+      "file_size": 3087,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pasta Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "sweet_corn_pizza_21b15a458ee1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/sweet_corn_pizza_21b15a458ee1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/014/8f2876abdf231cd94b0f6860d2983014.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "21b15a458ee18eacda3bf9096700b119e0a4920c206b396603bbf06650be557c",
+      "file_size": 3468,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Sweet Corn Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "grilled_paneer_pizza_f92f80964c13.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/grilled_paneer_pizza_f92f80964c13.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1f7/dc3420784f2fe555d580dcd37ca301f7.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f92f80964c13f36c2a951db7c83e520958ec52e078ef6af447e0bbdfe6861ea8",
+      "file_size": 2922,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Grilled Paneer Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "double_cheese_margherita_pizza_9a5a1c86bad9.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/double_cheese_margherita_pizza_9a5a1c86bad9.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ec4/7bbc5af00b739ee2f372638e8e624ec4.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9a5a1c86bad9c3cc916a95f39c3d5b34ea19057c806b744952ddabb8e544deda",
+      "file_size": 3035,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Double Cheese Margherita Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_makhani_pizza_b8ba87dff79a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/paneer_makhani_pizza_b8ba87dff79a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0fe/017c456934bc6e869d161ad2404710fe.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b8ba87dff79a275a45ca697f1b9d520ec56a19a47b4625a74a034753f27e7cce",
+      "file_size": 4311,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Makhani Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_onion_pizza_27a407911066.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/paneer_onion_pizza_27a407911066.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/46c/771b4e0cccdda3a0b7f2a8becc7c946c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "27a407911066df5992b41474a7fd7765d55042c74f1dd029b4d25666a192d71f",
+      "file_size": 4037,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Onion Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_pizza_682671f75b6c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/mushroom_pizza_682671f75b6c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b4b/85b25527a25dd1031d07b22da7c8eb4b.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "682671f75b6cb6f91391a241e33aa0572997524586629b0d032985f7bd35e89e",
+      "file_size": 4879,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "onion_pizza_3fdbb82a3727.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/onion_pizza_3fdbb82a3727.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9fb/63a74c0cbe48329cb6cbb445a2e869fb.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3fdbb82a37270742159df8730bf2bc9987102e48922b6766b6bb7088fbd9550b",
+      "file_size": 4157,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Onion Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_exotic_pizza_e0f09c17791a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/veg_exotic_pizza_e0f09c17791a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/baf/8914288b3f2dd13809fd7bec7f217baf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e0f09c17791a6bc4d4e196c94ea336a27c8abe271951443904cc9ea69235f428",
+      "file_size": 4113,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Exotic Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_burger_79693effeb07.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/veg_burger_79693effeb07.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/00b/2dab289bd9673db2495621c171ec700b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "79693effeb0722998f71282ee2daab0d0e053d0c1fc8e29abc00ba46167ee81b",
+      "file_size": 2835,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Burger"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "sweet_corn_sandwich_1957a521b69f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/sweet_corn_sandwich_1957a521b69f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/59f/3e89f8f5415e086d8cf9f9d6ab1b859f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1957a521b69fe9ae43ca61f53123101e52e152db233161985639de23fc690e5d",
+      "file_size": 2826,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Sweet Corn Sandwich"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_cheese_burger_09d67547a14d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/veg_cheese_burger_09d67547a14d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/44b/20fef9be35bcbc676000a3993cbda44b.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "09d67547a14db0a08807ffe06b8678ca20c5b0af533a1659e0121333c7bb51da",
+      "file_size": 2954,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Cheese Burger"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "french_fries_ed4bbc5145b4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/french_fries_ed4bbc5145b4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8c6/f6639212c557abc13787c66b343568c6.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ed4bbc5145b43183b520d7fea9ae8f9b36c766976bd659c40ab7406494dc0a1e",
+      "file_size": 1669,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "French Fries"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_mixed_fried_momos_6_pieces_31d9c81c472e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/veg_mixed_fried_momos_6_pieces_31d9c81c472e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ce9/9af7eaf6725842a87dbd5042efc2bce9.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "31d9c81c472e088464ef524b76c1722263d73daaf3b2044239931d471a70f394",
+      "file_size": 2483,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Mixed Fried Momos [6 Pieces]"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_fried_momos_6_pieces_697ad01f5f88.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/paneer_fried_momos_6_pieces_697ad01f5f88.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/cfa/7e36db9f5b820c9387a48cbe0e010cfa.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "697ad01f5f8848d696c8c827054bb52502e6b829c6955458ec21520bb5b69b63",
+      "file_size": 2470,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Fried Momos [6 Pieces]"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_corn_fried_momos_6_pieces_051558e33ca8.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/cheese_corn_fried_momos_6_pieces_051558e33ca8.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/caf/ee4d3a9feed9c1d3a83f2ce11d1c0caf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "051558e33ca8537cf1e110789bdece558c8d6a4481d7c2f8c712438508dec930",
+      "file_size": 2232,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Corn Fried Momos [6 Pieces]"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "vanilla_milkshake_a56a520160bc.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/vanilla_milkshake_a56a520160bc.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/92c/dc60ce40bda3cab013f4c488999b592c.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "a56a520160bc80aa7f75d80abc7e6d74208ec6c2df0aae6dec8c85daf377c060",
+      "file_size": 1122,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Vanilla Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "strawberry_milkshake_9748e22da0e3.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/strawberry_milkshake_9748e22da0e3.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0f4/d939b466975cbd9277fdb6563489c0f4.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9748e22da0e3e11ea97dd24469778bde17e2ad9eaddac66cb27b4c72a38b4f65",
+      "file_size": 1287,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Strawberry Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cold_coffee_milkshake_45dce8325b27.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/cold_coffee_milkshake_45dce8325b27.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/880/77404664adac84c4e540b9005e194880.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "45dce8325b2700a1c89bd7872f2e2298befa16275720d6f579b11af1e0404011",
+      "file_size": 1752,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cold Coffee Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "five_star_milkshake_1de8610c1f2f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/five_star_milkshake_1de8610c1f2f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/673/f306472b8f3f3275c3efa195c8ace673.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "1de8610c1f2f4a939d1b65bd7c67ae1610578edea81e5809b0e9929489eae796",
+      "file_size": 1072,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Five Star Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "rose_milkshake_bd2c8d34dc72.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/rose_milkshake_bd2c8d34dc72.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c08/da55fbb56291da6815f3b56f48a20c08.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "bd2c8d34dc72d0942716b817b7d10692103039387ca9399835dac31abdbe10e4",
+      "file_size": 1257,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Rose Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "fruit_punch_milkshake_b08896862b98.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/fruit_punch_milkshake_b08896862b98.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b09/58375c92b53e39442287c1320b1e8b09.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b08896862b9838abcfc0ccdf9da5eca2cf507c09253310357a89f74062e7f232",
+      "file_size": 1245,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Fruit Punch Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "snicker_milkshake_e03f21fa1938.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/snicker_milkshake_e03f21fa1938.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/470/377df977e865e0d0cd49fedab8cd4470.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e03f21fa1938c7d3dfda2275962a716896747fe66d66c409d91f99623963b2d1",
+      "file_size": 1078,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Snicker Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chocolate_oreo_milkshake_7c216cac7c01.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/chocolate_oreo_milkshake_7c216cac7c01.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/561/01e77fcda9043270bcb19b74e5776561.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7c216cac7c0179e3810c452b540e167f18031c23651c963b206f908d5dd1f573",
+      "file_size": 1587,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chocolate Oreo Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "butterscotch_milkshake_e802203c43d7.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/butterscotch_milkshake_e802203c43d7.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1d3/f725ba7c42cc2c832391ca73efdac1d3.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e802203c43d78839b2fe4e3908d287b75af541b9a49f72244814e9c0e83d128a",
+      "file_size": 1099,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Butterscotch Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "blue_lagoon_mocktail_93e44dc96709.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/blue_lagoon_mocktail_93e44dc96709.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/6ae/230995f8cb42b82dd53831b0c299d6ae.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "93e44dc967090ae75b1bf5678fd477ded2f85ced55326dccd9c219dc9049a1e5",
+      "file_size": 847,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Blue Lagoon Mocktail"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "blue_temptation_milkshake_8f96b1bed000.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/blue_temptation_milkshake_8f96b1bed000.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/693/e3e2743537143fecf805192937738693.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8f96b1bed0007d8acd4e7591d5031789303c773d3763da3edcfc6072455fa4dd",
+      "file_size": 1164,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Blue Temptation Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "nutella_milkshake_71663664f5ea.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/nutella_milkshake_71663664f5ea.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2cc/b447510232dadb66cacd61aacf6432cc.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "71663664f5ea9cbe98eaaaaf60dac6dd55403e7071094dd8c85ab2fe399148fc",
+      "file_size": 1904,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Nutella Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "virgin_mojito_6006e81055f1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/virgin_mojito_6006e81055f1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/48e/92c0031759d6be8bb9a23af211a1948e.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6006e81055f1ec6b393b116705f749472c8a52768c0df77f4e4058a3e593ffae",
+      "file_size": 1131,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Virgin Mojito"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "sundowner_mocktail_f21a567fd65f.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/sundowner_mocktail_f21a567fd65f.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f8d/4585042954d694fca22dcc6a81f29f8d.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "f21a567fd65f419d570da6e5102f66755d011eec4d82eebbdc1c1ceabce55b2f",
+      "file_size": 1476,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Sundowner Mocktail"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "fruit_punch_mocktail_41304dfe5748.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/fruit_punch_mocktail_41304dfe5748.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/725/d816195c2ada79017d90ff81e5237725.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "41304dfe5748f1253a56d93e94bb5d0ea35df19d9caa0764c27bcf1069397375",
+      "file_size": 1520,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Fruit Punch Mocktail"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pineapple_milkshake_f260e20f3154.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/pineapple_milkshake_f260e20f3154.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c6a/53e3cf0adc24beb611028939967d3c6a.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f260e20f31547e90a02e243c49a4afe573c9a26a9da443bb770c7ec3aee3b2b2",
+      "file_size": 1194,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pineapple Milkshake"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "pina_colada_mocktail_7bdad6e58e19.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/pina_colada_mocktail_7bdad6e58e19.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ba8/70052c4e82a09ce9efa581264eeccba8.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "7bdad6e58e1971ff763e449500a92e149c124d227d9f0a3b048ca95ad0439134",
+      "file_size": 2128,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Pina Colada Mocktail"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "coca_cola_300_ml_d909101f261e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/coca_cola_300_ml_d909101f261e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/923/da69fa85103f950557c4e3317ffe7923.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d909101f261e0f65244502895ee615cd64c815510b401e11e10278a1b0fb006c",
+      "file_size": 994,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Coca-Cola (300 ml)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "choco_lava_d22daa1d8bd2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/choco_lava_d22daa1d8bd2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5a1/e57710ed1a57a4e53af8349d0da7e5a1.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d22daa1d8bd2ef5d73bc886c24578e47614388c7b7f9a45fe55255e2f9aecfa5",
+      "file_size": 3220,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Choco Lava"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "walnut_brownie_6f81c8e4222a.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/walnut_brownie_6f81c8e4222a.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bf2/98220518e942543afe1094a3173bebf2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6f81c8e4222a34601078fa79e16bda5dc7b2cf895a7638e1bcc43ec3b6ae8cba",
+      "file_size": 2173,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Walnut Brownie"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "lady_lip_mocktail_66e487dabc2c.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/lady_lip_mocktail_66e487dabc2c.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ee1/6219a4974fcce24d3c0ca6c6478fcee1.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "66e487dabc2c1e5d7add01244368cce36425d224fec7ae7cb0fe67fee59b0fee",
+      "file_size": 2327,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Lady Lip Mocktail"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_garlic_bread_ec641a269728.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/cheese_garlic_bread_ec641a269728.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/55c/b4d5efd66fe7bf875b03ca527876455c.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "ec641a269728c6f14ace48f3bf9f38028b84ddcf05128a47d6243ae41d91b291",
+      "file_size": 4620,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Garlic Bread"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "vanilla_ice_cream_140a1e19491a.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/vanilla_ice_cream_140a1e19491a.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/592/8aa8eec2eeebdd289d1fed54de576592.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "140a1e19491afb281046704d90f8d8d93a105b118cc753824e450b106e3fa541",
+      "file_size": 3847,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Vanilla Ice Cream"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "strawberry_ice_cream_590a25a3d7e3.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/strawberry_ice_cream_590a25a3d7e3.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/58f/a93ff1d65594239af13baee1e2aff58f.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "590a25a3d7e38996c8b318ea9af0ea7b7854aa0e736ffaff0133d1d6b76fc0ef",
+      "file_size": 5093,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Strawberry Ice Cream"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "coffee_ice_cream_1_scoop_435f0617d40a.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/coffee_ice_cream_1_scoop_435f0617d40a.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/57a/f16e34a2d0d1d34eb850f978a935a57a.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "435f0617d40a113ba434f92359c3ae0e8cbf5dc2afca96d2084eb110c5d74d88",
+      "file_size": 5150,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Coffee Ice Cream [1 Scoop]"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "butterscotch_ice_cream_ba3c64cc5d9b.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/pizza_bake_house/source_photos/butterscotch_ice_cream_ba3c64cc5d9b.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/60d/43cb13300932bb7789fcc6f93bf8160d.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "ba3c64cc5d9b404c858674ab46827c878945ffa9f328912f91d26c658fa884d5",
+      "file_size": 4972,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Butterscotch Ice Cream"
+      ]
+    }
+  ],
+  "errors": []
+}

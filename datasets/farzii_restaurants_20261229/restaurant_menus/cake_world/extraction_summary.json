@@ -1,0 +1,45 @@
+{
+  "restaurant": "Cake World Cakes Cafe N Resto",
+  "restaurant_slug": "cake_world",
+  "source_url": "https://www.zomato.com/bangalore/cake-world-cakes-cafe-n-resto-nagarbhavi-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "completed",
+  "menu_items": 221,
+  "menu_count_displayed": 221,
+  "category_count": 13,
+  "photos_listed": 0,
+  "photo_rows_downloaded": 0,
+  "unique_photo_files": 0,
+  "missing_photos": 221,
+  "photo_download_failures": 0,
+  "categories": {
+    "Soups and Salads": 15,
+    "Starters": 41,
+    "Main Course": 24,
+    "Breads": 6,
+    "Rice and Biryani": 3,
+    "Fried Rice and Noodles": 12,
+    "Pizza and Pasta": 10,
+    "Burgers and Sandwiches": 12,
+    "Snacks": 10,
+    "Ice Creams": 19,
+    "Falooda": 6,
+    "Desserts": 3,
+    "Drinks (Beverages)": 60
+  },
+  "dietary_labels": {
+    "veg": 154,
+    "non-veg": 64,
+    "egg": 3
+  },
+  "description_status": {
+    "not_listed": 212,
+    "listed": 9
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}

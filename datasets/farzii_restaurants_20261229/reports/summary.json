@@ -1,0 +1,15 @@
+{
+  "structured_restaurants": 20,
+  "completed_photo_inventories": 9,
+  "pending_restaurants": 3,
+  "menu_items": 1681,
+  "photo_rows_downloaded": 803,
+  "unique_photo_files": 790,
+  "missing_photos": 851,
+  "photo_download_failures": 27,
+  "dietary_labels": {
+    "veg": 1175,
+    "non-veg": 466,
+    "egg": 40
+  }
+}

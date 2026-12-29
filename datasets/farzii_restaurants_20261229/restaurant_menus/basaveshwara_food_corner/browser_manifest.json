@@ -1,0 +1,63 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/basaveshwara-food-corner-yeshwantpur-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "gobi_manchurian_200_g_serves_1_903042920237.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/basaveshwara_food_corner/source_photos/gobi_manchurian_200_g_serves_1_903042920237.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5be/9a5a0ab0c965bfe5c484824b9403b5be.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "903042920237e3f17bb5dfba48757e32b1bf4065996c86fbe5085a94f6b91444",
+      "file_size": 2928,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Gobi Manchurian [200 g, Serves 1]"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "masala_dosa_2e8d086b380b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/basaveshwara_food_corner/source_photos/masala_dosa_2e8d086b380b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/cf7/3bca7575948f541ce442415695444cf7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2e8d086b380bf3f6f2afa210bbf58a1d6a9fdf7e02c93041852eff3ae61218fe",
+      "file_size": 1915,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Masala Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "set_dosa_2ce2fe74bfdb.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/basaveshwara_food_corner/source_photos/set_dosa_2ce2fe74bfdb.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/700/703f1d29cee2205aa4c687052ae19700.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2ce2fe74bfdbb54185ebf71f63aced17716f6e32563825b8b87e6d9339c4b538",
+      "file_size": 2364,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Set Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "plain_dosa_73374dcee939.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/basaveshwara_food_corner/source_photos/plain_dosa_73374dcee939.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5fb/92474d44a9f3abebe27ba502ec8905fb.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "73374dcee939aa39409b166ae418dd8536610da993fbe3c938cd3ed5f8b65a9a",
+      "file_size": 3076,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Plain Dosa"
+      ]
+    }
+  ],
+  "errors": []
+}

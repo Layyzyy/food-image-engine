@@ -1,0 +1,26 @@
+{
+  "restaurant_count": 24,
+  "menu_rows": 1909,
+  "order_page_rows": 1716,
+  "printed_menu_rows": 193,
+  "alternate_wok_price_rows_not_in_master": 82,
+  "reference_photo_rows": 813,
+  "mapped_individual_photo_files": 800,
+  "all_saved_individual_photo_files": 820,
+  "unmapped_extra_captures": 20,
+  "printed_menu_pages": 12,
+  "embedded_photo_rows_on_printed_pages": 87,
+  "photo_download_status": {
+    "not_listed": 876,
+    "downloaded": 813,
+    "unavailable": 27,
+    "not_shown_on_menu_page": 106,
+    "embedded_on_saved_page": 87
+  },
+  "dietary_labels": {
+    "veg": 1259,
+    "non-veg": 515,
+    "egg": 41,
+    "not_stated": 94
+  }
+}

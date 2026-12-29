@@ -1,0 +1,24 @@
+{
+  "restaurants": 23,
+  "online_restaurants": 20,
+  "printed_menu_restaurants": 3,
+  "master_menu_rows": 1874,
+  "online_rows": 1681,
+  "printed_menu_rows": 193,
+  "alternate_price_rows_separate": 82,
+  "printed_menu_pages": 12,
+  "online_individual_photo_rows_downloaded": 803,
+  "verified_individual_photo_paths": 790,
+  "unique_image_content_hashes": 790,
+  "online_items_without_photo": 851,
+  "online_photo_download_pending": 27,
+  "printed_rows_with_embedded_photo": 87,
+  "dietary_labels": {
+    "veg": 1224,
+    "non-veg": 515,
+    "egg": 41,
+    "not_stated": 94
+  },
+  "including_prior_sri_krishna_restaurants": 24,
+  "including_prior_sri_krishna_menu_rows": 1909
+}

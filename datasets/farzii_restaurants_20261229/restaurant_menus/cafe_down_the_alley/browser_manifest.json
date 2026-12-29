@@ -1,0 +1,610 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/caf%C3%A9-down-the-alley-banashankari/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "chilli_maggi_930a5fb226fb.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chilli_maggi_930a5fb226fb.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/883/2382568515613e2e0b00a54a7a7c7883.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "930a5fb226fb6ea01f7c4494d58f5933386ef95f1a9ac9dfe1b9f8db3e0b66d2",
+      "file_size": 2994,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Maggi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_maggi_9ec84ef1bbb1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/cheese_maggi_9ec84ef1bbb1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/49d/da42ff8296fb4bcd44ae123d7c43d49d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9ec84ef1bbb1d31a48e85a2e7a18556a363299113043e818c9e6242a57674a73",
+      "file_size": 2469,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Maggi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_maggi_739f909780fb.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chicken_maggi_739f909780fb.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9d7/732391b4a0cd332a61ecbed807e319d7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "739f909780fbf445d4dd4922f81aa31954bee2e305ad655bb2ede36797912aee",
+      "file_size": 3561,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Maggi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "masala_maggi_0388e4efa814.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/masala_maggi_0388e4efa814.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/01c/2a5041e711aefdf5f2c3295f2238101c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0388e4efa81490ef355232b44d2abefe0a013036758ced0fb9b8d9ba5d3abaa5",
+      "file_size": 5053,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Masala Maggi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "egg_maggi_ddaf78a58be4.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/egg_maggi_ddaf78a58be4.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b58/b5835c06de384fd4510e518dbcc9bb58.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ddaf78a58be4a228332135fd2aecaa8f2d32849b5ded3c4ca7ea6e7a925a1813",
+      "file_size": 3749,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Egg Maggi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_omelette_8d063b5fab49.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/cheese_omelette_8d063b5fab49.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3cf/cc068522410ede35b19d17740d50f3cf.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "8d063b5fab49b065682f8771c67a69ad39c000590a65bbc2f3c17fa2ae3b6814",
+      "file_size": 2226,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Omelette"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "masala_omelette_e5f8aea11dc0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/masala_omelette_e5f8aea11dc0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f43/84ca7056d92e55c7f212c6fda5382f43.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e5f8aea11dc057e310bbf68eb3f070e90cccdb1c89478185d42c05ea4d0f89af",
+      "file_size": 2333,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Masala Omelette"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_garlic_fingers_706eadaf13b2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chicken_garlic_fingers_706eadaf13b2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c6c/db7766ea73fb94b051c57065752aac6c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "706eadaf13b262a5bbec65b7af6095dd6f7593ac9f2c8e3b7124b82b73df2848",
+      "file_size": 2461,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Garlic Fingers"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "starks_mushroom_omelette_70194542d403.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/starks_mushroom_omelette_70194542d403.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0d7/7ee7c3032895de26ed5df66a316fe0d7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "70194542d403eafb9e48736145de78d7735a7ddc8c66034a4b19b276b10f409f",
+      "file_size": 2438,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Starks Mushroom Omelette"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheesy_jalapeno_nuggets_ad0377e9e602.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/cheesy_jalapeno_nuggets_ad0377e9e602.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/0c1/74a1387deffb6facf0e5832b7c7cf0c1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "ad0377e9e60224c6609ade67ebb971d2cc1638a837ecda2696f1266c4ce50acd",
+      "file_size": 2478,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheesy Jalapeno Nuggets"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "shared_photo_5de8539c014c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/shared_photo_5de8539c014c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1d9/3fd03817e77b27724e03b6b55ba3c1d9.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5de8539c014c338cdfba8d1a48dc15754649987ef7faf829318a1abca6a09af6",
+      "file_size": 1519,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "French Fries",
+        "French Fries."
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "potato_wedges_b898b36f3530.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/potato_wedges_b898b36f3530.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/71a/3afb97a8e74cc3c4f13090f8d89e471a.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "b898b36f3530cda1f2acbb67df03b9080bccfb4c1d2c65fd7cb1ffe3bb92271e",
+      "file_size": 3172,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Potato Wedges"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chilli_mushroom_5358a74f8dab.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chilli_mushroom_5358a74f8dab.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/45c/aa05084b3d7141d2545a366866dd145c.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5358a74f8dab67468b6eb0904296c5d716a9a455ce32c6e94456ca5666d3138a",
+      "file_size": 3785,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Mushroom"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_nuggets_09b74396fbd1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/veg_nuggets_09b74396fbd1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/6b5/088576faff61789d4ee0d6ccec4a86b5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "09b74396fbd1001eda996d96193070a32cc8bca3a2beac15bc14834fad45a905",
+      "file_size": 2692,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Nuggets"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chilli_paneer_f703a8362f97.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chilli_paneer_f703a8362f97.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/927/ac28745837ede09bba3b9dc860709927.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f703a8362f9711185f86d2eca0096adaa39c5d3aa04035fba404acede8fe912b",
+      "file_size": 3931,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Paneer"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "french_toast_egg_d19a758e56aa.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/french_toast_egg_d19a758e56aa.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/118/33d3be0d47bf7b2fb888e99cb78af118.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d19a758e56aa4d147219eb802d76fd2d611e0fc95e953e3c1d410b2f28fdfd17",
+      "file_size": 2134,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "French Toast (egg)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "honey_chilli_gobi_0bdf071f6679.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/honey_chilli_gobi_0bdf071f6679.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1de/9b6b12638f3b65af6bf7ac7d17ea51de.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0bdf071f6679f243efae4165a63dbe4a0b60089bc4509c22a35edddd39de1e5e",
+      "file_size": 3428,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Honey Chilli Gobi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "plain_nachos_33e8c6e533df.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/plain_nachos_33e8c6e533df.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a39/87370dff171d082ef921ccbd750f4a39.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "33e8c6e533df5056162b1b3781b40da48c8371898751a6e1e1c73248a161d78d",
+      "file_size": 2610,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Plain Nachos"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_nuggets_5818f63a8d03.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chicken_nuggets_5818f63a8d03.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d79/51f2e5628c12c1ae195049b13806ed79.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5818f63a8d030b573c96d830951fd7aa2c223438458d8223036a193eb4ac5027",
+      "file_size": 3064,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Nuggets."
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_chilli_gobi_b7156d83af89.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/veg_chilli_gobi_b7156d83af89.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a9b/2055d2d44d110c4abd5933ec4e7eea9b.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b7156d83af8986e7a33520a4218eb6d331cf314541b32aa4c224cdde697c9107",
+      "file_size": 3536,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Chilli Gobi"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chilli_chicken_3d6245cd9c7b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chilli_chicken_3d6245cd9c7b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2e7/8e15bf79b40c6c86efe2b93d24bef2e7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3d6245cd9c7b508c70b8a31b33159aea5980a889c346bb2f6cce6515dc92954c",
+      "file_size": 3384,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "crispy_fried_chicken_f18e7f9b993b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/crispy_fried_chicken_f18e7f9b993b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7b0/0a760f34332b02e9306bcd5e18b7c7b0.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f18e7f9b993b9783ff859f809d881a0342d7f4884f6fb84c9a602e3f0ce2bb21",
+      "file_size": 2788,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Crispy Fried Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "honey_chilli_chicken_509d3798a7b5.webp",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/honey_chilli_chicken_509d3798a7b5.webp",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b75/5faf0af8f522522ac8bc1411a910eb75.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/webp",
+      "sha256": "509d3798a7b53b499f3da5b3564dfb7a5d78c984e845534b1ea04a81f488725a",
+      "file_size": 3896,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Honey Chilli Chicken"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "crispy_chicken_burger_78cf5ebc569c.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/crispy_chicken_burger_78cf5ebc569c.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/7b7/0be10f95c52cff0141dbee852f2a27b7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "78cf5ebc569c72b65ff1989ba20ebbd8de5c06884cca0bd2f304378f49fe051a",
+      "file_size": 4285,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Crispy Chicken Burger"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "hulks_chicken_burger_c9a9089687ff.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/hulks_chicken_burger_c9a9089687ff.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1e5/27edf64828cca8bf94c9d66c0389f1e5.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c9a9089687ff228934e7f0fea985491e27cfa0c8d6c35cfad6ba01e52bedf692",
+      "file_size": 1819,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Hulks Chicken Burger"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chilli_cheese_sandwich_e856d2bae91b.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chilli_cheese_sandwich_e856d2bae91b.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ce0/f18dc654a1206f7a886078d7eaf63ce0.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e856d2bae91b3a508387758bae428d8b6af90c81b04ab862a81ecbae6e98abe2",
+      "file_size": 2200,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chilli Cheese Sandwich"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "egg_sandwich_062b8d55b122.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/egg_sandwich_062b8d55b122.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/da2/feacb5904b271d19df60190e4022cda2.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "062b8d55b122f1d3bc7bdfcf3645598e3ed010c5ea080fce4514bce146203b0f",
+      "file_size": 2598,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Egg Sandwich"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_chicken_sandwich_52529c1e91bf.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/tandoori_chicken_sandwich_52529c1e91bf.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/440/406b374cba7aaab4f20aeb7fa1d95440.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "52529c1e91bf4aa33d1eefea2bca65509fa3287f5cc3b3ca9f5d8043f944b8fa",
+      "file_size": 3312,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Chicken Sandwich"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "fresh_veggie_sandwich_e577de4a854f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/fresh_veggie_sandwich_e577de4a854f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/9dc/563b9a16aced87a8c6bde48dcc1739dc.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e577de4a854fa6a8d70007f487a78cbc50ce50c05ab1e6bda2a796cecb999c51",
+      "file_size": 1537,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Fresh Veggie Sandwich"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_alfredo_pasta_be90e7f195ab.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chicken_alfredo_pasta_be90e7f195ab.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/1d2/b14fbac8e8552f90a3963605be7331d2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "be90e7f195abc78a277121e9c109f3c0cfdcff5a4886d3292e211c32d44a1ff4",
+      "file_size": 1799,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Alfredo Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_arabiata_pasta_fd4c4a8ccdd9.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chicken_arabiata_pasta_fd4c4a8ccdd9.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f1f/35e64012d901121366d5cee2652f2f1f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "fd4c4a8ccdd9ba458692631fd80dc1ae95d813b496a7030517f61633ec8b4e2c",
+      "file_size": 2371,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Arabiata Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_lasagna_2ebfcc64f186.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chicken_lasagna_2ebfcc64f186.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b95/2450a445253729588a47194067ee4b95.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2ebfcc64f18613528fd4e690e42668cf81160b0b44a4e6d51159eaed34f2946f",
+      "file_size": 1847,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Lasagna"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "raviolli_mushroom_022d05d98381.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/raviolli_mushroom_022d05d98381.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c2e/2405c89292b83fa42e9bd9792eab1c2e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "022d05d983812f465149851fbac196bd363c047c351aa8169de8e2dd94f673fe",
+      "file_size": 1832,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Raviolli Mushroom"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_alfredo_pasta_c1be37623023.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/veg_alfredo_pasta_c1be37623023.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b6e/3c99d3755696b6ccce28d5ecff10eb6e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c1be3762302328daf05dd0c375add51701416bc0787a3580010bf1c620573060",
+      "file_size": 2564,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Alfredo Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_arabiata_pasta_e096fcbcb1df.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/veg_arabiata_pasta_e096fcbcb1df.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e7d/7b96a03b40d4b7d833b9003b1e155e7d.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e096fcbcb1df7a2a71289663c93a30c09b7fb8150d75952b3248eebbbd175d10",
+      "file_size": 2261,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Arabiata Pasta"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_lasagna_01b05fc4c65f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/veg_lasagna_01b05fc4c65f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c37/6516e9f52dc6009bc3707e05d2f94c37.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "01b05fc4c65fad93d0afc8b59f055f072a988096a98f40b69a390b0fcb6f4444",
+      "file_size": 1936,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Lasagna"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "farmhouse_pizza_11_inch_2885c05474c1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/farmhouse_pizza_11_inch_2885c05474c1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/747/e65a4dc49c3844724c2de0462fb94747.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2885c05474c1a95243542c9edb3b107a308f8cc82316740a9b373118e54083ad",
+      "file_size": 3690,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Farmhouse Pizza (11 Inch)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "margherita_pizza_5823039230f2.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/margherita_pizza_5823039230f2.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/394/acb7522a66626b30fcbbf100c8a95394.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "5823039230f277a16c8036805c0fca7014e5f76a867ad107c848f905cd7022bf",
+      "file_size": 2803,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Margherita Pizza"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "chicken_pizza_11_inch_d64c383b85db.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/chicken_pizza_11_inch_d64c383b85db.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ad1/4228d17296f1ff24e98b972d3d63dad1.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d64c383b85db73543c290b68524131de4562998219654434aa861cde6dd3f9a6",
+      "file_size": 3733,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Chicken Pizza(11 Inch)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tandoori_chicken_pizza_11_inch_0d856ede86c0.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/tandoori_chicken_pizza_11_inch_0d856ede86c0.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/386/4bf2c33f670957378dae9c61d4fae386.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0d856ede86c0e3ef0bb41ec790f00e421c975b0ac419308325cfd9fd49f6b8b4",
+      "file_size": 3030,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tandoori Chicken Pizza(11 Inch)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "peri_peri_paneer_pizza_11_inch_c4791d36f141.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/peri_peri_paneer_pizza_11_inch_c4791d36f141.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/29e/1295a3f11c602239a5290d46fa99f29e.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c4791d36f1417983ed95cc353a610d9e9cba9a7fa5cee3930a4470cf8886dc76",
+      "file_size": 3063,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Peri Peri Paneer Pizza(11 Inch)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "devils_own_4649f754f677.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/devils_own_4649f754f677.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5f1/5a86d6aa0715da5a92c00c548f8555f1.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "4649f754f677d95ad6397962b22f941b52b39bfc374d4b3dacdaedbf6a97a4c6",
+      "file_size": 3642,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Devils Own"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mango_smoothie_42f8f589da30.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/cafe_down_the_alley/source_photos/mango_smoothie_42f8f589da30.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/d8d/ef2077941e84b9d6285a8cd817c72d8d.png?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "42f8f589da30038795d58d8758d8818386a225a530dedb0a29d74525437b9403",
+      "file_size": 3034,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mango Smoothie"
+      ]
+    }
+  ],
+  "errors": []
+}

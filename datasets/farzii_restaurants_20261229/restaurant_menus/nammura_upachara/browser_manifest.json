@@ -1,0 +1,469 @@
+{
+  "pageUrl": "https://www.zomato.com/bangalore/nammura-upachara-basaveshwara-nagar/order",
+  "extracted_on": "2026-12-29",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "kesari_bath_396020cfec45.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/kesari_bath_396020cfec45.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3c7/08133a5a3d3997209292715c04e333c7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "396020cfec458e778b6bcaf322dffec26a001c334be061b48e1afdfbf0ed85f3",
+      "file_size": 1591,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Kesari Bath"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "idli_d11eb003c713.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/idli_d11eb003c713.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/86e/15d1cd3ac85c61e9c14476f53eef286e.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d11eb003c713d66db836a8e38a40e6fb78e8f180521a1a2b6c017c614ed621c7",
+      "file_size": 1061,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Idli"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "rice_bath_d2cfd93cd1ac.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/rice_bath_d2cfd93cd1ac.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b22/6eb943326322917c6a6102d71a777b22.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d2cfd93cd1ac384689c6017597043bd5b8313408dfcafd4f42a835a7fdf4d9cc",
+      "file_size": 3159,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Rice Bath"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "benne_masala_dosa_4054f4f4f024.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/benne_masala_dosa_4054f4f4f024.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e70/04a878253a61028df323f2277692ce70.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "4054f4f4f024b36643303cbe88a346b24e6d4c77acdfbdac4e0cda7c0858cfc2",
+      "file_size": 2706,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Benne Masala Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "rava_idli_e473170c9ca6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/rava_idli_e473170c9ca6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/998/8a5172b0f45d55e77d2e3a8821595998.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e473170c9ca6b23d543d70337c9b81624944a4d7365989949ebc75cce7631385",
+      "file_size": 1688,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Rava Idli"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "khali_dosa_57a78daf646c.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/khali_dosa_57a78daf646c.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e10/390632f116ecb420c68e7393a041de10.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "57a78daf646c09bb0c7c34afa2f1b8ecd2145cbe67b0b39ecd4d37cc08966864",
+      "file_size": 2657,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Khali Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "masala_dosa_cd20d26deccc.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/masala_dosa_cd20d26deccc.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e94/c035b9fcfa3aa23e6b2dafd37d633e94.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "cd20d26deccc28b55245c398dda8e864ad3592f347e75bfdcc278df875faed30",
+      "file_size": 2284,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Masala Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "set_dosa_c060a89c02f1.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/set_dosa_c060a89c02f1.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/bf1/2befe77f8f459b1c9c88dba833210bf1.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "c060a89c02f11d9766a638b41c48ffa6956952cd6f67971af904f563f3d591cf",
+      "file_size": 2571,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Set Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "palak_dosa_76f65861f781.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/palak_dosa_76f65861f781.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/036/7cc0939affac2cd4b34782d2d1965036.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "76f65861f7814ce2a22572cdf2c5c65158ccfe73d8be52e663c853c015b6fd40",
+      "file_size": 2221,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Palak Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "onion_dosa_9f9408a5e0fe.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/onion_dosa_9f9408a5e0fe.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/2b8/6e644e2c87e978a0f469c74c32df62b8.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9f9408a5e0febcb9e75041f69d01734bde1d1e425856982324ec4f8c570e2934",
+      "file_size": 2940,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Onion Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "rava_dosa_dc0ec59e3609.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/rava_dosa_dc0ec59e3609.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/e23/24eef63efb2d9a60ebcbe575e8579e23.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "dc0ec59e3609410d6e22f53d4916d17b54c62c2fc4f4b14ee3375662dea40779",
+      "file_size": 2884,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Rava Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "idli_2_pieces_vada_1_piece_21590319b341.jpg",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/idli_2_pieces_vada_1_piece_21590319b341.jpg",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f41/876a368dd6f03beafd1d1599b5958f41.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/jpeg",
+      "sha256": "21590319b34177bd2c895c7aac25d4581235a3d6a1222ea108c8d463b913c73d",
+      "file_size": 4141,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Idli (2 Pieces) Vada ( 1 Piece)"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paper_masala_dosa_e88e17da0148.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/paper_masala_dosa_e88e17da0148.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b0b/c5982ed9c4512af565212c50498a8b0b.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e88e17da01484a3dd25429fa4e29640a2e56e994312e5f40e55053bc0f320674",
+      "file_size": 2678,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paper Masala Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "cheese_masala_dosa_e9fa17c6d185.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/cheese_masala_dosa_e9fa17c6d185.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/861/cf5444fcf7864f98ff582cc9b73fb861.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "e9fa17c6d185a7c9caec98f1bed66ecce8c25601122847edbf87ade4d685dd27",
+      "file_size": 2604,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Cheese Masala Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "open_masala_dosa_2ed2f4365baf.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/open_masala_dosa_2ed2f4365baf.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8f4/5822a6656e78cca76e20d52f403a88f4.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2ed2f4365baf2b03d8b1971d2eeb19f2316d9b43db88899fcdb5143b7d82b798",
+      "file_size": 3196,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Open Masala Dosa"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "sweet_corn_soup_bbe0ba1dc9d3.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/sweet_corn_soup_bbe0ba1dc9d3.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5bf/608a628aec4a5caa71adcc35f5b1c5bf.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "bbe0ba1dc9d395834f1b6ff423d7b90ef1ca4eaa385428bf6755e1e246cb7885",
+      "file_size": 1706,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Sweet Corn Soup"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "hot_and_sour_soup_25dab58861ea.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/hot_and_sour_soup_25dab58861ea.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/33f/8df851665522bc810904e8038ba2b33f.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "25dab58861ea82a01917caf5fb06496e68d0d9b6018258ff3df0d9eb6733a8f9",
+      "file_size": 1701,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Hot and Sour Soup"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_manchow_soup_10111e39933e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/veg_manchow_soup_10111e39933e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/efa/2cda5855426da3cedaf3facca1a4fefa.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "10111e39933ecfc9d81ceeca39eed9115dfb903c3c2a23ba17f1fbc829f58268",
+      "file_size": 1954,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Manchow Soup"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "tomato_soup_7be33a71da65.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/tomato_soup_7be33a71da65.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/3fc/420e7c915cadd6be0a2d0d72764b43fc.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "7be33a71da651ca426930d9964e5dfe510176b575f22783fc9b40c3396b51764",
+      "file_size": 2004,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Tomato Soup"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "ghee_rice_0e120ac5b39d.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/ghee_rice_0e120ac5b39d.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/c72/2526ec035679be26a616a6b5745bec72.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0e120ac5b39d85e3b2e09124189415011c2e4f4dddc1be6ae0bce79e76bf1079",
+      "file_size": 2115,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Ghee Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "jeera_rice_9f0453eefb8e.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/jeera_rice_9f0453eefb8e.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/915/a104ce2f2f0e563ed4a2790862682915.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "9f0453eefb8e21d6655086e050aab4c965a34d5d46a42284e1683d2f3c243b33",
+      "file_size": 3136,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Jeera Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "gobi_manchurian_04c38c34c694.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/gobi_manchurian_04c38c34c694.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/863/f4162ba6cea1800ea49848f1c831f863.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "04c38c34c694d7462def11432287eeda71236603bd7160c2c2beed275d60088d",
+      "file_size": 3449,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Gobi Manchurian"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_pepper_dry_d4ef39cebc38.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/paneer_pepper_dry_d4ef39cebc38.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/8ce/8725c7b474a6194c3875623db60418ce.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "d4ef39cebc38e5789487a1942a8e8a35c056f63747fa6f6ed190275caa7745b0",
+      "file_size": 2868,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Pepper Dry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "baby_corn_manchurian_6bb6a4d2b612.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/baby_corn_manchurian_6bb6a4d2b612.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/724/6f898cd06750daca931c668437de3724.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "6bb6a4d2b6121aa20ab13fc6822b837311401ffaa86c7dbb730425e135f24a22",
+      "file_size": 3076,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Baby Corn Manchurian"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_chilli_04d3124045da.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/paneer_chilli_04d3124045da.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/cc2/eccdb13e0d8e823649ed343115fdbcc2.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "04d3124045da4214f82d46ef709e68a4df9204edf66afc6af3e37cb68c255b6d",
+      "file_size": 3233,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Chilli"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_pepper_dry_b99a71aa1c98.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/mushroom_pepper_dry_b99a71aa1c98.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/b05/99b47dc0a894c7ac49977c33cb61eb05.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "b99a71aa1c980ca0b3d618bcd6221862aa86bd9c7a6c9187b82163656f7218d3",
+      "file_size": 3259,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Pepper Dry"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_fried_rice_74fbfa3181cc.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/veg_fried_rice_74fbfa3181cc.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/321/c607a6b6ebed5cb22544365c6c949321.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "74fbfa3181cc6681abf2c406607e822068f274eb9f299c52936f392bbdf23d8e",
+      "file_size": 3220,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_fried_rice_132662c1ffbd.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/paneer_fried_rice_132662c1ffbd.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/5a1/74cd1c0e49d03b5f34654027d6d235a1.jpg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "132662c1ffbdf8ed8c26cb824d8503a2c157324208b85d3c71c82f02fdce5491",
+      "file_size": 3313,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_schezwan_fried_rice_0f8385ae47f6.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/veg_schezwan_fried_rice_0f8385ae47f6.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/a07/c370b8c2a6918654d65cdbcb6a8f1a07.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "0f8385ae47f664bbb9093dda6ff406be6317d2004fad15ede15931e27480c57e",
+      "file_size": 3715,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Schezwan Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_fried_rice_3d8225f4843f.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/mushroom_fried_rice_3d8225f4843f.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ab7/427f8730cc8bfe41feef4e0aecc41ab7.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "3d8225f4843f407a49962e0233869ef5630f62fbd40e98e3ffebe1be15b103c7",
+      "file_size": 3175,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Fried Rice"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "veg_noodles_f9bd4be00510.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/veg_noodles_f9bd4be00510.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/f18/8cf684d5092b883cc6c8a418b93e5f18.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "f9bd4be00510cb405aa4704fc573a14c3b0704a7b2de4e6aa10f23502c86bf90",
+      "file_size": 3034,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Veg Noodles"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "paneer_noodles_2a206d9d1e79.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/paneer_noodles_2a206d9d1e79.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/214/273231075347136e651ccf4ce9fb8214.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "2a206d9d1e79a8163297d88fd6add3f7921d0f5292390751061b5ad15061dc31",
+      "file_size": 2867,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Paneer Noodles"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "mushroom_noodles_dc04cfafca07.avif",
+      "path": "datasets/farzii_restaurants_20261229/restaurant_menus/nammura_upachara/source_photos/mushroom_noodles_dc04cfafca07.avif",
+      "url": "https://b.zmtcdn.com/data/dish_photos/ddd/b382c2903f04c2cfa93d7c46b4f44ddd.jpeg?fit=around|130:130&crop=130:130;*,*",
+      "contentType": "image/avif",
+      "sha256": "dc04cfafca073059a1b8f80f7576c7e3c365cdc30999dc8a12187e6540b6083b",
+      "file_size": 2699,
+      "width": 130,
+      "height": 130,
+      "food_names": [
+        "Mushroom Noodles"
+      ]
+    }
+  ],
+  "errors": []
+}

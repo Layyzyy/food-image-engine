@@ -1,0 +1,37 @@
+{
+  "restaurant": "Nammane Coffee",
+  "restaurant_slug": "nammane_coffee",
+  "source_url": "https://www.zomato.com/bangalore/nammane-coffee-kengeri-bangalore/order",
+  "extracted_on": "2026-12-29",
+  "status": "completed",
+  "menu_items": 57,
+  "menu_count_displayed": 57,
+  "category_count": 8,
+  "photos_listed": 0,
+  "photo_rows_downloaded": 0,
+  "unique_photo_files": 0,
+  "missing_photos": 57,
+  "photo_download_failures": 0,
+  "categories": {
+    "Breakfast": 6,
+    "Starters": 19,
+    "Breads": 2,
+    "Rice": 2,
+    "South Indian": 1,
+    "Dosa": 12,
+    "Fried Rice and Noodles": 14,
+    "Snack": 1
+  },
+  "dietary_labels": {
+    "veg": 57
+  },
+  "description_status": {
+    "not_listed": 57
+  },
+  "notes": [
+    "Public order-page snapshot; verify price, dietary label and photo permissions before production use.",
+    "Descriptions are available displayed text and may be partial. Empty means not listed.",
+    "The add-button state is a page UI observation, not a guarantee of availability.",
+    "Original photo bytes preserved; multiple menu entries can share the same source image."
+  ]
+}
